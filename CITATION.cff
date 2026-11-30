@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Please cite the manuscript as an unpublished writing sample, Revision 1.4."
+title: "Network of Peace: Investigating the Co-occurrence Network of Peacekeeping Operations in Liberia"
+authors:
+  - family-names: "Kajohnkunchonlathorn"
+    given-names: "Krerkkaiwan"
+version: "1.4"
+date-released: "2026-12-01"
+url: "https://github.com/scott-kj/network-of-peace-unmil"
+preferred-citation:
+  type: unpublished
+  title: "Network of Peace: Investigating the Co-occurrence Network of Peacekeeping Operations in Liberia"
+  authors:
+    - family-names: "Kajohnkunchonlathorn"
+      given-names: "Krerkkaiwan"
+  year: 2026
+  version: "1.4"
+  url: "https://github.com/scott-kj/network-of-peace-unmil/blob/main/paper/Network_of_Peace_Revision_1_4.pdf"
+keywords:
+  - peacekeeping
+  - UNMIL
+  - co-occurrence networks
+  - centrality
+  - exponential random graph models

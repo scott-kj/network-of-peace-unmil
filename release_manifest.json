@@ -1,0 +1,100 @@
+{
+  "revision": "1.4",
+  "date": "2026-12-01",
+  "status": "Unpublished writing sample",
+  "scope": "Verified manuscript, author-controlled source and educational mathematical guide; not a full analysis replication archive.",
+  "pdf_pages": 17,
+  "files": {
+    "README.md": {
+      "bytes": 4911,
+      "sha256": "c61fee9eca95b15a4c41b7680d1aec817e785641788867b311dad62ab79b5ef5"
+    },
+    ".gitignore": {
+      "bytes": 468,
+      "sha256": "432a6affa4bdb4ac646e3fdc0b66f375f0f8f643f184a1059275391a08b4dfb7"
+    },
+    ".gitattributes": {
+      "bytes": 104,
+      "sha256": "f665d2ba26ae75f83bedc521f76af552b0bea8c5c7b5d4fd8afdec2c5ef685cf"
+    },
+    "CITATION.cff": {
+      "bytes": 881,
+      "sha256": "f386d1bec3ffc32cfbed4b00552321acf62afd42040e12a9383d6dab87be69e7"
+    },
+    "THIRD_PARTY_NOTICES.md": {
+      "bytes": 1798,
+      "sha256": "5c3de0fdefc09727d0c42ebccf3b143cf44392ee8f96125dd5ccd763e6376eda"
+    },
+    "docs/.nojekyll": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "docs/index.html": {
+      "bytes": 71522,
+      "sha256": "744f0985235ae906cb6ed6a8184b7c87f62f71636bc5e26890151f7a38121746"
+    },
+    "manuscript/main.tex": {
+      "bytes": 55879,
+      "sha256": "35af1af22fe4d8b5039a1031c19cf33dfce8eab37d8aa532de6c92cfb3c03acb"
+    },
+    "manuscript/build_paper.py": {
+      "bytes": 3637,
+      "sha256": "2c28b948224afa3f13a94e45dff1d55d9151185151f4efba51c689c8f1b2318c"
+    },
+    "manuscript/compile_published.py": {
+      "bytes": 4473,
+      "sha256": "53e2ee3150afd7103fc0278cdf62620a74d2827a035cd15eacc2adf9a6f62b5e"
+    },
+    "manuscript/font-profile.tex": {
+      "bytes": 620,
+      "sha256": "d6c7949a98f726e0f2317a9b6ca5341e9ebfd8ae374b33a5e3a611bd25c52e81"
+    },
+    "manuscript/font-profile.json": {
+      "bytes": 359,
+      "sha256": "e0041d5bc9308081c4b028e2d3e0da8917b32fb21c3547137504906f5ae8d330"
+    },
+    "manuscript/jcss-published.sty": {
+      "bytes": 5190,
+      "sha256": "138289f86df7d5c68276475921726165ce4181050375b5e15f108da65890e8c6"
+    },
+    "manuscript/jcss-author-format.sty": {
+      "bytes": 1319,
+      "sha256": "edad3fb4b5013a037434c4f27200da30d0b2e9694e68157ce1ae4910cc76c563"
+    },
+    "manuscript/figures/figure_1_actor_network.png": {
+      "bytes": 653564,
+      "sha256": "dd27e4a72bd87db5269ef648361940c5590433e39c682ce4e619888ceed80ed8"
+    },
+    "paper/Network_of_Peace_Revision_1_4.pdf": {
+      "bytes": 851810,
+      "sha256": "cc17b60cbfbd20b57e68012e1c0af3d0aee2687e7c500510b9170664bb5a9de3"
+    }
+  },
+  "external_dependencies_used_for_verified_pdf": {
+    "sn-jnl.cls": {
+      "sha256": "36d0c3273a59d48dc6a9c7b080dfa1ec50dc10229d8751568d1f2e490ffa5ecc",
+      "redistributed_in_this_repository": false
+    },
+    "sn-mathphys-num.bst": {
+      "sha256": "b3a7c7fbcc1e7f9619de634fcea2f5bb7a245818a5942bc576e40ea001633332",
+      "redistributed_in_this_repository": false
+    },
+    "amsthm.sty": {
+      "sha256": "8d5e2bdb117297385971927b14fe4804314133dc0027b3171249a08280894626",
+      "redistributed_in_this_repository": false
+    },
+    "appendix.sty": {
+      "sha256": "f49c04b4146b0abbfea6865688574067f9f424b270859fa7e88c0410148dc95e",
+      "redistributed_in_this_repository": false
+    },
+    "cuted.sty": {
+      "sha256": "4100a41d79898cca50a6cf169d4ee773a2eb41c3271487804f37192afa47c939",
+      "redistributed_in_this_repository": false
+    },
+    "threeparttable.sty": {
+      "sha256": "e8cc9617113e13dbf4c5219206ccf75930caea6640d82ed45e076fd813cced77",
+      "redistributed_in_this_repository": false
+    }
+  },
+  "font_profile": "Times New Roman and Segoe UI; supply externally as documented."
+}

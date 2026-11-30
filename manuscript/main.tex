@@ -1,0 +1,457 @@
+% Revision 1.4. Standalone unpublished writing sample; 1 December 2026.
+% Maintained source: this file. Build with build.py.
+% Maintained standalone main paper; do not regenerate from the older combined source.
+\documentclass[pdflatex,sn-mathphys-num]{sn-jnl}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs,longtable,array,multirow}
+\usepackage{threeparttable}
+\usepackage{graphicx}
+\usepackage{placeins}
+\usepackage{enumitem}
+\usepackage{xurl}
+\usepackage{jcss-published}
+\usepackage{jcss-author-format}
+\renewcommand{\arraystretch}{1.0}
+\hypersetup{pdfauthor={Krerkkaiwan Kajohnkunchonlathorn},
+ pdfsubject={Unpublished writing sample; Revision 1.4; JCSS appearance}}
+\raggedbottom
+\makeatletter\setlength{\@fptop}{0pt}\makeatother
+\newcommand\JCSSTitle{Network of Peace: Investigating the Co-occurrence Network of Peacekeeping Operations in Liberia}
+\newcommand\JCSSAuthor{Krerkkaiwan Kajohnkunchonlathorn}
+\newcommand\JCSSAbstract{We examine which political actors occupy central positions in reports on the United Nations Mission in Liberia (UNMIL), and whether their co-occurrence varies with actor roles and network structure. Using the PeaceKeeping Operations Corpus, we analysed 41 reports from 2004--2018 containing 578 named occurrences assigned to 117 actors. Language-model-assisted text processing identified actors, and the author reviewed their classifications using the Conflict and Mediation Event Observations (CAMEO) actor vocabulary. We constructed sentence-, paragraph- and report-level co-occurrence networks, with paragraphs as the primary specification, and combined centrality measures, exponential random graph models and close reading of selected passages. Ellen Johnson Sirleaf and George Weah had the most paragraph partners. Intergovernmental actors showed lower conditional sociality than government actors, alongside positive within-role association; several other role categories also had positive finite matching effects. Shared-partner structure was positively associated with co-occurrence. Political examples linked prominence to electoral competition, transitional coordination and legal attention, showing why centrality cannot by itself establish influence. Although the full paragraph model converged numerically, simulations did not reproduce all observed shared-partner structure, and full-model estimation at report scale remained incomplete. The findings support an exploratory account of reported political prominence and association, conditional on selective coverage, subjective role judgements and the effects of projecting shared textual contexts into network ties.}
+\newcommand\JCSSKeywords{Peacekeeping;~Text analysis;~Social network analysis;~Actor co-occurrence;~Exponential random graph models}
+\newcommand\JCSSAffiliation{Central Investigation Bureau, Royal Thai Police, Thailand}
+\hypersetup{pdftitle={Network of Peace: Investigating the Co-occurrence Network of Peacekeeping Operations in Liberia}}
+% Author-specific title/header: retain Word wording; no deleted provenance text restored.
+\renewcommand\JCSSShortTitle{Network of Peace | Writing Sample}
+\renewcommand\JCSSRevision{Revision 1.4}
+\makeatletter
+\def\ps@jcsspublished{%
+  \let\@oddfoot\@empty\let\@evenfoot\@empty
+  \def\@oddhead{\JCSSHeader{\JCSSShortTitle}{Page \thepage\ of \PreviousTotalPages}}%
+  \def\@evenhead{\JCSSHeader{Page \thepage\ of \PreviousTotalPages}{\JCSSShortTitle}}%
+}
+\makeatother
+\renewcommand\JCSSMakeTitle{%
+  \begin{titlepage}\thispagestyle{jcssfirst}
+  \vspace*{-37bp}
+  {\JCSSRunningFont\fontsize{8bp}{9.5bp}\selectfont\noindent\JCSSShortTitle\par}
+  \vspace{5.35bp}\hrule height0.99bp\relax
+  \vspace{20.66bp}
+  {\JCSSTitleFont\fontsize{13bp}{15bp}\selectfont\raggedright\noindent\JCSSTitle\par}
+  \vspace{16bp}
+  {\JCSSSemibold\fontsize{10bp}{12bp}\selectfont\noindent\JCSSAuthor\textsuperscript{1}\par}
+  \vspace{31bp}
+  {\sffamily\bfseries\fontsize{10bp}{12bp}\selectfont\noindent Abstract\par}
+  \vspace{2bp}
+  {\normalsize\noindent\JCSSAbstract\par}
+  \vspace{10bp}
+  {\normalsize\noindent{\JCSSSemibold Keywords}\enspace\JCSSKeywords\par}
+  \vfill
+  \noindent\rule{37mm}{0.57bp}\par\vspace{3bp}
+  {\fontsize{8bp}{9.5bp}\selectfont\noindent\makebox[5mm][l]{\textsuperscript{1}}\parbox[t]{\dimexpr\linewidth-5mm\relax}{\JCSSAffiliation}\par}
+  \end{titlepage}\pagestyle{jcsspublished}
+}
+
+
+\begin{document}
+\JCSSMakeTitle
+
+\section{Introduction}
+
+Peacekeeping operations depend on political actors who negotiate, coordinate and contest the terms of a mission. Mission leaders work with government officials, political parties, legislators and former combatants, whose interests and institutional positions can enable or obstruct an operation. Research has established the importance of personnel commitments, civilian protection and post-conflict conditions for peacekeeping outcomes \citep{r1,r2,r3,r4,r5}. Work on mission leadership also draws attention to the individuals who organise communication and coordination \citep{r6}. Understanding their place in the political setting requires attention to whom the reports describe, how prominently they appear and in whose company they are mentioned.
+
+Event and deployment datasets make it possible to investigate peacekeeping across locations and time. Peacekeeping Location Event Data, peacekeeping deployment data and peacekeeping governance data organise different aspects of mission activity \citep{r7}. These approaches leave room for an actor-centred reading of the reports from which much of that information is drawn. Reports contain accounts of elections, appointments, negotiations and disputes that connect individuals across institutional boundaries. A network of those co-mentions can identify recurring patterns of representation, while close reading can establish the political circumstances behind particular connections.
+
+We study reports on the United Nations Mission in Liberia (UNMIL) using the PeaceKeeping Operations Corpus (PKOC) \citep{r8}. The mission's duration and completed mandate provide a bounded setting in which to examine political prominence across a substantial reporting period. We construct networks linking individuals named in the same sentence, paragraph or report. Paragraph co-occurrence is the primary analysis; sentence and report contexts show how the findings depend on the textual unit. The networks pool the study period and describe co-mention, rather than observed interactions over time.
+
+We classify actors using the Conflict and Mediation Event Observations (CAMEO) actor vocabulary. Our analysis asks which actors occupy central positions and whether co-occurrence varies with their roles, shared roles and shared network partners. Centrality identifies actors whose reporting contexts warrant closer examination. Exponential random graph models (ERGMs) distinguish role-associated sociality from within-role mixing while accounting for shared-partner structure \citep{r9}. We combine these estimates with selected source passages to interpret what central positions and ties mean in this corpus.
+
+The contribution is an account of reported political prominence and association in a peacekeeping setting. Prominent positions connect major electoral figures, transitional leaders and individuals discussed in legal proceedings. The role results also distinguish how widely a category is connected from how strongly its members are associated with one another: intergovernmental actors, for example, can exhibit lower conditional sociality and positive within-role mixing at the same time. These patterns are informative about the reports' political organisation. They do not establish cooperation, influence or causal mechanisms without additional evidence. Structural discrepancies in the fitted models and incomplete full-model estimation at report scale further qualify the conclusions.
+
+\section{Literature review}
+
+\subsection{Peacekeeping and political actors}
+
+Peacekeeping research examines whether missions reduce violence, protect civilians and sustain peace after conflict \citep{r10}. Personnel numbers and composition matter, but missions also differ in their mandates, leadership and political circumstances \citep{r1,r11,r6}. Measures of success centred on violence capture only part of their work: electoral assistance, institutional support and crisis management also bring mission personnel into relationships with local and international actors. These relationships help situate individual actors within the wider operation, even when the study does not directly estimate mission effectiveness.
+
+Bove and Ruggeri~\citep{r11} relate diversity among peacekeeping personnel to civilian protection, including the possible contribution of information flow. Bove et al.~\citep{r6} examine communication and coordination between mission leaders, notably the Special Representative of the Secretary-General and the Force Commander. This literature motivates attention to the positions and backgrounds of individuals. It also suggests a distinction between an actor's formal office and the relationships through which that office is exercised. Co-occurrence analysis can identify patterns relevant to that distinction, provided the reporting context remains part of the interpretation.
+
+UNMIL was established by Security Council resolution 1509 on 19 September 2003, with authority transferred from the ECOWAS-led force on 1 October 2003 \citep{r12}. Liberia's preceding conflict and political transition involved figures who continued to appear in later mission reports. Charles Taylor, elected president in 1997 \citep{r13}, left office in 2003. UNMIL subsequently supported security, state institutions and the elections of 2005, 2011 and 2017. The mission ended on 30 March 2018, after the transfer of presidential office from Ellen Johnson Sirleaf to George Weah \citep{r14}. This period provides contrasting contexts in which centrality might reflect executive office, electoral competition, transitional coordination or attention to former leaders.
+
+\subsection{Network position and political interpretation}
+
+Social network analysis examines actors and the ties linking them \citep{r15}. Its political interpretation depends on what those ties represent. Networks in international relations may connect states through organisational membership, advocacy, influence or conflict \citep{r16,r19,r20,r22,r24}. Studies of political elites similarly examine how individuals' positions relate to access and authority \citep{r18}. A network measure therefore gains substantive meaning through the relationship being observed, rather than from the measure alone.
+
+Classic work on short paths and weak ties shows why the arrangement of connections can matter beyond the attributes of individual actors \citep{r17,r25}. Political applications combine such structural ideas with qualitative, descriptive and statistical evidence \citep{r21}. Definitions of the measures follow standard network texts \citep{r23,r15}. In this study, degree captures the breadth of an actor's co-mentions, betweenness describes placement on shortest paths, and eigenvector centrality reflects connections to other high-scoring actors. These measures identify different forms of prominence within the reported network. Translating them into brokerage, control or political influence requires evidence about what happened between the actors.
+
+Actor attributes and local network structure may also be associated with ties. Homophily concerns connections among similar actors \citep{r26}; sociality concerns differences in actors' propensity to have ties; and shared-partner structure concerns connections between actors with common neighbours \citep{r9}. ERGMs allow these patterns to be examined together, including dependence among ties \citep{r27,r28}. The resulting coefficients are conditional associations within a specified network model. Their correspondence to social mechanisms remains an empirical question.
+
+\subsection{Co-occurrence as documentary evidence}
+
+Co-occurrence analysis links entities that appear within a common textual context. It has been used to study political elites and international relations through documentary and social-media sources \citep{r18,r29,r30}. In the present setting, the source is a mission report and the entities are named individuals. The resulting network identifies whom the report places together, providing a systematic basis for selecting passages for contextual interpretation.
+
+This relationship is weaker than an observed interaction in several respects. Opponents can be mentioned together as frequently as collaborators. An actor may appear because others act on that person, and a paragraph can describe several separate developments. Co-mention does not identify direction, cooperation, hostility or the strength of an exchange. Its value lies in organising the documentary record and identifying associations that merit closer reading. The textual unit is part of that measurement: a report connects names across more episodes than a sentence, while a paragraph offers an intermediate context.
+
+\section{Research questions}
+
+The study examines political prominence and association as represented in UNMIL reports. Actors' relationships can provide access to resources and opportunities associated with social capital \citep{r31}. We therefore expect central positions to draw attention to politically consequential individuals, while recognising that disputes and legal proceedings can also produce sustained visibility. The first question combines centrality with the source passages in which prominent actors appear.
+
+\ResearchQuestion{RQ1}{Which actors occupy central positions in the UNMIL co-occurrence network, and what do the passages in which they appear suggest about their political roles and influence?}
+
+For the second question, we examine three related patterns. At the actor level, sociality denotes differences in co-mention propensity \citep{r9}. We ask whether it varies across CAMEO roles after accounting for the other specified terms.
+
+\ResearchQuestion{RQ2(a)}{Does an actor's likelihood of being co-mentioned with others vary by CAMEO role?}
+
+At the dyadic level, selective mixing concerns whether actors with a shared role are more likely to be co-mentioned. Evidence of assortative co-occurrence in other political settings motivates this expectation \citep{r32}, although the strength and meaning of the pattern may differ across roles.
+
+\ResearchQuestion{RQ2(b)}{Are actors who share a CAMEO role more likely to be co-mentioned than actors with different roles?}
+
+At the structural level, we expect actors with shared co-occurrence partners to be more likely to co-occur. This question is related to triadic closure, but the observed statistic concerns a projected text network: any context naming three or more actors connects every pair. Shared-partner structure can therefore arise from the grouping of names in reports as well as from political relationships.
+
+\ResearchQuestion{RQ2(c)}{Are two actors who share a co-occurrence partner more likely to be co-mentioned with one another?}
+
+\section{Methods}
+
+\subsection{Reports and text preparation}
+
+We used the PeaceKeeping Operations Corpus (PKOC), which compiles reports by the United Nations Secretary-General \citep{r8}, selecting 41 reports on the United Nations Mission in Liberia (UNMIL) published during 2004--2018. We reconstructed paragraphs from numbered sections or blank-line boundaries, normalised Unicode and punctuation, removed document- and page-level artefacts, and collapsed repeated whitespace. Sentence segmentation used terminal punctuation within paragraphs, with protections for common abbreviations and initials; headings and trailing fragments remained as units. The prepared corpus contained 3,075 paragraphs and 12,198 sentence units.
+
+\subsection{Actor identification and role coding}
+
+Name extraction and contextual identity resolution were assisted by Qwen3.6-35B-A3B, using UD-Q4\_K\_M quantisation in llama.cpp, temperature 0 and random seed 2060628. Thinking was disabled for extraction and enabled for identity resolution. Extraction prompts requested explicit references to named individuals, including surnames and abbreviated names when the context identified a person. Organisations, collective actors, pronouns, titles without names and unnamed officeholders were excluded by the eligibility rules. Name variants were linked using their source contexts. Each occurrence was matched to an exact span in the cleaned paragraph and assigned to a sentence only when the complete name span lay within that sentence. The resulting dataset contained 578 named occurrences assigned to 117 actors. These span checks establish textual correspondence; they do not independently validate the eligibility or identity of every extracted occurrence.
+
+Each actor was assigned one analytical role using the person-focused CAMEO actor vocabulary \citep{r35}. The final classification was based on human judgement of the actor's overall political, institutional, or public role across the study period. The author reviewed and approved the classifications of all 117 actors. The same classifications were used in the sentence-, paragraph-, and report-level networks. This review concerned role coding, rather than independent validation of extraction or identity resolution.
+
+The 14 analytical codes denote business activity (BUS), policing (COP), criminal activity (CRM), nonspecific civilian capacity (CVL), elite status including former government officials (ELI), executive or government administration (GOV), intergovernmental office or representative capacity (IGO), armed opposition seeking to overthrow the national government (INS), judicial functions (JUD), legislative office (LEG), media activity (MED), political opposition (OPP), political-party membership (PTY), and armed opposition with limited or unspecified aims (REB). Party membership alone does not denote executive or legislative office. These classifications describe attributed roles or activities; CRM does not establish criminal culpability.
+
+\subsection{Network construction}
+
+We constructed three undirected networks by pooling co-occurrences across all reports, using a sentence, paragraph or complete report as the textual unit. Paragraph co-occurrence was the primary specification. For scale $s$, let $B^{(s)}$ be a binary unit-by-actor matrix, with $B^{(s)}_{ui}=1$ when actor $i$ appears at least once in unit $u$. Repeated mentions of an actor within a unit therefore contribute only once. We formed
+\[
+W^{(s)}=(B^{(s)})^{\mathsf{T}}B^{(s)},\qquad
+A^{(s)}_{ij}=\mathbf{1}\{W^{(s)}_{ij}>0\}\quad (i\ne j),
+\]
+setting both diagonals to zero. The weight $W^{(s)}_{ij}$ counts the units containing both actors, whereas $A^{(s)}_{ij}$ records whether they co-occur at least once. Units without a retained occurrence contribute zero rows. All 117 actors, including isolates, were retained at every scale. We retained co-occurrence weights, but calculated centrality and fitted ERGMs using the binary adjacency matrices. A tie represents shared textual coverage, without specifying interaction, collaboration, conflict or direction of action. The networks are pooled representations of 2004--2018, not estimates of changing relationships over time.
+
+\subsection{Centrality and model specification}
+
+For RQ1, we calculated degree, unweighted and unnormalised betweenness, and eigenvector centrality using igraph 2.3.3. Degree counts distinct co-mentioned actors; betweenness counts shortest paths through an actor, allocating fractional credit where shortest paths are tied \citep{r37}. Eigenvector centrality measures connections to other structurally prominent actors and was scaled to a maximum of one. In disconnected networks, the component with the largest eigenvalue can dominate eigenvector scores. We examined occurrence counts and selected UN report passages alongside the rankings to interpret the contexts of prominence; network position alone does not establish political power.
+
+For clarity, with binary adjacency $A$ and actors $i,j,k$, the measures are
+\begin{align}
+d_i &= \sum_{j\ne i} A_{ij}, \\
+b_i &= \sum_{\substack{j<k\\j,k\ne i}} \frac{\sigma_{jk}(i)}{\sigma_{jk}}, \\
+A\mathbf{c} &= \lambda_{\max}\mathbf{c},\qquad \max_i c_i=1.
+\end{align}
+Here $\mathbf{c}$ is the non-negative leading eigenvector, $\sigma_{jk}$ is the number of shortest paths between $j$ and $k$, and $\sigma_{jk}(i)$ counts those passing through $i$. Unreachable pairs contribute zero to betweenness. The betweenness sum uses unordered actor pairs and is not divided by the number of possible pairs. These definitions retain the distinction between the breadth of co-mention, placement on shortest paths and connections to high-scoring actors.
+
+For RQ2, we fitted four ERGMs separately to each binary network using ergm 4.12.0 in R 4.6.1 \citep{r28}. Model 1 contained only an edges term. Model 2 added role main effects, counting tie endpoints in each category relative to GOV. Model 3 added role-specific matching terms, counting ties between actors in the same category. Model 4 added geometrically weighted edgewise shared partners (GWESP), with decay fixed at 0.3. Thus, the successive terms address overall density, role-associated sociality, within-role mixing and shared-partner structure. Each coefficient weights the change in its statistic when a tie is added, contributing to the conditional log odds of that tie. GWESP describes shared-partner structure in the projected network; textual units containing three or more actors create triangles by construction.
+
+The models assign probabilities to networks through their statistics:
+\begin{equation}
+\Pr_{\boldsymbol\theta}(X=x)=
+\frac{\exp\{\boldsymbol\theta^{\mathsf T}g(x)\}}
+{\sum_{y\in\mathcal{G}}\exp\{\boldsymbol\theta^{\mathsf T}g(y)\}}.
+\end{equation}
+The vector $g(x)$ contains the terms included in a given stage, and $\mathcal{G}$ is the set of networks permitted by that specification. For boundary fits, $\boldsymbol\theta$ and $g$ denote the remaining finite parameters and their statistics on the restricted support, as described below. Adding a tie changes several statistics simultaneously: a role-matching coefficient is therefore interpreted conditional on the role main effects and the other terms present in the model.
+
+\subsection{Estimation and model assessment}
+
+The first three models used dyad-independent likelihoods; the full model used Monte Carlo maximum likelihood. Before estimation, we checked category sizes, possible and observed within-role dyads, isolates and term dependencies. A singleton category has no possible within-role dyad, so its matching term was omitted while its actor and applicable main effect remained. For other categories, an empty or complete set of within-role ties can place a matching coefficient at $-\infty$ or $+\infty$.
+
+For boundary terms, we estimated finite parameters on the support of the limiting conditional distribution of the exponential family \citep{r38}. The sole REB-pair tie was fixed as present and lower-boundary within-role ties as absent. All 117 actors and the fixed REB tie remained in the network statistics, including GWESP. Boundary coefficients were reported at their limiting values, without finite standard errors or Wald tests.
+
+Full-model estimation started from the Model 3 estimates with GWESP set to zero. The initial controls used seed 123, a configured burn-in of 65,536 proposals, an interval of 1,024, a sample size of 4,096 and an effective-sample-size target of 512. Adaptive sampling could adjust burn-in, chain length, interval and the effective-sample-size target. The maximum was 60 estimation iterations, with the package's 99\% convergence criterion. Each attempt had a 45-minute elapsed-time limit, with at most one retry per specification. Numerical stopping, MCMC dependence and structural fit were assessed separately; a runtime stop did not establish a null association.
+
+For finite estimable coefficients, we report two-sided normal-approximation Wald tests at the nominal $\alpha=0.05$ level, without multiplicity adjustment. These tests are conditional on the specified model and its diagnostic limitations.
+
+For each accepted full model, we simulated 1,000 networks and compared degree, edgewise shared-partner and triad distributions with the observed network. Pointwise 95\% simulation envelopes were descriptive diagnostics, without simultaneous-comparison adjustment. AIC and BIC counted only finite parameters. We used the package's BIC and its log-likelihood observation count, which can differ from the 6,786 possible dyads. Because ordinary boundary-model regularity was not established, these criteria describe relative fit within a textual scale. Sentence and report specifications assessed sensitivity to context size; they are dependent comparisons drawn from the same reports. No full-model estimates or goodness-of-fit conclusions were inferred when estimation did not complete.
+
+\section{Results}
+
+The paragraph network contained 117 actors and 196 undirected ties, with a density of 0.0289, a global clustering coefficient of 0.373, 21 isolates and 183 triangles. Figure~\ref{fig:actor-network} compares all three projections. They retain the same actors and occurrences, but the wider report context links many actors who do not appear in the same paragraph.
+
+\begin{figure}[htbp]\centering
+\includegraphics[width=\textwidth]{figures/figure_1_actor_network.png}
+\caption{Sentence, paragraph and report co-occurrence networks for the same 117 actors. Node size increases with binary degree using one scale; colours identify analytical CAMEO roles, with category counts in the legend. Positions derived from paragraph-network connectivity are fixed across panels for comparison and do not represent estimated political distance. Labels 1--5 identify the first five actors in Table~\ref{tab:centrality}.}\label{fig:actor-network}
+\end{figure}
+
+\subsection{RQ1: Centrality and political context}
+
+Sirleaf and Weah occupied the most central positions, but the source passages show that prominence can reflect electoral rivalry, governing activity or legal attention without establishing influence. Ellen Johnson Sirleaf had the highest paragraph degree (28), followed by George Weah (24), Charles Gyude Bryant (15) and Joseph Boakai (13). Sirleaf and Weah also ranked first and second in betweenness, whereas Weah had the highest eigenvector centrality. They remained the two highest-degree actors at sentence and report scales; lower rankings changed. Table~\ref{tab:centrality} reports the top 20 by paragraph degree. Degree counts distinct co-mentioned actors, whereas mentions count accepted occurrences.
+
+\begin{table}[htbp]\centering
+\caption{Paragraph-network centrality, ranked by degree}\label{tab:centrality}
+\begin{tabular}{rp{0.40\textwidth}rrrr}
+\toprule
+Key & Actor & Mentions & Degree & Betw. & Eigen. \\
+\midrule
+1 & Ellen Johnson Sirleaf & 126 & 28 & 1454.68 & 0.905 \\
+2 & George Weah & 45 & 24 & 805.16 & 1.000 \\
+3 & Charles Gyude Bryant & 68 & 15 & 321.98 & 0.307 \\
+4 & Joseph Boakai & 7 & 13 & 158.67 & 0.768 \\
+5 & Augustine Kpehe Ngafuan & 2 & 10 & 213.00 & 0.554 \\
+6 & Kufuor & 3 & 10 & 70.52 & 0.276 \\
+7 & Prince Johnson & 4 & 10 & 68.97 & 0.673 \\
+8 & Charles Brumskine & 4 & 10 & 56.22 & 0.701 \\
+9 & Jewel Howard Taylor & 6 & 10 & 50.29 & 0.638 \\
+10 & Olusegun Obasanjo & 3 & 9 & 162.71 & 0.252 \\
+11 & Sekou Damate Conneh & 17 & 9 & 125.98 & 0.261 \\
+12 & Charles Taylor & 61 & 8 & 450.72 & 0.391 \\
+13 & Benoni Urey & 3 & 8 & 73.00 & 0.537 \\
+14 & Joseph Mills Jones & 1 & 7 & 0.00 & 0.531 \\
+15 & Abdulsalami Abubakar & 7 & 6 & 145.45 & 0.183 \\
+16 & Aisha Keita Conneh & 7 & 6 & 28.97 & 0.154 \\
+17 & Alan Doss & 9 & 5 & 402.48 & 0.217 \\
+18 & Sam “Mosquito” Bockarie & 4 & 5 & 280.00 & 0.046 \\
+19 & George Koukou & 2 & 5 & 213.00 & 0.218 \\
+20 & Edwin Snowe & 15 & 5 & 167.02 & 0.141 \\
+\bottomrule\end{tabular}
+\par\vspace{3pt}\begin{minipage}{\linewidth}\footnotesize Keys 1--5 identify the labelled nodes in Fig.~\ref{fig:actor-network}. Betw.: unnormalised betweenness; Eigen.: eigenvector centrality. All measures use binary topology. Ties in degree are ordered by betweenness and name.\end{minipage}
+\end{table}
+
+Sirleaf and Weah's leading positions encompassed different political contexts. The reports recorded their competing 2005 presidential run-off vote totals (S/2005/764, para.~13)~\citep{un2005_764} and Sirleaf's transfer of presidential power to Weah on 22 January 2018 (S/2018/344, para.~63)~\citep{un2018_344}. Their pooled co-occurrence therefore combines electoral comparison with institutional succession; it does not indicate collaboration alone or measure how their relationship changed.
+
+Bryant's 15 paragraph partners likewise spanned collaborative and adversarial reporting. One passage describes Bryant and Jacques Paul Klein launching police recruitment (S/2004/428, para.~13)~\citep{un2004_428}. Another relays reports received by UNMIL of plans by a LURD splinter group associated with Aisha Conneh and Kabineh Ja'neh to remove Bryant (S/2004/972, para.~6)~\citep{un2004_972}. This contrast places him within both institution-building and contested transitional politics, while preserving the second passage's status as a reported allegation.
+
+Taylor had the third-highest paragraph betweenness (450.72) despite only eight partners; the report projection gave him 59 partners. His prominence included legal attention: one passage describes his transfer to the Special Court following Sirleaf's request to Nigeria (S/2006/376, para.~2)~\citep{un2006_376}, and another records his conviction and 50-year sentence (S/2012/641, para.~2)~\citep{un2012_641}. The sentencing passage contextualises his visibility without itself supplying a co-occurrence tie. These examples show that a central actor can be the subject of others' actions, rather than their initiator.
+
+\subsection{RQ2(a): Role-associated sociality}
+
+IGO actors had lower conditional sociality than GOV actors in the full paragraph model; the other finite role main effects were not distinguishable from GOV at the nominal 0.05 level. The IGO coefficient was \(\beta=-0.629\) (SE \(0.214\), \(p=0.003\)), conditional on the other specified terms. Table~\ref{tab:ergm} reports all four stages. These comparisons concern reported co-occurrence and do not establish actors' willingness or ability to interact.
+
+\begin{table}[htbp]\centering\setlength{\tabcolsep}{3pt}
+\caption{Paragraph-network ERGM sequence}\label{tab:ergm}
+\begin{tabular}{p{0.31\textwidth}*{4}{>{\raggedleft\arraybackslash}p{0.145\textwidth}}}
+\toprule
+Term & Model 1 & Model 2 & Model 3 & Model 4 \\
+\midrule
+Edges & -3.52 (0.07) & -2.80 (0.13) & -2.82 (0.30) & -6.06 (0.34) \\
+BUS main effect & -- & -2.30 (1.01) & -2.17 (1.02) & -0.63 (0.65) \\
+COP main effect & -- & -1.60 (0.72) & -1.47 (0.74) & -0.36 (0.45) \\
+CRM main effect & -- & 0.11 (0.24) & 0.07 (0.32) & 0.00 (0.22) \\
+CVL main effect & -- & -2.12 (0.58) & -1.98 (0.61) & -0.55 (0.40) \\
+ELI main effect & -- & -0.90 (0.37) & -0.74 (0.41) & -0.11 (0.26) \\
+IGO main effect & -- & -0.96 (0.17) & -1.68 (0.31) & -0.63 (0.21) \\
+INS main effect & -- & -0.20 (0.17) & -0.54 (0.29) & -0.26 (0.21) \\
+JUD main effect & -- & -2.71 (1.00) & -2.58 (1.02) & -0.81 (0.70) \\
+LEG main effect & -- & -0.09 (0.18) & -0.16 (0.29) & -0.08 (0.21) \\
+MED main effect & -- & -1.19 (0.42) & -2.17 (0.74) & -0.76 (0.48) \\
+OPP main effect & -- & -1.60 (1.01) & -1.47 (1.03) & -0.37 (0.61) \\
+PTY main effect & -- & -0.05 (0.21) & -0.01 (0.30) & 0.02 (0.21) \\
+REB main effect & -- & -0.05 (0.35) & -0.17 (0.44) & -0.18 (0.29) \\
+BUS matching & -- & -- & $-\infty$ & $-\infty$ \\
+COP matching & -- & -- & $-\infty$ & $-\infty$ \\
+CRM matching & -- & -- & 1.97 (1.01) & 1.91 (0.84) \\
+CVL matching & -- & -- & $-\infty$ & $-\infty$ \\
+ELI matching & -- & -- & $-\infty$ & $-\infty$ \\
+GOV matching & -- & -- & 0.25 (0.33) & 0.23 (0.28) \\
+IGO matching & -- & -- & 3.17 (0.55) & 1.87 (0.35) \\
+INS matching & -- & -- & 2.27 (0.56) & 1.62 (0.38) \\
+JUD matching & -- & -- & $-\infty$ & $-\infty$ \\
+LEG matching & -- & -- & 1.32 (0.63) & 1.15 (0.50) \\
+MED matching & -- & -- & 6.46 (1.67) & 4.00 (1.06) \\
+OPP matching & -- & -- & NE & NE \\
+PTY matching & -- & -- & 0.96 (0.88) & 0.98 (0.81) \\
+REB matching & -- & -- & $\infty$ & $\infty$ \\
+GWESP (0.3) & -- & -- & -- & 2.67 (0.19) \\
+AIC & 1777.7 & 1699.0 & 1621.9 & 1249.0 \\
+BIC & 1784.6 & 1794.5 & 1765.1 & 1399.1 \\
+\bottomrule\end{tabular}
+\par\vspace{3pt}\begin{minipage}{\linewidth}\footnotesize Finite estimates and standard errors (in parentheses) are rounded to two decimals. GOV is the main-effect reference. NE: singleton matching is non-estimable and omitted; its actor and main effect remain. Infinite boundary estimates have no finite Wald test; -- denotes an absent or unavailable term. AIC/BIC use finite parameter counts. Package BIC observation counts for Models 1--4 are 6786, 6786, 6764, 6786. Boundary-model criteria describe the limiting likelihood without establishing ordinary regularity or structural fit. Compare within this network only.\end{minipage}
+\end{table}
+
+\subsection{RQ2(b): Within-role mixing}
+
+Within several CAMEO categories, actors were more likely to be co-mentioned with others in the same category, conditional on the other model terms. Finite matching effects were positive at the nominal 0.05 level for CRM (\(\beta=1.907\)), IGO (\(\beta=1.869\)), INS (\(\beta=1.625\)), LEG (\(\beta=1.148\)) and MED (\(\beta=3.997\)); GOV and PTY matching were not significant. These associations support selective mixing in the reported network, subject to common topics and the sources of the role judgements.
+
+BUS, COP, CVL, ELI and JUD matching estimates were on the lower boundary. REB was on the upper boundary because its two actors shared their sole possible within-role tie; one pair cannot support a general claim of complete homophily. OPP matching was non-estimable because it has only one actor, although that actor and its main effect remained in the model. Boundary terms have no ordinary finite Wald tests.
+
+\subsection{RQ2(c): Shared-partner structure}
+
+Connected shared partners were positively associated with co-occurrence in the full paragraph model (GWESP \(\beta=2.670\), SE \(0.192\), \(p<0.001\)). Paragraph projection creates triangles whenever three or more actors appear together, so the association cannot distinguish behavioural closure from the organisation of names in the reports. The full model had the lowest AIC (1,249.004) and BIC (1,399.102) of the four paragraph specifications. These within-scale criteria describe relative fit using the package's likelihood metadata; they do not establish adequate structural fit.
+
+The full paragraph model met its numerical stopping criterion after 17 iterations, but retained structural discrepancies. Among 1,000 simulated networks, six observed bins lay outside their pointwise 95\% envelopes. Two shared-partner bins exceeded the entire simulated range: 20 edges had six shared partners, compared with a simulated maximum of 18, and two edges had eleven shared partners, compared with a maximum of one. There were 21 observed isolates, compared with a simulated mean of 41.6 and range of 15--88. The coefficients therefore summarise conditional patterns under an imperfect structural model.
+
+At sentence scale, the full model also identified a negative IGO main effect, positive IGO, INS and CRM matching effects, and a positive shared-partner coefficient. LEG matching was not significant and MED matching was on a lower boundary. Substantial shared-partner discrepancies also remained. This agreement is a qualified comparison between dependent projections of the same reports.
+
+At report scale, Models 1--3 completed. The full-model attempt reached the specified 45-minute elapsed-time limit during adaptive sampling, without an accepted model object, coefficients or goodness-of-fit simulations. Full-model sensitivity at report scale therefore remains unresolved. The resource limit is not evidence of no association, and the paragraph and sentence findings cannot establish full-model robustness at that scale.
+
+\section{Discussion}
+
+The UNMIL network identifies political prominence within a documentary record. Major electoral figures and transitional leaders appear near the centre, but centrality has different sources. An executive can be prominent through decisions and appointments, a candidate through repeated electoral comparisons, and a former leader through legal proceedings. Reading the relevant passages distinguishes these situations. A central position directs attention to an actor; the reported event determines whether that attention concerns action, competition, mediation or being the subject of others' actions.
+
+This distinction matters for interpreting influence. Sirleaf and Weah's co-mentions include an electoral contest and a later transfer of office, while Bryant's connections appear in both cooperative and adversarial accounts. Taylor's position illustrates how reporting about legal action can sustain visibility after an actor leaves office. The same undirected topology can therefore bring together actors with different capacities to act in the event described. For some passages, officeholding and reported decisions make political influence a plausible interpretation. The network alone cannot establish who directed an exchange, controlled resources or caused an outcome.
+
+The role results add a second distinction, between the breadth of a category's connections and the concentration of ties within it. Lower conditional sociality for IGO relative to GOV does not preclude positive association among IGO actors. These terms address different features of the network. Within-category associations for several roles are compatible with institutional coordination, shared political concerns or common reporting topics. They are not direct measurements of a preference to associate. In particular, CRM coding can accompany reports of allegations or legal proceedings; it does not make the category a coherent political group or establish culpability in an individual case.
+
+Human judgement gives the analytical categories a substantive interpretation across the study period. Each category summarises the actor's overall political, institutional or public role for this analysis. The resulting estimates are conditional on those judgements, rather than on an independently established, time-invariant property of each person. This is especially relevant when reports describe overlapping offices, affiliations or activities. The role model is useful for comparing broad patterns of representation, while passage-level interpretation remains necessary for individual political claims.
+
+The shared-partner result similarly has a documentary and a possible political interpretation. Actors can be connected because they participate in overlapping political settings, but projecting a paragraph containing several names creates those connections automatically. The positive GWESP coefficient establishes a pattern in the fitted projected network; it does not isolate a process of behavioural closure. The distinction also explains why changing the textual unit matters. Sentence contexts constrain the scope of a co-mention, while reports can join names from separate events. Agreement between selected paragraph and sentence associations is informative within this corpus, but the unfinished report-scale full model limits conclusions about sensitivity to broader contexts.
+
+The methodological contribution is to combine a systematic overview with evidence about what individual ties represent. Centrality narrows the set of actors and passages worth examining; role terms distinguish different kinds of association; and model diagnostics show where the fitted account remains incomplete. Used together, these tools support an exploratory analysis of political representation in mission reporting. Their value does not depend on treating every co-mention as an interaction or every central actor as influential in the same way.
+
+\section{Limitations}
+
+The UNMIL reports were written to summarise mission developments, not to enumerate all political relationships \citep{r8}. Senior figures and salient disputes may receive sustained attention while less visible actors and routine activities are omitted. The 41 reports are also unevenly distributed across the study period. Differences in coverage can therefore shape both centrality and the opportunity for actors to be co-mentioned. An actor's absence from a report does not establish absence from political activity, and the observed network should not be treated as a complete map of Liberia's political system.
+
+Role classification involves subjective judgement. Assigning one category to each actor compresses overlapping capacities and changes in role over time, and alternative reasonable classifications could affect the estimated role associations. Inter-coder reliability is not established in this study. Where role judgements and co-occurrence draw on the same passages, both may also reflect common topics or selective reporting. The role-based findings should therefore be interpreted as exploratory associations conditional on these classifications.
+
+Name extraction and identity resolution introduce a further source of uncertainty. Explicit names can be missed, incorrectly grounded or assigned to the wrong individual; unnamed officeholders are excluded by the inclusion rule. The author's approval of the analytical role classifications does not establish the accuracy of every extracted occurrence or resolved identity. No independent estimate of extraction or identity-resolution error is established here. Such errors could alter node coverage, ties and centrality even where the network calculations themselves are reproducible.
+
+The analysis pools reports across years and uses undirected ties. It cannot identify the direction of an exchange, changes in office over time or the order in which political relationships formed. A shared paragraph can connect collaborators, opponents and actors discussed in separate events. Projection also creates triangles when a textual unit names three or more individuals. Consequently, the GWESP association cannot distinguish political closure from the structure introduced by the textual unit. Close reading clarifies the report's account, but independent evidence is needed to validate the underlying interaction or infer political influence.
+
+Estimation and model assessment impose additional limits. Sparse categories produced boundary estimates or non-estimable matching terms, restricting inference about within-role association. Finite coefficient tests do not resolve these identification problems, and a non-significant coefficient does not establish equivalence between roles. The full paragraph model converged numerically but its simulations missed aspects of the observed shared-partner structure. The report-scale full model produced no accepted estimates within the computational limit. Conclusions are therefore conditional on the fitted specifications and available scales, with model inadequacy and unavailable estimates kept distinct from evidence of no association.
+
+\section{Conclusion and future research}
+
+Actor co-occurrence in UNMIL reports reveals patterns of reported political prominence and role-associated connection. Centrality identifies major electoral and transitional figures as well as actors visible through legal proceedings. The ERGMs distinguish conditional sociality from within-role mixing and identify positive shared-partner structure in the paragraph network. Source passages show why these findings require contextual interpretation: similar network positions can reflect different political circumstances, and a co-mention need not represent a direct interaction. The evidence supports an exploratory account of how political actors are represented together in mission reporting. Structural discrepancies in the full paragraph model and incomplete full-model estimation at report scale limit the strength and cross-scale scope of this account.
+
+Further research could strengthen this interpretation through independent checks of name extraction and identities, multiple-coder assessment of role judgements, and comparisons using alternative defensible classifications. Time-specific roles and networks could examine changing patterns of representation while accounting for uneven reporting coverage. Independently documented interactions would help assess when co-occurrence corresponds to cooperation, conflict or influence. Cross-mission comparisons could then investigate whether the patterns found in Liberia recur in other political settings, with fuller model assessment and completed sensitivity estimation accompanying those comparisons.
+
+\section*{Acknowledgements}
+
+I would like to thank my supervisor, Jessica Di Salvatore, for inspiring this project. It gave me an opportunity to challenge myself through interdisciplinary research methods. Her guidance and feedback were consistently supportive and informative, and helped me complete this paper.
+
+\section*{Statements and declarations}
+\begin{AuthorDeclarations}
+
+\DeclarationLabel{Disclosure of AI use}
+The author used Qwen3.6-35B-A3B to assist with name extraction, identity resolution, and proposals for CAMEO role annotation. The author reviewed and approved the final analytical role classifications. Large language models also assisted with selected data analysis tasks, mathematical formulation, and manuscript editing and organisation. The author designed the study, developed the methods, and drafted the manuscript.
+
+\DeclarationLabel{Funding}
+This research received no funding.
+
+\DeclarationLabel{Competing interests}
+The author declares no competing interests.
+\end{AuthorDeclarations}
+
+
+\begin{thebibliography}{99}
+
+\bibitem{r1}
+Kathman, J. D. (2013). United Nations peacekeeping personnel commitments, 1990--2011. \emph{Conflict Management and Peace Science}, \emph{30}(5), 532--549. \url{https://doi.org/10.1177/0738894213491180}
+
+\bibitem{r2}
+Hultman, L., Kathman, J., \& Shannon, M. (2013). United Nations Peacekeeping and Civilian Protection in Civil War. \emph{American Journal of Political Science}, \emph{57}(4), 875--891. \url{https://doi.org/10.1111/ajps.12036}
+
+\bibitem{r3}
+Hultman, L., Kathman, J., \& Shannon, M. (2014). Beyond Keeping Peace: United Nations Effectiveness in the Midst of Fighting. \emph{American Political Science Review}, \emph{108}(4), 737--753. \url{https://doi.org/10.1017/S0003055414000446}
+
+\bibitem{r4}
+Hultman, L., Kathman, J. D., \& Shannon, M. (2016). United Nations peacekeeping dynamics and the duration of post-civil conflict peace. \emph{Conflict Management and Peace Science}, \emph{33}(3), 231--249. \url{https://doi.org/10.1177/0738894215570425}
+
+\bibitem{r5}
+Steinert, J. I., \& Grimm, S. (2015). Too good to be true? United Nations peacebuilding and the democratization of war-torn states. \emph{Conflict Management and Peace Science}, \emph{32}(5), 513--535. \url{https://doi.org/10.1177/0738894214559671}
+
+\bibitem{r6}
+Bove, V., Ruffa, C., \& Ruggeri, A. (2020). Diversity within Mission Leadership. In \emph{Composing Peace: Mission Composition in UN Peacekeeping} (pp. 83--114). Oxford University Press. \url{https://doi.org/10.1093/oso/9780198790655.003.0004}
+
+\bibitem{r7}
+Dorussen, H., \& Ruggeri, A. (2017). Peacekeeping Event Data: Determining the Place and Space of Peacekeeping. In G. Clayton (Ed.), The Known Knowns and Known Unknowns of Peacekeeping Data {[}forum{]}. \emph{International Peacekeeping}, 24(1), 32--38. \url{https://doi.org/10.1080/13533312.2016.1226768}
+
+\bibitem{r8}
+Amicarelli, E., \& Di Salvatore, J. (2021). Introducing the PeaceKeeping Operations Corpus (PKOC). \emph{Journal of Peace Research}, \emph{58}(5), 1137--1148. \url{https://doi.org/10.1177/0022343320978693}
+
+\bibitem{r9}
+Goodreau, S. M., Kitts, J. A., \& Morris, M. (2009). Birds of a feather, or friend of a friend? using exponential random graph models to investigate adolescent social networks. \emph{Demography}, \emph{46}(1), 103--125. \url{https://doi.org/10.1353/dem.0.0045}
+
+\bibitem{r10}
+Di Salvatore, J., \& Ruggeri, A. (2017). Effectiveness of Peacekeeping Operations. In \emph{Oxford Research Encyclopedia of Politics}. Oxford University Press. \url{https://doi.org/10.1093/acrefore/9780190228637.013.586}
+
+\bibitem{r11}
+Bove, V., \& Ruggeri, A. (2016). Kinds of Blue: Diversity in UN Peacekeeping Missions and Civilian Protection. \emph{British Journal of Political Science}, \emph{46}(3), 681--700. \url{https://doi.org/10.1017/S0007123415000034}
+
+\bibitem{r12}
+United Nations Security Council. (2003). \emph{Resolution 1509 (2003)}, S/RES/1509. \url{https://digitallibrary.un.org/record/502506}
+
+\bibitem{r13}
+United Nations Secretary-General. (1997). \emph{Twenty-fourth progress report on the United Nations Observer Mission in Liberia}, S/1997/643. \url{https://documents.un.org/api/symbol/access?l=en&s=S/1997/643&t=pdf}
+
+\bibitem{r14}
+United Nations Mission in Liberia. (2018). \emph{The Story of UNMIL}. \url{https://unmil.unmissions.org/en/node/1314}
+
+\bibitem{r15}
+Wasserman, S., \& Faust, K. (1994). \emph{Social Network Analysis: Methods and Applications}. Cambridge University Press. \url{https://doi.org/10.1017/CBO9780511815478}
+
+\bibitem{r16}
+Hafner-Burton, E. M., \& Montgomery, A. H. (2006). Power positions: International organizations, social networks, and conflict. \emph{Journal of Conflict Resolution}, \emph{50}(1), 3--27. \url{https://doi.org/10.1177/0022002705281669}
+
+\bibitem{r17}
+Travers, J., \& Milgram, S. (1969). An Experimental Study of the Small World Problem. \emph{Sociometry}, \emph{32}(4), 425--443. \url{https://doi.org/10.2307/2786545}
+
+\bibitem{r18}
+Mahdavi, P., \& Ishiyama, J. (2020). Dynamics of the inner elite in dictatorships: Evidence from North Korea. \emph{Comparative Politics}, \emph{52}(2), 221--249. \url{https://doi.org/10.5129/001041520X15652680065751}
+
+\bibitem{r19}
+Minhas, S., Hoff, P. D., \& Ward, M. D. (2017). \emph{Influence Networks in International Relations}. \url{https://arxiv.org/abs/1706.09072v1}
+
+\bibitem{r20}
+Dorff, C., Gallop, M., \& Minhas, S. (2020). Networks of Violence: Predicting Conflict in Nigeria. \emph{The Journal of Politics}, \emph{82}(2), 476--493. \url{https://doi.org/10.1086/706459}
+
+\bibitem{r21}
+Ward, M. D., Stovel, K., \& Sacks, A. (2011). Network Analysis and Political Science. \emph{Annual Review of Political Science}, \emph{14}(1), 245--264. \url{https://doi.org/10.1146/annurev.polisci.12.040907.115949}
+
+\bibitem{r22}
+Keck, M. E., \& Sikkink, K. (1998). \emph{Activists beyond Borders: Advocacy Networks in International Politics}. Cornell University Press. \url{https://doi.org/10.7591/9780801471292}
+
+\bibitem{r23}
+Scott, J. (2017). \emph{Social Network Analysis} (Fourth). SAGE Publications Ltd. \url{https://doi.org/10.4135/9781529716597}
+
+\bibitem{r24}
+Hafner-Burton, E. M., Kahler, M., \& Montgomery, A. H. (2009). Network Analysis for International Relations. \emph{International Organization}, \emph{63}(3), 559--592. \url{https://doi.org/10.1017/S0020818309090195}
+
+\bibitem{r25}
+Granovetter, M. S. (1973). The Strength of Weak Ties. \emph{American Journal of Sociology}, \emph{78}(6), 1360--1380. \url{https://doi.org/10.1086/225469}
+
+\bibitem{r26}
+McPherson, M., Smith-Lovin, L., \& Cook, J. M. (2001). Birds of a Feather: Homophily in Social Networks. \emph{Annual Review of Sociology}, \emph{27}(1), 415--444. \url{https://doi.org/10.1146/annurev.soc.27.1.415}
+
+\bibitem{r27}
+Harris, J. K. (2014). \emph{An Introduction to Exponential Random Graph Modeling}. SAGE Publications, Inc. \url{https://doi.org/10.4135/9781452270135}
+
+\bibitem{r28}
+Hunter, D. R., Handcock, M. S., Butts, C. T., Goodreau, S. M., \& Morris, M. (2008). ergm: A Package to Fit, Simulate and Diagnose Exponential-Family Models for Networks. \emph{Journal of Statistical Software}, \emph{24}(3), 1--29. \url{https://doi.org/10.18637/jss.v024.i03}
+
+\bibitem{r29}
+Mahdavi, P. (2019). Scraping Public Co-Occurrences for Statistical Network Analysis of Political Elites. \emph{Political Science Research and Methods}, \emph{7}(2), 385--392. \url{https://doi.org/10.1017/psrm.2017.28}
+
+\bibitem{r30}
+Barnett, G. A., Xu, W. W., Chu, J., Jiang, K., Huh, C., Park, J. Y., \& Park, H. W. (2017). Measuring international relations in social media conversations. \emph{Government Information Quarterly}, \emph{34}(1), 37--44. \url{https://doi.org/10.1016/j.giq.2016.12.004}
+
+\bibitem{r31}
+Coleman, J. S. (1990). \emph{Foundations of Social Theory}. Belknap Press of Harvard University Press.
+
+\bibitem{r32}
+Zhang, X. (2017). Exploring the country co-occurrence network in the twittersphere at an international economic event. In Social Media Processing: SMP 2017 (\emph{Communications in Computer and Information Science}, Vol. \emph{774}, pp. 308--318). Springer. \url{https://doi.org/10.1007/978-981-10-6805-8_25}
+
+\bibitem{r35}
+Event Data Project. (2012). \emph{CAMEO: Conflict and Mediation Event Observations, Event and Actor Codebook} (Version 1.1b3, March 2012). \url{https://github.com/openeventdata/Dictionaries/blob/master/CAMEO.Manual.1.1b3.tex}
+
+\bibitem{r37}
+Sparrow, M. K. (1991). The application of network analysis to criminal intelligence: An assessment of the prospects. \emph{Social Networks}, \emph{13}(3), 251--274. \url{https://doi.org/10.1016/0378-8733(91)90008-H}
+
+\bibitem{r38}
+Geyer, C. J. (2009). Likelihood inference in exponential families and directions of recession. \emph{Electronic Journal of Statistics}, \emph{3}, 259--289. \url{https://doi.org/10.1214/08-EJS349}
+
+\bibitem{un2005_764}
+United Nations Secretary-General. (2005). \emph{Ninth progress report of the Secretary-General on the United Nations Mission in Liberia}. S/2005/764, 7 December 2005. United Nations. \url{https://docs.un.org/en/S/2005/764}.
+
+\bibitem{un2018_344}
+United Nations Secretary-General. (2018). \emph{Final progress report of the Secretary-General on the United Nations Mission in Liberia}. S/2018/344, 13 April 2018. United Nations. \url{https://docs.un.org/en/S/2018/344}.
+
+\bibitem{un2004_428}
+United Nations Secretary-General. (2004). \emph{Report of the Secretary-General pursuant to Security Council resolution 1521 (2003) regarding Liberia}. S/2004/428, 26 May 2004. United Nations. \url{https://docs.un.org/en/S/2004/428}.
+
+\bibitem{un2004_972}
+United Nations Secretary-General. (2004). \emph{Fifth progress report of the Secretary-General on the United Nations Mission in Liberia}. S/2004/972, 17 December 2004. United Nations. \url{https://docs.un.org/en/S/2004/972}.
+
+\bibitem{un2006_376}
+United Nations Secretary-General. (2006). \emph{Eleventh progress report of the Secretary-General on the United Nations Mission in Liberia}. S/2006/376, 9 June 2006. United Nations. \url{https://docs.un.org/en/S/2006/376}.
+
+\bibitem{un2012_641}
+United Nations Secretary-General. (2012). \emph{Twenty-fourth progress report of the Secretary-General on the United Nations Mission in Liberia}. S/2012/641, 15 August 2012. United Nations. \url{https://docs.un.org/en/S/2012/641}.
+
+\end{thebibliography}
+\end{document}

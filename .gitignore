@@ -1,0 +1,25 @@
+# Licensed fonts and externally supplied LaTeX dependencies
+manuscript/fonts/
+manuscript/vendor/
+manuscript/sn-jnl.cls
+manuscript/sn-mathphys-num.bst
+manuscript/build/
+manuscript/build_logs/
+manuscript/*.aux
+manuscript/*.log
+manuscript/*.out
+manuscript/*.toc
+manuscript/*.synctex.gz
+manuscript/*.pdf
+manuscript/compile-*.txt
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+~$*
+.env
+.env.*
+# Research working records are outside this curated repository
+execution/
+data/
+models/

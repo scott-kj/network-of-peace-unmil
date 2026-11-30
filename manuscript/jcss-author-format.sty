@@ -1,0 +1,19 @@
+% Author-requested heading/end-matter refinement, 1 December 2026.
+% Local to the revised main paper; the separate supplement is unchanged.
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{jcss-author-format}[2026/12/01 Main-paper heading and declaration refinement]
+\makeatletter
+\renewcommand\section{\@startsection{section}{1}{\z@}{-20bp plus -2bp minus -2bp}{8bp}{\sffamily\bfseries\fontsize{11bp}{13bp}\selectfont\raggedright}}
+\renewcommand\subsection{\@startsection{subsection}{2}{\z@}{-14bp plus -2bp minus -2bp}{6bp}{\JCSSSemibold\fontsize{10bp}{12bp}\selectfont\raggedright}}
+\renewcommand\subsubsection{\@startsection{subsubsection}{3}{\z@}{-10bp plus -1bp minus -1bp}{4bp}{\JCSSSemibold\fontsize{9.5bp}{11.5bp}\selectfont\raggedright}}
+\setcounter{secnumdepth}{3}
+\makeatother
+% Questions are labelled propositions within section 3, not additional headings.
+\newcommand\ResearchQuestion[2]{%
+  \par\addvspace{7bp}\begin{samepage}\noindent\textbf{#1}\enspace#2\par\end{samepage}\addvspace{7bp}%
+}
+% Compact journal-style declaration paragraphs, with upright bold run-in labels.
+\newenvironment{AuthorDeclarations}{%
+  \par\begingroup\fontsize{9bp}{11bp}\selectfont\setlength{\parindent}{0pt}\setlength{\parskip}{5bp}%
+}{\par\endgroup}
+\newcommand\DeclarationLabel[1]{\par\noindent\textbf{#1.}\enspace\ignorespaces}

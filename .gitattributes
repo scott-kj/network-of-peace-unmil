@@ -1,0 +1,4 @@
+# Preserve exact verified bytes and cross-platform release checksums.
+* -text
+*.pdf binary
+*.png binary

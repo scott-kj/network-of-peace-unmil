@@ -1,2 +1,60 @@
-# network-of-peace-unmil
-Unpublished UNMIL actor co-occurrence paper, LaTeX source and an interactive guide to its mathematics.
+# Network of Peace
+
+**Investigating the Co-occurrence Network of Peacekeeping Operations in Liberia**
+
+Krerkkaiwan Kajohnkunchonlathorn · Revision 1.4 · 1 December 2026
+
+This is an **unpublished writing sample**. It studies how political actors appear together in reports on the United Nations Mission in Liberia (UNMIL).
+
+- [Read the paper — 17-page PDF](paper/Network_of_Peace_Revision_1_4.pdf)
+- [Explore the mathematics interactively](https://scott-kj.github.io/network-of-peace-unmil/)
+- [Download the offline HTML guide](https://raw.githubusercontent.com/scott-kj/network-of-peace-unmil/main/docs/index.html) — save it as an HTML file and open it in a browser
+- [Edit the LaTeX source](manuscript/main.tex)
+
+## What the paper examines
+
+The study uses 41 reports from 2004–2018, containing 578 named occurrences assigned to 117 actors. It constructs sentence-, paragraph- and report-level co-occurrence networks. Paragraphs are the primary unit; sentences and complete reports provide sensitivity comparisons.
+
+Degree, betweenness and eigenvector centrality describe actors' network positions. Four successive exponential random graph models examine overall density, CAMEO role-associated sociality, within-role mixing and shared-partner structure. The author reviewed and approved the final analytical classifications of all 117 actors.
+
+A co-occurrence is shared textual coverage. It does not establish interaction, influence, cooperation or conflict. The paper retains its model-fit qualifications: paragraph simulations miss aspects of the observed shared-partner structure, and report-level full-model estimation remains incomplete.
+
+## Learn the mathematics
+
+The guide starts with four fictional actors and familiar arithmetic. Change the textual unit or switch graph edges to see the matrices and centralities update. Explore model coefficients and conditional probabilities, then examine uncertainty and goodness of fit.
+
+The guide is self-contained HTML/CSS/JavaScript/SVG and works offline. Its toy coefficients, networks and simulations are teaching examples, separate from the paper's fitted results. No input is uploaded and no analytics or external scripts are used.
+
+## Repository contents
+
+| Path | Purpose |
+|---|---|
+| `paper/` | Verified manuscript PDF |
+| `manuscript/` | Matching author source, custom styles, figure, font profile and build helpers |
+| `docs/index.html` | Interactive mathematical guide; GitHub Pages entry point |
+| `CITATION.cff` | Citation metadata |
+| `release_manifest.json` | SHA-256 checksums of published files |
+| `THIRD_PARTY_NOTICES.md` | External dependencies and rights information |
+
+This is a manuscript-and-teaching repository, not a complete analysis replication archive. It does not contain the annotation ledger, original report corpus, human-change records or fitted model objects. The HTML reimplements small educational examples; it does not estimate the study's models.
+
+## Build the manuscript
+
+The supplied PDF can be read without installing anything. To build the source, use an existing Python environment with `pypdf`, XeLaTeX and a complete TeX installation. Obtain the complete Springer Nature `sn-jnl` template distribution and preserve its upstream notices. Supply the licensed fonts listed in `manuscript/font-profile.json`, either in `manuscript/fonts/`, through `JCSS_FONT_DIR`, or from an existing Windows font installation.
+
+```sh
+python manuscript/build_paper.py --template-dir /path/to/complete/sn-template --check-only
+python manuscript/build_paper.py --template-dir /path/to/complete/sn-template
+```
+
+If the template is installed in the TeX search path, omit `--template-dir`. The build writes `manuscript/build/Network_of_Peace.pdf`; it does not overwrite the verified PDF in `paper/`. Nothing is installed or downloaded automatically. The recorded appearance uses 155 × 235 mm pages, Times New Roman and a documented Segoe UI heading approximation. Font and external-template versions can affect rendering.
+
+The custom appearance is not the publisher's production layout or a claim of submission readiness. See [external dependencies and rights](THIRD_PARTY_NOTICES.md).
+
+## Cite and interpret responsibly
+
+Kajohnkunchonlathorn, K. (2026). *Network of Peace: Investigating the Co-occurrence Network of Peacekeeping Operations in Liberia* (Revision 1.4). Unpublished writing sample.
+
+The manuscript discloses AI assistance in extraction and identity work, proposals for role annotation, selected analysis tasks, mathematical formulation, and manuscript editing and organisation. Human approval of roles is distinct from independent validation of every extracted occurrence or identity. The paper does not establish inter-coder reliability.
+
+The text-source attribution and source-specific references are in the paper. The mathematical guide also links to the primary software documentation used for its explanations.

@@ -1,0 +1,82 @@
+% Custom visual adaptation of a published JCSS article, not a publisher class.
+% Measured reference: DOI 10.1007/s42001-026-00486-z. No publication identity copied.
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{jcss-published}[2026/11/22 Published-appearance adaptation]
+\RequirePackage{iftex}
+\ifXeTeX\else\PackageError{jcss-published}{Compile with XeLaTeX}{The layout uses local OpenType fonts.}\fi
+\RequirePackage{fontspec}
+% Fonts are external dependencies. The build helper stages locally available
+% font files here; they are not redistributed in source packages.
+% The helper writes an explicit profile: Myriad Pro when supplied, otherwise
+% the documented Segoe UI approximation used for this release. Never rename
+% substitute files to imply that they are Myriad fonts.
+\input{font-profile.tex}
+\geometry{reset,paperwidth=155mm,paperheight=235mm,left=18mm,right=18mm,top=20.4mm,bottom=20mm,bindingoffset=0mm,headheight=13.5bp,headsep=12bp,footskip=10mm}
+\setlength{\parindent}{4mm}
+\setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{1.5em}
+\RequirePackage{xcolor}
+\providecommand\JCSSShortTitle{Unpublished manuscript}
+\providecommand\JCSSRevision{Revision 1.1}
+\makeatletter
+\newcommand\JCSSHeader[2]{\vbox{\hbox to\textwidth{\JCSSRunningFont\fontsize{8bp}{9.5bp}\selectfont\strut#1\hfill#2}\vskip3bp\hrule height0.99bp}}
+\def\ps@jcsspublished{%
+  \let\@oddfoot\@empty\let\@evenfoot\@empty
+  \def\@oddhead{\JCSSHeader{\JCSSShortTitle\enspace--\enspace Unpublished}{Page \thepage\ of \PreviousTotalPages}}%
+  \def\@evenhead{\JCSSHeader{Page \thepage\ of \PreviousTotalPages}{\JCSSShortTitle\enspace--\enspace Unpublished}}%
+}
+\def\ps@jcssfirst{\let\@oddhead\@empty\let\@evenhead\@empty\let\@oddfoot\@empty\let\@evenfoot\@empty}
+\pagestyle{jcsspublished}
+\renewcommand\normalsize{\@setfontsize\normalsize{10bp}{12bp}\abovedisplayskip10bp plus2bp minus2bp\belowdisplayskip10bp plus2bp minus2bp}
+\renewcommand\small{\@setfontsize\small{8bp}{9.5bp}}
+\renewcommand\footnotesize{\@setfontsize\footnotesize{8bp}{9.5bp}}
+\renewcommand\scriptsize{\@setfontsize\scriptsize{8bp}{9.5bp}}
+\renewcommand\section{\@startsection{section}{1}{\z@}{-24bp plus -2bp minus -2bp}{10bp}{\sffamily\bfseries\fontsize{11bp}{13bp}\selectfont\raggedright}}
+\renewcommand\subsection{\@startsection{subsection}{2}{\z@}{-18bp plus -2bp minus -2bp}{8bp}{\JCSSSemibold\fontsize{10bp}{12bp}\selectfont\raggedright}}
+\renewcommand\subsubsection{\@startsection{subsubsection}{3}{\z@}{-14bp plus -2bp minus -2bp}{6bp}{\sffamily\itshape\fontsize{10bp}{12bp}\selectfont\raggedright}}
+\renewcommand\figurecaptionfont{\normalfont\fontsize{8bp}{9.5bp}\selectfont}
+\renewcommand\tablecaptionfont{\normalfont\fontsize{8bp}{9.5bp}\selectfont}
+\long\def\@figurecaption#1#2{{\figurecaptionfont{\JCSSSemibold #1}\hskip.7em#2\par}}
+\long\def\@tablecaption#1#2{{\tablecaptionfont\raggedright{\JCSSSemibold #1}\hskip2mm#2\vphantom{y}\par}}
+% Long tables have a separate caption path; retain the same caption typography.
+\@ifpackageloaded{longtable}{%
+  \setlength{\LTcapwidth}{\textwidth}%
+  \def\LT@makecaption#1#2#3{%
+    \LT@mcol\LT@cols c{\hbox to\z@{\hss\parbox[t]\LTcapwidth{%
+      \tablecaptionfont\raggedright#1{{\JCSSSemibold #2}\hskip2mm}#3\par\vskip\baselineskip}\hss}}}%
+}{}
+\renewcommand\bibfont{\normalfont\fontsize{8bp}{9.5bp}\selectfont}
+\renewcommand\bibnumfmt[1]{#1.\hfill}
+\setlength{\bibsep}{0bp}
+\setlength{\bibhang}{17bp}
+% Natbib's numeric list computes its own margin; use the measured 17 bp indent.
+\let\JCSSOriginalBibSetNum\NAT@bibsetnum
+\def\NAT@bibsetnum#1{\JCSSOriginalBibSetNum{#1}\setlength{\leftmargin}{17bp}\setlength{\labelsep}{\dimexpr17bp-\labelwidth\relax}}
+\hypersetup{colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue}
+\AtBeginDocument{\normalsize\pagestyle{jcsspublished}\if@twocolumn\errmessage{Published JCSS layout must be single column}\else\typeout{JCSS_SINGLE_COLUMN_CONFIRMED}\fi}
+\makeatother
+\raggedbottom
+\newcommand\JCSSMakeTitle{%
+  \begin{titlepage}\thispagestyle{jcssfirst}%
+  \vspace*{-37bp}%
+  {\JCSSRunningFont\fontsize{8bp}{9.5bp}\selectfont\noindent Unpublished writing sample\par\noindent\JCSSRevision\par}%
+  \vspace{5.35bp}\hrule height0.99bp\relax
+  \noindent\colorbox{black!23}{\makebox[0.64\linewidth][l]{\sffamily\fontsize{8bp}{9.5bp}\selectfont\addfontfeatures{LetterSpace=6}RESEARCH ARTICLE}}\par
+  \vspace{20.66bp}%
+  {\JCSSTitleFont\fontsize{13bp}{15bp}\selectfont\raggedright\noindent\JCSSTitle\par}%
+  \vspace{16bp}%
+  {\JCSSSemibold\fontsize{10bp}{12bp}\selectfont\noindent\JCSSAuthor\textsuperscript{1}\par}%
+  \vspace{16bp}%
+  {\JCSSRunningFont\fontsize{8bp}{9.5bp}\selectfont\noindent Revised from the original master's research project.\par}%
+  \vspace{31bp}%
+  {\sffamily\bfseries\fontsize{10bp}{12bp}\selectfont\noindent Abstract\par}%
+  \vspace{2bp}%
+  {\normalsize\noindent\JCSSAbstract\par}%
+  \vspace{10bp}%
+  {\normalsize\noindent{\JCSSSemibold Keywords}\enspace\JCSSKeywords\par}%
+  \vfill
+  \noindent\rule{37mm}{0.57bp}\par\vspace{3bp}%
+  {\fontsize{8bp}{9.5bp}\selectfont\noindent\makebox[5mm][l]{\textsuperscript{1}}\parbox[t]{\dimexpr\linewidth-5mm\relax}{\JCSSAffiliation}\par}%
+  \end{titlepage}%
+  \pagestyle{jcsspublished}%
+}

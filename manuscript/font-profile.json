@@ -1,0 +1,16 @@
+{
+  "profile": "segoe",
+  "family": "Segoe UI",
+  "files": [
+    "times.ttf",
+    "timesbd.ttf",
+    "timesi.ttf",
+    "timesbi.ttf",
+    "segoeui.ttf",
+    "segoeuii.ttf",
+    "segoeuib.ttf",
+    "segoeuiz.ttf",
+    "seguisb.ttf"
+  ],
+  "approximation": "Title/header faces narrowed to 90%; Segoe UI substitutes for unavailable Myriad Pro"
+}
