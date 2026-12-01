@@ -1,0 +1,25 @@
+{
+  "source": "Manuscript analysis runner",
+  "original_source_sha256": "b954bc1da633687fdd16eb8a8512622446b521402da3ce9de07028ebf4d79003",
+  "portable_source": "run_analysis.R",
+  "changes": [
+    "Replace workspace-relative data and library paths with package-relative public inputs and optional environment library.",
+    "Replace private role-policy/history/R1.2 checks with hash-bound final public inputs; scientific tables unchanged.",
+    "Isolate each run and its immutable source under configured output/run-id.",
+    "Make elapsed-time ceiling configurable, default45 minutes; this does not alter formulas, initialization, random seeds or sampler controls.",
+    "Record resolved method-specific numeric controls; preserve original control.ergm call."
+  ],
+  "preserved": [
+    "GOV reference and all117 actors",
+    "Four scientific formulas, singleton omission and exact extended-MLE face offsets",
+    "Seeds134 for descriptions and123 for fitting/GOF",
+    "60iteration maximum;99percent convergence evidence;original burnin/interval/sample/effectiveSize arguments",
+    "1000GOF networks for accepted full fits; unavailable Wald tests for infinite terms",
+    "Terminal status cache protection and explicit selected full-model receipt"
+  ],
+  "figure_renderer": {
+    "original_source_sha256": "89483b552757ad829faae53d1a3406020b290b6dfd19cf32662ad26aba3d235b",
+    "portable_source": "render_figure.R",
+    "strategy": "Retain final pointer-free drawing code and fixed saved positions; replace path/input bindings only."
+  }
+}

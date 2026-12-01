@@ -1,0 +1,118 @@
+"scale","actor_id","name","main_role_cameo","role_model","role_descriptive","Mentions","Degree","Betweenness","Eigenvector","degree_rank"
+"report","A_51c6de96-cc62-4c5d-ab34-aa27f69dcfae","Ellen Johnson Sirleaf","GOV","Multiple","Multiple",126,92,2419.88875486562,1,1
+"report","A_f44cb8c2-ef42-47b5-b44a-fbbcf863d9f0","George Weah","GOV","Unknown","Multiple",45,61,658.56383063742,0.756918178503987,2
+"report","A_8c311ffd-a191-4bea-9a28-d3ea97297e6b","Charles Taylor","CRM","Others","Others",61,59,1357.29653240031,0.555321598699674,3
+"report","A_2205a9e2-b904-4483-97aa-c0e1c09434fd","Joseph Boakai","GOV","Multiple","Multiple",7,43,173.608427309596,0.614391027093761,4
+"report","A_77700dbb-50ea-4bb2-b967-e340a560b5ce","Charles Gyude Bryant","GOV","Government","Government",68,41,380.123980958169,0.391004257834222,5
+"report","A_1a236b4c-1327-4d6f-870a-383a3fde99c7","Farid Zarif","IGO","Others","Others",7,40,203.86928989403,0.596581384408784,6
+"report","A_5bab457a-39d3-4f1c-be76-c133c6fa889f","Jewel Howard Taylor","LEG","Multiple","Multiple",6,36,134.817188361232,0.537692189114125,7
+"report","A_398f9d71-bcf1-47f4-8836-314dd8872fc5","Abdulsalami Abubakar","IGO","Others","Others",7,30,222.961543720891,0.302736073865449,8
+"report","A_b672fbfe-dca5-4aa5-8fbb-6d4db16d2e15","Alan Doss","IGO","Multiple","Multiple",9,29,108.072046180851,0.30107779790656,9
+"report","A_99772835-0e22-43a5-94a3-62912df12415","Prince Johnson","LEG","Multiple","Multiple",4,29,50.7417524185481,0.415760380338698,10
+"report","A_9adae917-31c2-4495-b3bd-345086060c78","Charles Brumskine","PTY","Multiple","Multiple",4,29,41.9852542459893,0.459004409591028,11
+"report","A_dcdc17ec-e432-44d1-9cbc-8f902a81a968","Karin Landgren","IGO","Multiple","Multiple",9,28,122.388007349822,0.367249293470392,12
+"report","A_5fceb40c-5bff-4e3e-9037-d02a70d824e9","Varney Sherman","CRM","Unknown","Multiple",4,27,63.7777777777778,0.380576821630866,13
+"report","A_766cc0fd-ed8a-40ec-839a-b1a6dada9ed1","Olusegun Obasanjo","GOV","Multiple","Multiple",3,26,164.647166700951,0.412340505221603,14
+"report","A_f92d9eb4-0ae0-4b94-b96e-2f202720bbb5","Sekou Damate Conneh","INS","Multiple","Multiple",17,25,142.940637079273,0.267034763543639,15
+"report","A_29492fef-6c36-4b98-84b5-74ab81aad158","Benoni Urey","PTY","Multiple","Multiple",3,24,120.573471775688,0.397543767095043,16
+"report","A_84745b94-d954-4bca-b8d2-5d1c0f489af9","Kufuor","GOV","Multiple","Multiple",3,23,60.0183728584343,0.275807825174205,17
+"report","A_322b94fb-f136-429a-975f-0bba97b295bf","Alex Tyler","CRM","Multiple","Multiple",3,22,69.2907374088947,0.355995364936484,18
+"report","A_b6ea003f-f1fb-447e-b549-e16b524de6c2","Kabineh Jan'eh","GOV","Multiple","Multiple",5,22,53.9920092365277,0.254691169183131,19
+"report","A_ad885c30-2c41-429e-8ce8-ff368bc60e9c","Ahmad Tejan Kabbah","GOV","Government","Government",5,22,45.0558548209162,0.263357219252157,20
+"report","A_a63b3fd5-0f93-468c-a916-71529264be9c","Edwin Snowe","LEG","Multiple","Multiple",15,22,34.3151154401154,0.260232260699832,21
+"report","A_3e52d911-f499-4695-8288-6cebb6edf5b1","Aisha Keita Conneh","INS","Rebel","Rebel",7,21,44.1122536784454,0.205311697635031,22
+"report","A_5c768c41-be9e-4b14-a3fc-f3622183bed3","Lasana Conté","GOV","Government","Government",4,21,42.8283594496652,0.254934531904757,23
+"report","A_486a684c-d79d-4076-a847-002024e484b1","Alassane Ouattara","GOV","Government","Government",3,19,40.2022433872623,0.329501455067128,24
+"report","A_91b3b68a-8e7c-45db-bfaf-c76fe2c89343","Jacques Paul Klein","IGO","Multiple","Multiple",10,19,36.6786558984511,0.176768552179831,25
+"report","A_bd53625a-16ef-40bf-af79-b0cea8a2d0c1","Ellen Margrethe Løj","IGO","Multiple","Multiple",11,19,34.8135962509088,0.282754069336236,26
+"report","A_04e756a3-88be-424b-85ed-fd7133e6cae0","Faure Gnassingbé","IGO","Multiple","Multiple",2,19,22.1262839277964,0.351659164837811,27
+"report","A_e7b193e7-3b47-4ef2-94bc-99f677c6db9e","Henry Costa","MED","Others","Others",2,17,5.77777777777778,0.24294006980158,28
+"report","A_ca260091-7d01-4863-b596-87744a29d97f","Robert Sirleaf","GOV","Multiple","Multiple",4,17,5.77777777777778,0.24294006980158,29
+"report","A_5607ed10-1c79-40dc-afa2-f2b23c721a41","Ahmedou Ould-Abdallah","IGO","United Nations","United Nations",2,16,13.6904971273542,0.249111116343115,30
+"report","A_54f5033a-8382-435c-8ed2-48f0aca53d9b","Alexander Cummings","PTY","Others","Others",1,16,0,0.247942291170993,31
+"report","A_667fe7bc-1484-4eca-974e-a8bee6985b6e","Amarah Konneh","GOV","Government","Government",1,16,0,0.247942291170993,32
+"report","A_aab608d0-4369-4519-bf03-6c864f591a8e","Benedict Sannoh","ELI","Others","Others",1,16,0,0.247942291170993,33
+"report","A_010824a2-7f74-4bdc-9ea7-f987c3bff590","Boima Kamara","GOV","Government","Government",1,16,0,0.247942291170993,34
+"report","A_8050b7f0-5a21-40d8-b6bf-9920b284b830","Frederick Cherue","GOV","Multiple","Multiple",1,16,0,0.247942291170993,35
+"report","A_ed81a053-3318-4122-b7bd-1df62f6421c8","Macharia Kamau","IGO","Others","Others",1,16,0,0.247942291170993,36
+"report","A_54e44a82-b501-4d1d-9b04-2c0fee4a46ba","Marcel de Souza","IGO","Others","Others",1,16,0,0.247942291170993,37
+"report","A_f07d919e-fb7b-4f08-b27d-1a67441f3bb6","Miatta Beyslow","ELI","Others","Others",2,16,0,0.247942291170993,38
+"report","A_cdfa03cc-5ba4-4568-806b-5cba6e7e64b8","Nelson Williams","BUS","Others","Others",1,16,0,0.247942291170993,39
+"report","A_55ab418a-1162-4f27-8f9b-2589aa730527","Simeon Freeman","OPP","Others","Others",1,16,0,0.247942291170993,40
+"report","A_05825ed2-318a-483d-9965-bd6b2870a996","Vanderlark Patricks","CVL","Others","Others",1,16,0,0.247942291170993,41
+"report","A_03944ee0-7258-4d55-9ed4-f1f18fd65649","William Tolbert III","CVL","Others","Others",1,16,0,0.247942291170993,42
+"report","A_417f563b-586b-4502-9f74-197c1b32a274","Alpha Condé","IGO","Multiple","Multiple",1,15,0,0.297619517097098,43
+"report","A_bb04ac2b-d9c1-40f5-8c2f-48643e0387cd","Amina J. Mohammed","IGO","United Nations","United Nations",1,15,0,0.297619517097098,44
+"report","A_a35fe0b5-423b-45db-ae1a-165dbd8ed483","Emmanuel Macron","GOV","Government","Government",1,15,0,0.297619517097097,45
+"report","A_947f5dfe-9b42-4e25-8a8d-844098a329f6","Macky Sall","GOV","Government","Government",1,15,0,0.297619517097097,46
+"report","A_a35ef549-1e99-444a-a369-ef544948617a","Mohamed Ibn Chambas","IGO","Others","Others",1,15,0,0.297619517097098,47
+"report","A_c8d5d82e-121b-4c70-8d3e-42539374a369","Muhammadu Buhari","GOV","Government","Government",1,15,0,0.297619517097097,48
+"report","A_9af347c5-90a5-4ed2-8b5d-f69df28c0578","Nelson Mandela","GOV","Unknown","Unknown",1,15,0,0.297619517097097,49
+"report","A_ba00f943-d214-43a1-b3ae-0be7c9b7f614","Yacoub El","IGO","United Nations","United Nations",1,15,0,0.297619517097097,50
+"report","A_898c43ca-ee3d-4ba0-a582-2e76e5207f02","Augustine Kpehe Ngafuan","GOV","Government","Government",2,13,0,0.27040372453408,51
+"report","A_525b57f6-6582-4d59-ba4a-57602ff7cea3","Henrique Tokpa","GOV","Government","Government",2,13,0,0.27040372453408,52
+"report","A_209f87fc-6ab0-4bea-ab8a-dbdaa30d8340","Joseph Mills Jones","GOV","Government","Government",1,13,0,0.27040372453408,53
+"report","A_ae3a6c2c-e0bc-4fee-b32c-04c8a6b2eec3","Marjon Kamara","GOV","Multiple","Multiple",1,13,0,0.27040372453408,54
+"report","A_70b4b900-f8ca-46bf-aa5f-e47e4e4009da","Morris Dukuly","GOV","Government","Government",1,13,0,0.27040372453408,55
+"report","A_f09eab64-eed6-49cc-b9ed-f1eb969093b9","Leymah Gbowee","CVL","Others","Others",3,12,8.26796536796537,0.19416897514616,56
+"report","A_aedba7f3-0126-4ecf-9bb9-6b6b76a6e205","George Koukou","INS","Multiple","Multiple",2,12,2,0.186800378648277,57
+"report","A_9df2bd48-15b0-4111-9d9f-7b3d8f635d0b","Christopher Neyor","GOV","Multiple","Multiple",2,12,0,0.190428204009147,58
+"report","A_1c8fcaec-271d-4f6e-9f0b-8c5cc6861230","Fomba Sirleaf","COP","Government","Government",1,12,0,0.190428204009147,59
+"report","A_9dfc5987-e096-4907-b1a2-6a9495ce6b75","Gbehzongar Findley","LEG","Parliament","Parliament",1,12,0,0.190428204009147,60
+"report","A_2d9c4fbc-a710-4d15-8938-ba2070301207","Nathaniel McGill","PTY","Others","Others",1,12,0,0.190428204009147,61
+"report","A_0a8e2456-9812-4777-8aac-8e8f61e484f9","Octavin Williams","MED","Multiple","Multiple",1,12,0,0.190428204009147,62
+"report","A_273bccd1-7c01-4749-b95c-88f5846b12de","Prince Tokpa","LEG","Parliament","Parliament",1,12,0,0.190428204009147,63
+"report","A_fae603f1-89b0-4223-ab58-53593a674b15","Winston Tubman","PTY","Others","Others",5,11,6.37577009447324,0.186866206040608,64
+"report","A_ba2e937d-6e20-4711-950a-1afa65ae8bc0","Charles Bennie","INS","Multiple","Multiple",3,11,0,0.13198237639102,65
+"report","A_05f4259d-a197-4803-919e-8a51dbbe1599","Chayee Doe","INS","Rebel","Rebel",2,11,0,0.13198237639102,66
+"report","A_9024846d-f2a4-426b-9cd5-1b5f79c9e4b2","Emmanuel Shaw","ELI","Others","Others",2,11,0,0.143782010133546,67
+"report","A_2fe8b30d-d9e7-47b8-8474-d98bf7676f0e","Gnassingbé Eyadéma","GOV","Government","Government",1,11,0,0.13198237639102,68
+"report","A_f29c14d5-3828-4b0c-8be9-477562114222","Thabo Mbeki","GOV","Government","Government",1,11,0,0.13198237639102,69
+"report","A_d4efd68b-b2e1-40a8-bc53-4ac5516dfd86","Armah Jallah","LEG","Parliament","Parliament",1,10,0,0.179178166839713,70
+"report","A_0ee297c3-0a69-4d6d-9085-5e2e6177bf9b","Christiana Tah","GOV","Government","Government",1,10,0,0.179178166839713,71
+"report","A_b33815dd-5472-441d-92c4-496b8a2ac16f","Helen Nah","MED","Others","Others",1,10,0,0.179178166839713,72
+"report","A_1d49378d-7060-4735-8dc7-7df2b718ab38","Shaki Kamara","CVL","Others","Others",2,10,0,0.179178166839713,73
+"report","A_3479c2e7-2cc9-4cc9-a6e3-e004ace291ec","Moustapha Soumaré","IGO","United Nations","United Nations",2,9,3.81904761904762,0.142830755478129,74
+"report","A_3d9347cd-b0bd-4bc2-9da3-24014cccc7ef","Abou Moussa","IGO","United Nations","United Nations",2,9,1.6020202020202,0.104852101037087,75
+"report","A_ac0bed94-b03e-4559-83d0-5de00e6216ce","Angela Merkel","GOV","Government","Government",1,9,0,0.170600510436846,76
+"report","A_24275a59-17d4-40de-b35d-bf25cbf32c5f","George W. Bush","GOV","Government","Government",2,9,0,0.170600510436846,77
+"report","A_d92218c4-0023-4d66-a412-fd8cb4b1b905","Adolf Ogi","IGO","Others","Others",1,8,0,0.118278576203889,78
+"report","A_98c0b0a3-6287-4ebe-be83-01262651f520","Andrew Dorbor","CRM","Others","Others",1,8,0,0.128994295238375,79
+"report","A_f7a4ecf1-db7e-4bfb-a724-3f25f59fc3af","Antonio Vigilante","IGO","United Nations","United Nations",1,8,0,0.189647770412228,80
+"report","A_2e8d7f28-08ff-428b-a8e2-7e0047b0b3a2","Charles Julu","INS","Rebel","Rebel",1,8,0,0.128994295238375,81
+"report","A_cae21ea4-7d79-41e8-91bb-f44a1ac4e89a","Chris Massaquoi","COP","Government","Government",1,8,0,0.189791794467942,82
+"report","A_9eef3520-cc4c-4bbd-a013-b169bac163be","Frances Johnson-Morris","JUD","Multiple","Multiple",1,8,0,0.144569802884217,83
+"report","A_b84fa03f-b4c6-43f3-9e27-2d62df41209b","George Werner","GOV","Government","Government",1,8,0,0.189647770412228,84
+"report","A_6b08a0c1-06e6-4189-9dd1-0420e2460b60","Hu Jintao","GOV","Government","Government",2,8,0,0.118278576203889,85
+"report","A_c660b914-b369-4348-851f-4e11b1a95120","Isaac Wehyee Nyenabo","LEG","Multiple","Multiple",1,8,0,0.144569802884217,86
+"report","A_ec1fe5e2-cf14-49b3-9f0a-91bea387f322","James Fromayan","GOV","Government","Government",1,8,0,0.144569802884217,87
+"report","A_f1c656e2-c657-4b9a-b36a-eafab78b5ec5","Jerome Korkoya","GOV","Government","Government",4,8,0,0.189791794467942,88
+"report","A_15bcb797-2ed3-4f01-a50a-ddac0734c1e2","Mulbah Tokpah","LEG","Parliament","Parliament",1,8,0,0.144569802884217,89
+"report","A_627bd7b2-81d6-4d8a-a69c-0b4dc9446111","Samuel Doe","ELI","Others","Others",1,8,0,0.128994295238375,90
+"report","A_89cc2181-20e4-44f1-b777-c6d7247af461","Wesley Momo Johnson","GOV","Multiple","Multiple",1,8,0,0.118278576203889,91
+"report","A_9a2bca57-5cca-4d08-a243-b51fd6aa6421","Augustine Gbao","INS","Rebel","Rebel",1,7,0,0.032882562648462,92
+"report","A_a025d848-11d5-448f-a342-4144ce40adfc","Charlotte Abaka","CVL","Others","Others",2,7,0,0.155372459883704,93
+"report","A_c0fbdbb8-ead0-4d83-864f-3bcc0a34ee4c","Foday Sankoh","REB","Rebel","Rebel",2,7,0,0.032882562648462,94
+"report","A_3f0c8930-2c1d-4dc9-8907-04be3456b815","Issa Sesay","INS","Multiple","Multiple",1,7,0,0.032882562648462,95
+"report","A_dddee831-d811-41de-8a6c-563aefc920f1","Morris Kallon","INS","Rebel","Rebel",1,7,0,0.032882562648462,96
+"report","A_3c8e6353-9b5b-4071-93e0-796e7ad3693d","Moses Blah","GOV","Government","Government",1,7,0,0.032882562648462,97
+"report","A_bd0512f9-5806-435a-a47e-9df7c25b578e","Paolo Bangura","PTY","Others","Others",1,7,0,0.032882562648462,98
+"report","A_c0431cdd-8e73-42d4-9c9f-d63a90889ba9","Sam “Mosquito” Bockarie","REB","Rebel","Rebel",4,7,0,0.032882562648462,99
+"report","A_1f8dde03-7d68-48bb-a554-6cff52ba6a59","Seth Obeng","IGO","Others","Others",1,7,0,0.104210115081491,100
+"report","A_3fd144cd-653a-4aff-9e6b-3189cdfddea0","Donald Kaberuka","IGO","Others","Others",1,6,0,0.10106701737434,101
+"report","A_cafb23cf-b36c-42c2-b95e-cb22e5fe061c","Franklin Siakor","LEG","Multiple","Multiple",1,6,0,0.144177299417616,102
+"report","A_48b228e9-b05f-4333-9d82-d553e23bef01","Gloria Musu-Scott","JUD","Others","Others",1,6,0,0.139949132848433,103
+"report","A_153c10ac-c829-41ac-bf51-2d923a6ec142","Hans Dahlgren","IGO","Multiple","Multiple",1,6,0,0.0613511376961322,104
+"report","A_04dd6387-90c6-4216-8f7f-97f3bee34eaa","Hilary Benn","GOV","Government","Government",1,6,0,0.10106701737434,105
+"report","A_1f13bc9a-c776-4547-94ef-8f2cf912a3eb","Jackson Doe","GOV","Government","Government",1,6,0,0.0767892433223911,106
+"report","A_6fbdcd2a-91d5-405b-aa2c-ec79841402d0","Laveli Supuwood","GOV","Government","Government",1,6,0,0.0767892433223911,107
+"report","A_a61f94c9-f2e2-4209-b105-9271ae1058bf","Louise Arbour","IGO","Others","Others",1,6,0,0.0756117417871224,108
+"report","A_eccd98c4-9fec-4c7b-8c47-bfd8ed3c80de","Nana Akufo-Addo","GOV","Government","Government",1,6,0,0.0613511376961322,109
+"report","A_96ef866e-b2a1-4d54-b0ba-ba42a674af22","Paul Wolfowitz","IGO","Others","Others",1,6,0,0.10106701737434,110
+"report","A_af9e0ed5-3009-496e-a081-6f52f4348b53","Steinar Bjornsson","IGO","Others","Others",1,6,0,0.0756117417871224,111
+"report","A_a252d3c1-35c3-483d-95d1-280fdf17bccd","Thomas Yaya Nimely","INS","Multiple","Multiple",1,5,0,0.0586706472249396,112
+"report","A_60627f41-b9a5-42d5-a19f-aecca163c78e","Gladys Johnson","JUD","Multiple","Multiple",1,4,0,0.0775195848105525,113
+"report","A_e49d2b41-e620-4f85-85d5-63efe3d5b3dc","Mark Van Bockstael","BUS","Multiple","Multiple",3,4,0,0.0454438157144663,114
+"report","A_a25852b8-a0e8-469f-9fec-b2d897b43921","Rodney Sieh","MED","Others","Others",6,4,0,0.0775195848105525,115
+"report","A_954bbe12-aed8-4229-bf0e-c0e229843634","Alhaji Kromah","INS","Rebel","Rebel",1,3,0,0.0685123526077603,116
+"report","A_d23122da-53ed-4374-af08-870aa2d7f8b0","BAN Ki-moon","IGO","Others","Others",1,0,0,1.42866196174713e-20,117

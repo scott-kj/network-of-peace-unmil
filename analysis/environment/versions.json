@@ -1,0 +1,21 @@
+{
+  "R": "4.6.1",
+  "packages": {
+    "igraph": "2.3.3",
+    "network": "1.20.0",
+    "ergm": "4.12.0",
+    "jsonlite": "2.0.0",
+    "digest": "0.6.39",
+    "coda": "0.19-4.1",
+    "Rglpk": "0.6-5.1",
+    "slam": "0.1-56"
+  },
+  "Python": "3 (standard library for preparation/export; numpy for independent eigenvector verification; Pillow for image verification)",
+  "platform_used": "Windows 11 x64, UCRT R, LAPACK3.12.1",
+  "library_selection": "Standard R library paths, optionally NETWORK_OF_PEACE_R_LIBRARY; no installation performed by runner.",
+  "transitive_dependency_count": 41,
+  "lockfile": "renv.lock",
+  "captured_from": "Installed analysis package DESCRIPTION records, resolving Depends/Imports/LinkingTo recursively; base packages supplied by R.",
+  "clean_restoration_tested": false,
+  "renv_installed_locally": "1.2.4"
+}

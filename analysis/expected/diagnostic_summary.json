@@ -1,0 +1,196 @@
+{
+  "sentence": {
+    "scale": "sentence",
+    "capacity_policy": "all_recorded_capacities",
+    "role_freeze_sha256": "1ee8acd32a994e1593b4fae494d170926cd85d46c525c1a0a1504ca8cf416b89",
+    "simulations": 1000,
+    "numerical_convergence_status": "CONVERGED_WITH_BOUNDARY_PARAMETERS",
+    "numerical_criterion_met": true,
+    "numerical_stopping_evidence": "Convergence test p-value: < 0.0001. Converged with 99% confidence.",
+    "computational_gof_status": "COMPLETE",
+    "structural_fit_status": "POINTWISE_DISCREPANCIES_REQUIRING_QUALIFICATION",
+    "finite_parameter_ess_min": 732.005776778334,
+    "finite_parameter_ess_max": 3956.40243937077,
+    "lag1_autocorrelation_max": 0.6500326322465,
+    "boundary_parameters": ["nodematch.main_role_cameo.BUS", "nodematch.main_role_cameo.COP", "nodematch.main_role_cameo.CVL", "nodematch.main_role_cameo.ELI", "nodematch.main_role_cameo.JUD", "nodematch.main_role_cameo.MED", "nodematch.main_role_cameo.REB"],
+    "unidentifiable_singleton_matching": "OPP",
+    "observed_isolates": 35,
+    "simulated_isolates_mean": 43.663,
+    "simulated_isolates_min": 21,
+    "simulated_isolates_max": 67,
+    "outside_pointwise_95_count": 8,
+    "outside_pointwise_95_bins": [
+      {
+        "statistic": "deg",
+        "bin": "1",
+        "observed": 36,
+        "simulated_q025": 8,
+        "simulated_q975": 29
+      },
+      {
+        "statistic": "deg",
+        "bin": "18",
+        "observed": 1,
+        "simulated_q025": 0,
+        "simulated_q975": 0
+      },
+      {
+        "statistic": "espart",
+        "bin": "1",
+        "observed": 30,
+        "simulated_q025": 32,
+        "simulated_q975": 90.025
+      },
+      {
+        "statistic": "espart",
+        "bin": "2",
+        "observed": 4,
+        "simulated_q025": 8,
+        "simulated_q975": 66
+      },
+      {
+        "statistic": "espart",
+        "bin": "4",
+        "observed": 12,
+        "simulated_q025": 0,
+        "simulated_q975": 11
+      },
+      {
+        "statistic": "espart",
+        "bin": "6",
+        "observed": 25,
+        "simulated_q025": 0,
+        "simulated_q975": 1
+      },
+      {
+        "statistic": "espart",
+        "bin": "7",
+        "observed": 1,
+        "simulated_q025": 0,
+        "simulated_q975": 0
+      },
+      {
+        "statistic": "espart",
+        "bin": "9",
+        "observed": 3,
+        "simulated_q025": 0,
+        "simulated_q975": 0
+      }
+    ],
+    "outside_full_simulation_range_count": 2,
+    "outside_full_simulation_range_bins": [
+      {
+        "statistic": "espart",
+        "bin": "6",
+        "observed": 25,
+        "simulated_min": 0,
+        "simulated_max": 5
+      },
+      {
+        "statistic": "espart",
+        "bin": "9",
+        "observed": 3,
+        "simulated_min": 0,
+        "simulated_max": 0
+      }
+    ],
+    "pointwise_notice": "Pointwise simulation envelopes are descriptive diagnostics, not multiplicity-adjusted omnibus hypothesis tests.",
+    "numerical_notice": "The stopping criterion, MCMC dependence and structural goodness of fit are assessed separately."
+  },
+  "paragraph": {
+    "scale": "paragraph",
+    "capacity_policy": "all_recorded_capacities",
+    "role_freeze_sha256": "1ee8acd32a994e1593b4fae494d170926cd85d46c525c1a0a1504ca8cf416b89",
+    "simulations": 1000,
+    "numerical_convergence_status": "CONVERGED_WITH_BOUNDARY_PARAMETERS",
+    "numerical_criterion_met": true,
+    "numerical_stopping_evidence": "Convergence test p-value: < 0.0001. Converged with 99% confidence.",
+    "computational_gof_status": "COMPLETE",
+    "structural_fit_status": "POINTWISE_DISCREPANCIES_REQUIRING_QUALIFICATION",
+    "finite_parameter_ess_min": 832.470383038286,
+    "finite_parameter_ess_max": 3305.76408151932,
+    "lag1_autocorrelation_max": 0.6795524817948,
+    "boundary_parameters": ["nodematch.main_role_cameo.BUS", "nodematch.main_role_cameo.COP", "nodematch.main_role_cameo.CVL", "nodematch.main_role_cameo.ELI", "nodematch.main_role_cameo.JUD", "nodematch.main_role_cameo.REB"],
+    "unidentifiable_singleton_matching": "OPP",
+    "observed_isolates": 21,
+    "simulated_isolates_mean": 41.615,
+    "simulated_isolates_min": 15,
+    "simulated_isolates_max": 88,
+    "outside_pointwise_95_count": 6,
+    "outside_pointwise_95_bins": [
+      {
+        "statistic": "deg",
+        "bin": "2",
+        "observed": 24,
+        "simulated_q025": 5,
+        "simulated_q975": 23
+      },
+      {
+        "statistic": "deg",
+        "bin": "3",
+        "observed": 22,
+        "simulated_q025": 4,
+        "simulated_q975": 18
+      },
+      {
+        "statistic": "deg",
+        "bin": "28",
+        "observed": 1,
+        "simulated_q025": 0,
+        "simulated_q975": 0
+      },
+      {
+        "statistic": "espart",
+        "bin": "6",
+        "observed": 20,
+        "simulated_q025": 0,
+        "simulated_q975": 9
+      },
+      {
+        "statistic": "espart",
+        "bin": "9",
+        "observed": 3,
+        "simulated_q025": 0,
+        "simulated_q975": 1
+      },
+      {
+        "statistic": "espart",
+        "bin": "11",
+        "observed": 2,
+        "simulated_q025": 0,
+        "simulated_q975": 0
+      }
+    ],
+    "outside_full_simulation_range_count": 2,
+    "outside_full_simulation_range_bins": [
+      {
+        "statistic": "espart",
+        "bin": "6",
+        "observed": 20,
+        "simulated_min": 0,
+        "simulated_max": 18
+      },
+      {
+        "statistic": "espart",
+        "bin": "11",
+        "observed": 2,
+        "simulated_min": 0,
+        "simulated_max": 1
+      }
+    ],
+    "pointwise_notice": "Pointwise simulation envelopes are descriptive diagnostics, not multiplicity-adjusted omnibus hypothesis tests.",
+    "numerical_notice": "The stopping criterion, MCMC dependence and structural goodness of fit are assessed separately."
+  },
+  "report": {
+    "scale": "report",
+    "capacity_policy": "all_recorded_capacities",
+    "role_freeze_sha256": "1ee8acd32a994e1593b4fae494d170926cd85d46c525c1a0a1504ca8cf416b89",
+    "numerical_convergence_status": "STOPPED_RESOURCE_LIMIT",
+    "numerical_criterion_met": false,
+    "computational_gof_status": "NOT_RUN_NO_ACCEPTED_FULL_MODEL",
+    "structural_fit_status": "NOT_ASSESSED",
+    "simulations": 0,
+    "reason": "reached elapsed time limit",
+    "interpretation": "No accepted full-model coefficients or structural goodness-of-fit conclusion is available."
+  }
+}

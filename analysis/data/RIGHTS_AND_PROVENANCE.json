@@ -1,0 +1,13 @@
+{
+  "status": "raw report text redistribution remains unresolved in the source review",
+  "source_review_sha256": "9ac42fbd4d3062c47288c19ba6f4b9ba4cafda19ebea7a5a1d98e38b7e045cb9",
+  "unresolved_report_ids": [
+    "S_2004_428_E",
+    "S_2017_282_E"
+  ],
+  "reason": "The archived review identified attributed third-party contributions; it does not authorize redistribution of the full extracted corpus.",
+  "included": "Author-derived actor identifiers, approved classifications, mention metadata, incidence context identifiers, network projections and aggregate numerical results. Official report URLs and source-text hashes are supplied.",
+  "excluded": "Raw PDFs, full extracted text, canonical paragraph text, private annotation profiles, human-review history, original model objects and local logs.",
+  "license_notice": "No new open license is asserted for these data or for UN/third-party source text. Repository availability does not transfer third-party rights.",
+  "scope_limitation": "The public bundle reproduces analysis from frozen accepted mentions and role classifications. It does not rerun LLM extraction or independently re-adjudicate annotations."
+}

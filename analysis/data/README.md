@@ -1,0 +1,13 @@
+# Frozen analytical inputs for Revision 1.4
+
+These inputs preserve the 117 actors, 578 accepted named occurrences and 41 reports used by the paper. `nodes.csv` holds the final author-approved CAMEO classifications and mention counts. `main_role_cameo.csv` retains the numerical classification audit and claim identifiers; the final assignments are inputs to this reproducibility bundle. They are not newly inferred by the public runner.
+
+`occurrences.csv` records accepted actor occurrences and their sentence, paragraph and report identifiers. Its `surface` field contains the short matched actor name, not the surrounding paragraph. `canonical_units.json` supplies the complete 3,075-paragraph and 12,198-sentence inventory, nesting, offsets and paragraph-text hashes, including contexts without an accepted actor mention. It contains no source paragraphs. Offsets are paragraph-local, zero-based, half-open Unicode codepoint positions. `reports.csv` includes all 41 report dates and descriptive word counts. `source_manifest.csv` also records the excluded map-only corrigendum and links each source to its official UN document.
+
+The three adjacency files are symmetric weighted co-occurrence matrices with zero diagonal. Each shared unit contributes one count to an actor pair regardless of repeated mentions inside that unit. The analysis uses whether each weight is positive. All 117 actor columns remain, including isolates.
+
+Figure 1 uses the fixed positions and callouts in `network_layout.csv`, the common physical panel scale in `network_viewports.csv`, and `plot_configuration.json`. The final paper removes the old B callout while retaining Ban Ki-moon and the report isolate. Node positions, edges, roles and sizes are unchanged.
+
+The frozen assisted annotations came from scientific release `20261109_review_v1`, annotation freeze `20261103_completed_v1`, workflow A. Their original analysis-input SHA256 is `978e519e38681c6d73d9ec401e02638708519071fedb2ce2603cc2fcf94629b3`. Final role classification freeze SHA256 is `1ee8acd32a994e1593b4fae494d170926cd85d46c525c1a0a1504ca8cf416b89`. The role evidence includes current, former, future and unspecified capacities. The paper uses one approved role per actor; that is an analytical classification rather than a claim that every coded capacity applied throughout 2004–2018.
+
+No raw report text or private annotation history is included. See `RIGHTS_AND_PROVENANCE.json`. No new data or source-text license is asserted by this bundle. Every file used by the public runner is hash-bound in `input_manifest.json`; the manifest itself is excluded from its own hash list. Historical source paths are relative provenance labels only and are not runtime dependencies.

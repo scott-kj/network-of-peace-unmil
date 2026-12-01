@@ -1,0 +1,1676 @@
+{
+  "status": "MATCHES_REPORTED_PRECISION",
+  "checks": 262,
+  "differences": [],
+  "paper_sha256": "35af1af22fe4d8b5039a1031c19cf33dfce8eab37d8aa532de6c92cfb3c03acb",
+  "input_sha256": {
+    "centrality.csv": "4b8cea742d8756b8ea75560586cbba8e97a40779bfa6a5634d513d9dd911b0fa",
+    "centralization.csv": "dfa716bcd6b4d716fa8a5e2cda5959e7127f6e3f31f02db406acd67496077d0e",
+    "coefficients.csv": "bae87fc922e6202d19624eb3aead97108b9347de240fda791ff3c1590fdb000e",
+    "gof_comparison.csv": "0b3efcf6efc26d033143ec20ce637cc8eea30a5bd334f712954f165a6c436329",
+    "model_fit.csv": "34ffce771113d1ea754796f2d45dd1f4cce5c249982566dc356b95739f060cc8",
+    "network_summary.csv": "61cb0e90db7c8311e835ac10535ce910af848233df6e9af42455ae08bf1c5251",
+    "rank_stability.csv": "20d50c0243d653134499a1e2b11f2c1596d64408b5ef2941d66d4029ad66bf2f",
+    "role_mixing.csv": "0e4a8c535a88936578448c260d87b9650a6ffe485eff0f0ad801c1e00d460aa2"
+  },
+  "scope": "Both main-paper tables and selected coefficient/GOF prose; no claim of complete prose or scientific validation.",
+  "interpretation": "Archived comparisons should match. New stochastic fits may differ; do not replace the paper automatically.",
+  "details": [
+    {
+      "check": "Table 1 row count",
+      "paper": 20,
+      "analysis": 20,
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 1 actor",
+      "paper": "Ellen Johnson Sirleaf",
+      "analysis": "Ellen Johnson Sirleaf",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 1 Mentions",
+      "paper": "126",
+      "analysis": "126",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 1 Degree",
+      "paper": "28",
+      "analysis": "28",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 1 Betweenness",
+      "paper": "1454.68",
+      "analysis": "1454.68",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 1 Eigenvector",
+      "paper": "0.905",
+      "analysis": "0.905",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 2 actor",
+      "paper": "George Weah",
+      "analysis": "George Weah",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 2 Mentions",
+      "paper": "45",
+      "analysis": "45",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 2 Degree",
+      "paper": "24",
+      "analysis": "24",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 2 Betweenness",
+      "paper": "805.16",
+      "analysis": "805.16",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 2 Eigenvector",
+      "paper": "1.000",
+      "analysis": "1.000",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 3 actor",
+      "paper": "Charles Gyude Bryant",
+      "analysis": "Charles Gyude Bryant",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 3 Mentions",
+      "paper": "68",
+      "analysis": "68",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 3 Degree",
+      "paper": "15",
+      "analysis": "15",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 3 Betweenness",
+      "paper": "321.98",
+      "analysis": "321.98",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 3 Eigenvector",
+      "paper": "0.307",
+      "analysis": "0.307",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 4 actor",
+      "paper": "Joseph Boakai",
+      "analysis": "Joseph Boakai",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 4 Mentions",
+      "paper": "7",
+      "analysis": "7",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 4 Degree",
+      "paper": "13",
+      "analysis": "13",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 4 Betweenness",
+      "paper": "158.67",
+      "analysis": "158.67",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 4 Eigenvector",
+      "paper": "0.768",
+      "analysis": "0.768",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 5 actor",
+      "paper": "Augustine Kpehe Ngafuan",
+      "analysis": "Augustine Kpehe Ngafuan",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 5 Mentions",
+      "paper": "2",
+      "analysis": "2",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 5 Degree",
+      "paper": "10",
+      "analysis": "10",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 5 Betweenness",
+      "paper": "213.00",
+      "analysis": "213.00",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 5 Eigenvector",
+      "paper": "0.554",
+      "analysis": "0.554",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 6 actor",
+      "paper": "Kufuor",
+      "analysis": "Kufuor",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 6 Mentions",
+      "paper": "3",
+      "analysis": "3",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 6 Degree",
+      "paper": "10",
+      "analysis": "10",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 6 Betweenness",
+      "paper": "70.52",
+      "analysis": "70.52",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 6 Eigenvector",
+      "paper": "0.276",
+      "analysis": "0.276",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 7 actor",
+      "paper": "Prince Johnson",
+      "analysis": "Prince Johnson",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 7 Mentions",
+      "paper": "4",
+      "analysis": "4",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 7 Degree",
+      "paper": "10",
+      "analysis": "10",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 7 Betweenness",
+      "paper": "68.97",
+      "analysis": "68.97",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 7 Eigenvector",
+      "paper": "0.673",
+      "analysis": "0.673",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 8 actor",
+      "paper": "Charles Brumskine",
+      "analysis": "Charles Brumskine",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 8 Mentions",
+      "paper": "4",
+      "analysis": "4",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 8 Degree",
+      "paper": "10",
+      "analysis": "10",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 8 Betweenness",
+      "paper": "56.22",
+      "analysis": "56.22",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 8 Eigenvector",
+      "paper": "0.701",
+      "analysis": "0.701",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 9 actor",
+      "paper": "Jewel Howard Taylor",
+      "analysis": "Jewel Howard Taylor",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 9 Mentions",
+      "paper": "6",
+      "analysis": "6",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 9 Degree",
+      "paper": "10",
+      "analysis": "10",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 9 Betweenness",
+      "paper": "50.29",
+      "analysis": "50.29",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 9 Eigenvector",
+      "paper": "0.638",
+      "analysis": "0.638",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 10 actor",
+      "paper": "Olusegun Obasanjo",
+      "analysis": "Olusegun Obasanjo",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 10 Mentions",
+      "paper": "3",
+      "analysis": "3",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 10 Degree",
+      "paper": "9",
+      "analysis": "9",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 10 Betweenness",
+      "paper": "162.71",
+      "analysis": "162.71",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 10 Eigenvector",
+      "paper": "0.252",
+      "analysis": "0.252",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 11 actor",
+      "paper": "Sekou Damate Conneh",
+      "analysis": "Sekou Damate Conneh",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 11 Mentions",
+      "paper": "17",
+      "analysis": "17",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 11 Degree",
+      "paper": "9",
+      "analysis": "9",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 11 Betweenness",
+      "paper": "125.98",
+      "analysis": "125.98",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 11 Eigenvector",
+      "paper": "0.261",
+      "analysis": "0.261",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 12 actor",
+      "paper": "Charles Taylor",
+      "analysis": "Charles Taylor",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 12 Mentions",
+      "paper": "61",
+      "analysis": "61",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 12 Degree",
+      "paper": "8",
+      "analysis": "8",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 12 Betweenness",
+      "paper": "450.72",
+      "analysis": "450.72",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 12 Eigenvector",
+      "paper": "0.391",
+      "analysis": "0.391",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 13 actor",
+      "paper": "Benoni Urey",
+      "analysis": "Benoni Urey",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 13 Mentions",
+      "paper": "3",
+      "analysis": "3",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 13 Degree",
+      "paper": "8",
+      "analysis": "8",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 13 Betweenness",
+      "paper": "73.00",
+      "analysis": "73.00",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 13 Eigenvector",
+      "paper": "0.537",
+      "analysis": "0.537",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 14 actor",
+      "paper": "Joseph Mills Jones",
+      "analysis": "Joseph Mills Jones",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 14 Mentions",
+      "paper": "1",
+      "analysis": "1",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 14 Degree",
+      "paper": "7",
+      "analysis": "7",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 14 Betweenness",
+      "paper": "0.00",
+      "analysis": "0.00",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 14 Eigenvector",
+      "paper": "0.531",
+      "analysis": "0.531",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 15 actor",
+      "paper": "Abdulsalami Abubakar",
+      "analysis": "Abdulsalami Abubakar",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 15 Mentions",
+      "paper": "7",
+      "analysis": "7",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 15 Degree",
+      "paper": "6",
+      "analysis": "6",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 15 Betweenness",
+      "paper": "145.45",
+      "analysis": "145.45",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 15 Eigenvector",
+      "paper": "0.183",
+      "analysis": "0.183",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 16 actor",
+      "paper": "Aisha Keita Conneh",
+      "analysis": "Aisha Keita Conneh",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 16 Mentions",
+      "paper": "7",
+      "analysis": "7",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 16 Degree",
+      "paper": "6",
+      "analysis": "6",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 16 Betweenness",
+      "paper": "28.97",
+      "analysis": "28.97",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 16 Eigenvector",
+      "paper": "0.154",
+      "analysis": "0.154",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 17 actor",
+      "paper": "Alan Doss",
+      "analysis": "Alan Doss",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 17 Mentions",
+      "paper": "9",
+      "analysis": "9",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 17 Degree",
+      "paper": "5",
+      "analysis": "5",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 17 Betweenness",
+      "paper": "402.48",
+      "analysis": "402.48",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 17 Eigenvector",
+      "paper": "0.217",
+      "analysis": "0.217",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 18 actor",
+      "paper": "Sam \"Mosquito\" Bockarie",
+      "analysis": "Sam \"Mosquito\" Bockarie",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 18 Mentions",
+      "paper": "4",
+      "analysis": "4",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 18 Degree",
+      "paper": "5",
+      "analysis": "5",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 18 Betweenness",
+      "paper": "280.00",
+      "analysis": "280.00",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 18 Eigenvector",
+      "paper": "0.046",
+      "analysis": "0.046",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 19 actor",
+      "paper": "George Koukou",
+      "analysis": "George Koukou",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 19 Mentions",
+      "paper": "2",
+      "analysis": "2",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 19 Degree",
+      "paper": "5",
+      "analysis": "5",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 19 Betweenness",
+      "paper": "213.00",
+      "analysis": "213.00",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 19 Eigenvector",
+      "paper": "0.218",
+      "analysis": "0.218",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 20 actor",
+      "paper": "Edwin Snowe",
+      "analysis": "Edwin Snowe",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 20 Mentions",
+      "paper": "15",
+      "analysis": "15",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 20 Degree",
+      "paper": "5",
+      "analysis": "5",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 20 Betweenness",
+      "paper": "167.02",
+      "analysis": "167.02",
+      "matches": true
+    },
+    {
+      "check": "Table 1 rank 20 Eigenvector",
+      "paper": "0.141",
+      "analysis": "0.141",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 1 edges",
+      "paper": "-3.52 (0.07)",
+      "analysis": "-3.52 (0.07)",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 2 edges",
+      "paper": "-2.80 (0.13)",
+      "analysis": "-2.80 (0.13)",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 3 edges",
+      "paper": "-2.82 (0.30)",
+      "analysis": "-2.82 (0.30)",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 4 edges",
+      "paper": "-6.06 (0.34)",
+      "analysis": "-6.06 (0.34)",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 1 nodefactor.main_role_cameo.BUS",
+      "paper": "--",
+      "analysis": "--",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 2 nodefactor.main_role_cameo.BUS",
+      "paper": "-2.30 (1.01)",
+      "analysis": "-2.30 (1.01)",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 3 nodefactor.main_role_cameo.BUS",
+      "paper": "-2.17 (1.02)",
+      "analysis": "-2.17 (1.02)",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 4 nodefactor.main_role_cameo.BUS",
+      "paper": "-0.63 (0.65)",
+      "analysis": "-0.63 (0.65)",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 1 nodefactor.main_role_cameo.COP",
+      "paper": "--",
+      "analysis": "--",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 2 nodefactor.main_role_cameo.COP",
+      "paper": "-1.60 (0.72)",
+      "analysis": "-1.60 (0.72)",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 3 nodefactor.main_role_cameo.COP",
+      "paper": "-1.47 (0.74)",
+      "analysis": "-1.47 (0.74)",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 4 nodefactor.main_role_cameo.COP",
+      "paper": "-0.36 (0.45)",
+      "analysis": "-0.36 (0.45)",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 1 nodefactor.main_role_cameo.CRM",
+      "paper": "--",
+      "analysis": "--",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 2 nodefactor.main_role_cameo.CRM",
+      "paper": "0.11 (0.24)",
+      "analysis": "0.11 (0.24)",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 3 nodefactor.main_role_cameo.CRM",
+      "paper": "0.07 (0.32)",
+      "analysis": "0.07 (0.32)",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 4 nodefactor.main_role_cameo.CRM",
+      "paper": "0.00 (0.22)",
+      "analysis": "0.00 (0.22)",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 1 nodefactor.main_role_cameo.CVL",
+      "paper": "--",
+      "analysis": "--",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 2 nodefactor.main_role_cameo.CVL",
+      "paper": "-2.12 (0.58)",
+      "analysis": "-2.12 (0.58)",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 3 nodefactor.main_role_cameo.CVL",
+      "paper": "-1.98 (0.61)",
+      "analysis": "-1.98 (0.61)",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 4 nodefactor.main_role_cameo.CVL",
+      "paper": "-0.55 (0.40)",
+      "analysis": "-0.55 (0.40)",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 1 nodefactor.main_role_cameo.ELI",
+      "paper": "--",
+      "analysis": "--",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 2 nodefactor.main_role_cameo.ELI",
+      "paper": "-0.90 (0.37)",
+      "analysis": "-0.90 (0.37)",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 3 nodefactor.main_role_cameo.ELI",
+      "paper": "-0.74 (0.41)",
+      "analysis": "-0.74 (0.41)",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 4 nodefactor.main_role_cameo.ELI",
+      "paper": "-0.11 (0.26)",
+      "analysis": "-0.11 (0.26)",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 1 nodefactor.main_role_cameo.IGO",
+      "paper": "--",
+      "analysis": "--",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 2 nodefactor.main_role_cameo.IGO",
+      "paper": "-0.96 (0.17)",
+      "analysis": "-0.96 (0.17)",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 3 nodefactor.main_role_cameo.IGO",
+      "paper": "-1.68 (0.31)",
+      "analysis": "-1.68 (0.31)",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 4 nodefactor.main_role_cameo.IGO",
+      "paper": "-0.63 (0.21)",
+      "analysis": "-0.63 (0.21)",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 1 nodefactor.main_role_cameo.INS",
+      "paper": "--",
+      "analysis": "--",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 2 nodefactor.main_role_cameo.INS",
+      "paper": "-0.20 (0.17)",
+      "analysis": "-0.20 (0.17)",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 3 nodefactor.main_role_cameo.INS",
+      "paper": "-0.54 (0.29)",
+      "analysis": "-0.54 (0.29)",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 4 nodefactor.main_role_cameo.INS",
+      "paper": "-0.26 (0.21)",
+      "analysis": "-0.26 (0.21)",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 1 nodefactor.main_role_cameo.JUD",
+      "paper": "--",
+      "analysis": "--",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 2 nodefactor.main_role_cameo.JUD",
+      "paper": "-2.71 (1.00)",
+      "analysis": "-2.71 (1.00)",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 3 nodefactor.main_role_cameo.JUD",
+      "paper": "-2.58 (1.02)",
+      "analysis": "-2.58 (1.02)",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 4 nodefactor.main_role_cameo.JUD",
+      "paper": "-0.81 (0.70)",
+      "analysis": "-0.81 (0.70)",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 1 nodefactor.main_role_cameo.LEG",
+      "paper": "--",
+      "analysis": "--",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 2 nodefactor.main_role_cameo.LEG",
+      "paper": "-0.09 (0.18)",
+      "analysis": "-0.09 (0.18)",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 3 nodefactor.main_role_cameo.LEG",
+      "paper": "-0.16 (0.29)",
+      "analysis": "-0.16 (0.29)",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 4 nodefactor.main_role_cameo.LEG",
+      "paper": "-0.08 (0.21)",
+      "analysis": "-0.08 (0.21)",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 1 nodefactor.main_role_cameo.MED",
+      "paper": "--",
+      "analysis": "--",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 2 nodefactor.main_role_cameo.MED",
+      "paper": "-1.19 (0.42)",
+      "analysis": "-1.19 (0.42)",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 3 nodefactor.main_role_cameo.MED",
+      "paper": "-2.17 (0.74)",
+      "analysis": "-2.17 (0.74)",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 4 nodefactor.main_role_cameo.MED",
+      "paper": "-0.76 (0.48)",
+      "analysis": "-0.76 (0.48)",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 1 nodefactor.main_role_cameo.OPP",
+      "paper": "--",
+      "analysis": "--",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 2 nodefactor.main_role_cameo.OPP",
+      "paper": "-1.60 (1.01)",
+      "analysis": "-1.60 (1.01)",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 3 nodefactor.main_role_cameo.OPP",
+      "paper": "-1.47 (1.03)",
+      "analysis": "-1.47 (1.03)",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 4 nodefactor.main_role_cameo.OPP",
+      "paper": "-0.37 (0.61)",
+      "analysis": "-0.37 (0.61)",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 1 nodefactor.main_role_cameo.PTY",
+      "paper": "--",
+      "analysis": "--",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 2 nodefactor.main_role_cameo.PTY",
+      "paper": "-0.05 (0.21)",
+      "analysis": "-0.05 (0.21)",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 3 nodefactor.main_role_cameo.PTY",
+      "paper": "-0.01 (0.30)",
+      "analysis": "-0.01 (0.30)",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 4 nodefactor.main_role_cameo.PTY",
+      "paper": "0.02 (0.21)",
+      "analysis": "0.02 (0.21)",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 1 nodefactor.main_role_cameo.REB",
+      "paper": "--",
+      "analysis": "--",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 2 nodefactor.main_role_cameo.REB",
+      "paper": "-0.05 (0.35)",
+      "analysis": "-0.05 (0.35)",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 3 nodefactor.main_role_cameo.REB",
+      "paper": "-0.17 (0.44)",
+      "analysis": "-0.17 (0.44)",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 4 nodefactor.main_role_cameo.REB",
+      "paper": "-0.18 (0.29)",
+      "analysis": "-0.18 (0.29)",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 1 nodematch.main_role_cameo.BUS",
+      "paper": "--",
+      "analysis": "--",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 2 nodematch.main_role_cameo.BUS",
+      "paper": "--",
+      "analysis": "--",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 3 nodematch.main_role_cameo.BUS unavailable test",
+      "paper": [
+        "",
+        ""
+      ],
+      "analysis": [
+        "",
+        ""
+      ],
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 3 nodematch.main_role_cameo.BUS",
+      "paper": "$-\\infty$",
+      "analysis": "$-\\infty$",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 4 nodematch.main_role_cameo.BUS unavailable test",
+      "paper": [
+        "",
+        ""
+      ],
+      "analysis": [
+        "",
+        ""
+      ],
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 4 nodematch.main_role_cameo.BUS",
+      "paper": "$-\\infty$",
+      "analysis": "$-\\infty$",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 1 nodematch.main_role_cameo.COP",
+      "paper": "--",
+      "analysis": "--",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 2 nodematch.main_role_cameo.COP",
+      "paper": "--",
+      "analysis": "--",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 3 nodematch.main_role_cameo.COP unavailable test",
+      "paper": [
+        "",
+        ""
+      ],
+      "analysis": [
+        "",
+        ""
+      ],
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 3 nodematch.main_role_cameo.COP",
+      "paper": "$-\\infty$",
+      "analysis": "$-\\infty$",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 4 nodematch.main_role_cameo.COP unavailable test",
+      "paper": [
+        "",
+        ""
+      ],
+      "analysis": [
+        "",
+        ""
+      ],
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 4 nodematch.main_role_cameo.COP",
+      "paper": "$-\\infty$",
+      "analysis": "$-\\infty$",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 1 nodematch.main_role_cameo.CRM",
+      "paper": "--",
+      "analysis": "--",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 2 nodematch.main_role_cameo.CRM",
+      "paper": "--",
+      "analysis": "--",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 3 nodematch.main_role_cameo.CRM",
+      "paper": "1.97 (1.01)",
+      "analysis": "1.97 (1.01)",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 4 nodematch.main_role_cameo.CRM",
+      "paper": "1.91 (0.84)",
+      "analysis": "1.91 (0.84)",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 1 nodematch.main_role_cameo.CVL",
+      "paper": "--",
+      "analysis": "--",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 2 nodematch.main_role_cameo.CVL",
+      "paper": "--",
+      "analysis": "--",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 3 nodematch.main_role_cameo.CVL unavailable test",
+      "paper": [
+        "",
+        ""
+      ],
+      "analysis": [
+        "",
+        ""
+      ],
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 3 nodematch.main_role_cameo.CVL",
+      "paper": "$-\\infty$",
+      "analysis": "$-\\infty$",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 4 nodematch.main_role_cameo.CVL unavailable test",
+      "paper": [
+        "",
+        ""
+      ],
+      "analysis": [
+        "",
+        ""
+      ],
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 4 nodematch.main_role_cameo.CVL",
+      "paper": "$-\\infty$",
+      "analysis": "$-\\infty$",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 1 nodematch.main_role_cameo.ELI",
+      "paper": "--",
+      "analysis": "--",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 2 nodematch.main_role_cameo.ELI",
+      "paper": "--",
+      "analysis": "--",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 3 nodematch.main_role_cameo.ELI unavailable test",
+      "paper": [
+        "",
+        ""
+      ],
+      "analysis": [
+        "",
+        ""
+      ],
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 3 nodematch.main_role_cameo.ELI",
+      "paper": "$-\\infty$",
+      "analysis": "$-\\infty$",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 4 nodematch.main_role_cameo.ELI unavailable test",
+      "paper": [
+        "",
+        ""
+      ],
+      "analysis": [
+        "",
+        ""
+      ],
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 4 nodematch.main_role_cameo.ELI",
+      "paper": "$-\\infty$",
+      "analysis": "$-\\infty$",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 1 nodematch.main_role_cameo.GOV",
+      "paper": "--",
+      "analysis": "--",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 2 nodematch.main_role_cameo.GOV",
+      "paper": "--",
+      "analysis": "--",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 3 nodematch.main_role_cameo.GOV",
+      "paper": "0.25 (0.33)",
+      "analysis": "0.25 (0.33)",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 4 nodematch.main_role_cameo.GOV",
+      "paper": "0.23 (0.28)",
+      "analysis": "0.23 (0.28)",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 1 nodematch.main_role_cameo.IGO",
+      "paper": "--",
+      "analysis": "--",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 2 nodematch.main_role_cameo.IGO",
+      "paper": "--",
+      "analysis": "--",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 3 nodematch.main_role_cameo.IGO",
+      "paper": "3.17 (0.55)",
+      "analysis": "3.17 (0.55)",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 4 nodematch.main_role_cameo.IGO",
+      "paper": "1.87 (0.35)",
+      "analysis": "1.87 (0.35)",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 1 nodematch.main_role_cameo.INS",
+      "paper": "--",
+      "analysis": "--",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 2 nodematch.main_role_cameo.INS",
+      "paper": "--",
+      "analysis": "--",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 3 nodematch.main_role_cameo.INS",
+      "paper": "2.27 (0.56)",
+      "analysis": "2.27 (0.56)",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 4 nodematch.main_role_cameo.INS",
+      "paper": "1.62 (0.38)",
+      "analysis": "1.62 (0.38)",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 1 nodematch.main_role_cameo.JUD",
+      "paper": "--",
+      "analysis": "--",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 2 nodematch.main_role_cameo.JUD",
+      "paper": "--",
+      "analysis": "--",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 3 nodematch.main_role_cameo.JUD unavailable test",
+      "paper": [
+        "",
+        ""
+      ],
+      "analysis": [
+        "",
+        ""
+      ],
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 3 nodematch.main_role_cameo.JUD",
+      "paper": "$-\\infty$",
+      "analysis": "$-\\infty$",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 4 nodematch.main_role_cameo.JUD unavailable test",
+      "paper": [
+        "",
+        ""
+      ],
+      "analysis": [
+        "",
+        ""
+      ],
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 4 nodematch.main_role_cameo.JUD",
+      "paper": "$-\\infty$",
+      "analysis": "$-\\infty$",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 1 nodematch.main_role_cameo.LEG",
+      "paper": "--",
+      "analysis": "--",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 2 nodematch.main_role_cameo.LEG",
+      "paper": "--",
+      "analysis": "--",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 3 nodematch.main_role_cameo.LEG",
+      "paper": "1.32 (0.63)",
+      "analysis": "1.32 (0.63)",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 4 nodematch.main_role_cameo.LEG",
+      "paper": "1.15 (0.50)",
+      "analysis": "1.15 (0.50)",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 1 nodematch.main_role_cameo.MED",
+      "paper": "--",
+      "analysis": "--",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 2 nodematch.main_role_cameo.MED",
+      "paper": "--",
+      "analysis": "--",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 3 nodematch.main_role_cameo.MED",
+      "paper": "6.46 (1.67)",
+      "analysis": "6.46 (1.67)",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 4 nodematch.main_role_cameo.MED",
+      "paper": "4.00 (1.06)",
+      "analysis": "4.00 (1.06)",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 1 nodematch.main_role_cameo.OPP",
+      "paper": "--",
+      "analysis": "--",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 2 nodematch.main_role_cameo.OPP",
+      "paper": "--",
+      "analysis": "--",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 3 nodematch.main_role_cameo.OPP unavailable test",
+      "paper": [
+        "",
+        ""
+      ],
+      "analysis": [
+        "",
+        ""
+      ],
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 3 nodematch.main_role_cameo.OPP",
+      "paper": "NE",
+      "analysis": "NE",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 4 nodematch.main_role_cameo.OPP unavailable test",
+      "paper": [
+        "",
+        ""
+      ],
+      "analysis": [
+        "",
+        ""
+      ],
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 4 nodematch.main_role_cameo.OPP",
+      "paper": "NE",
+      "analysis": "NE",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 1 nodematch.main_role_cameo.PTY",
+      "paper": "--",
+      "analysis": "--",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 2 nodematch.main_role_cameo.PTY",
+      "paper": "--",
+      "analysis": "--",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 3 nodematch.main_role_cameo.PTY",
+      "paper": "0.96 (0.88)",
+      "analysis": "0.96 (0.88)",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 4 nodematch.main_role_cameo.PTY",
+      "paper": "0.98 (0.81)",
+      "analysis": "0.98 (0.81)",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 1 nodematch.main_role_cameo.REB",
+      "paper": "--",
+      "analysis": "--",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 2 nodematch.main_role_cameo.REB",
+      "paper": "--",
+      "analysis": "--",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 3 nodematch.main_role_cameo.REB unavailable test",
+      "paper": [
+        "",
+        ""
+      ],
+      "analysis": [
+        "",
+        ""
+      ],
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 3 nodematch.main_role_cameo.REB",
+      "paper": "$\\infty$",
+      "analysis": "$\\infty$",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 4 nodematch.main_role_cameo.REB unavailable test",
+      "paper": [
+        "",
+        ""
+      ],
+      "analysis": [
+        "",
+        ""
+      ],
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 4 nodematch.main_role_cameo.REB",
+      "paper": "$\\infty$",
+      "analysis": "$\\infty$",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 1 gwesp.fixed.0.3",
+      "paper": "--",
+      "analysis": "--",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 2 gwesp.fixed.0.3",
+      "paper": "--",
+      "analysis": "--",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 3 gwesp.fixed.0.3",
+      "paper": "--",
+      "analysis": "--",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 4 gwesp.fixed.0.3",
+      "paper": "2.67 (0.19)",
+      "analysis": "2.67 (0.19)",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 1 AIC",
+      "paper": "1777.7",
+      "analysis": "1777.7",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 2 AIC",
+      "paper": "1699.0",
+      "analysis": "1699.0",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 3 AIC",
+      "paper": "1621.9",
+      "analysis": "1621.9",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 4 AIC",
+      "paper": "1249.0",
+      "analysis": "1249.0",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 1 BIC",
+      "paper": "1784.6",
+      "analysis": "1784.6",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 2 BIC",
+      "paper": "1794.5",
+      "analysis": "1794.5",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 3 BIC",
+      "paper": "1765.1",
+      "analysis": "1765.1",
+      "matches": true
+    },
+    {
+      "check": "Table 2 model 4 BIC",
+      "paper": "1399.1",
+      "analysis": "1399.1",
+      "matches": true
+    },
+    {
+      "check": "Paragraph model 4 prose nodefactor.main_role_cameo.IGO estimate",
+      "paper": "-0.629",
+      "analysis": "-0.629",
+      "matches": true
+    },
+    {
+      "check": "Paragraph model 4 prose nodefactor.main_role_cameo.IGO std_error",
+      "paper": "0.214",
+      "analysis": "0.214",
+      "matches": true
+    },
+    {
+      "check": "Paragraph model 4 prose nodefactor.main_role_cameo.IGO p_value",
+      "paper": "0.003",
+      "analysis": "0.003",
+      "matches": true
+    },
+    {
+      "check": "Paragraph model 4 prose nodematch.main_role_cameo.CRM estimate",
+      "paper": "1.907",
+      "analysis": "1.907",
+      "matches": true
+    },
+    {
+      "check": "Paragraph model 4 prose nodematch.main_role_cameo.IGO estimate",
+      "paper": "1.869",
+      "analysis": "1.869",
+      "matches": true
+    },
+    {
+      "check": "Paragraph model 4 prose nodematch.main_role_cameo.INS estimate",
+      "paper": "1.625",
+      "analysis": "1.625",
+      "matches": true
+    },
+    {
+      "check": "Paragraph model 4 prose nodematch.main_role_cameo.LEG estimate",
+      "paper": "1.148",
+      "analysis": "1.148",
+      "matches": true
+    },
+    {
+      "check": "Paragraph model 4 prose nodematch.main_role_cameo.MED estimate",
+      "paper": "3.997",
+      "analysis": "3.997",
+      "matches": true
+    },
+    {
+      "check": "Paragraph model 4 prose gwesp.fixed.0.3 estimate",
+      "paper": "2.670",
+      "analysis": "2.670",
+      "matches": true
+    },
+    {
+      "check": "Paragraph model 4 prose gwesp.fixed.0.3 std_error",
+      "paper": "0.192",
+      "analysis": "0.192",
+      "matches": true
+    },
+    {
+      "check": "Paragraph model 4 prose AIC",
+      "paper": "1249.004",
+      "analysis": "1249.004",
+      "matches": true
+    },
+    {
+      "check": "Paragraph model 4 prose BIC",
+      "paper": "1399.102",
+      "analysis": "1399.102",
+      "matches": true
+    },
+    {
+      "check": "GWESP prose p < .001",
+      "paper": true,
+      "analysis": true,
+      "matches": true
+    },
+    {
+      "check": "Paragraph GOF bins outside pointwise 95%",
+      "paper": 6,
+      "analysis": 6,
+      "matches": true
+    },
+    {
+      "check": "Paragraph GOF espart 6 observed",
+      "paper": 20,
+      "analysis": 20.0,
+      "matches": true
+    },
+    {
+      "check": "Paragraph GOF espart 6 simulated_max",
+      "paper": 18,
+      "analysis": 18.0,
+      "matches": true
+    },
+    {
+      "check": "Paragraph GOF espart 11 observed",
+      "paper": 2,
+      "analysis": 2.0,
+      "matches": true
+    },
+    {
+      "check": "Paragraph GOF espart 11 simulated_max",
+      "paper": 1,
+      "analysis": 1.0,
+      "matches": true
+    },
+    {
+      "check": "Paragraph GOF deg 0 observed",
+      "paper": 21,
+      "analysis": 21.0,
+      "matches": true
+    },
+    {
+      "check": "Paragraph GOF deg 0 simulated_min",
+      "paper": 15,
+      "analysis": 15.0,
+      "matches": true
+    },
+    {
+      "check": "Paragraph GOF deg 0 simulated_max",
+      "paper": 88,
+      "analysis": 88.0,
+      "matches": true
+    },
+    {
+      "check": "Paragraph GOF mean isolates",
+      "paper": "41.6",
+      "analysis": "41.6",
+      "matches": true
+    },
+    {
+      "check": "Paragraph GOF prose evidence available",
+      "paper": true,
+      "analysis": true,
+      "matches": true
+    }
+  ]
+}

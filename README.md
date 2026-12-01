@@ -32,11 +32,18 @@ The guide is self-contained HTML/CSS/JavaScript/SVG and works offline. Its toy c
 | `paper/` | Verified manuscript PDF |
 | `manuscript/` | Matching author source, custom styles, figure, font profile and build helpers |
 | `docs/index.html` | Interactive mathematical guide; GitHub Pages entry point |
+| `analysis/` | Reproducible network construction, centralities, ERGMs and figure code |
+| `analysis/data/` | Frozen derived analytical inputs, context identifiers and provenance |
+| `analysis/expected/` | Archived numerical outputs underlying Revision 1.4, for comparison |
 | `CITATION.cff` | Citation metadata |
 | `release_manifest.json` | SHA-256 checksums of published files |
 | `THIRD_PARTY_NOTICES.md` | External dependencies and rights information |
 
-This is a manuscript-and-teaching repository, not a complete analysis replication archive. It does not contain the annotation ledger, original report corpus, human-change records or fitted model objects. The HTML reimplements small educational examples; it does not estimate the study's models.
+The analysis package starts from the completed, accepted occurrence ledger and the final author-approved CAMEO classifications. It reconstructs the networks and re-estimates the paper's models without requiring the original private workspace. See [reproduction instructions](analysis/README.md) for the environment, commands, checks and recorded limitations. The HTML remains a separate teaching tool.
+
+The public data include stable actor and text-context identifiers, report metadata and occurrence assignments. Original report texts, model inference infrastructure and private annotation-history records are not bundled. Source links and provenance identify the upstream material. Reproducing analysis from accepted annotations is distinct from independently repeating extraction, identity resolution or human role adjudication.
+
+The archived results in `analysis/expected/` retain Revision 1.4's original stopping statuses. New runs write to separate ignored directories and never overwrite the manuscript, released PDF or archived comparisons. A longer report-level ERGM run is an explicitly separate computational extension: any new result does not retroactively change what the paper reports.
 
 ## Build the manuscript
 

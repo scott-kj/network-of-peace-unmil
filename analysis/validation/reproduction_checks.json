@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-01",
+  "status": "VERIFIED_REPRODUCTION_COMPONENTS",
+  "input_manifest_sha256": "6dc5854cbfacc0df28c2820cd365004b5c716157226707500101b244c3498fec",
+  "runner_sha256": "a0307419b4e6671337ff4cf74de14161be629677fe14fe5ce3b0cc227d3b5071",
+  "network_reconstruction": {
+    "status": "PASS",
+    "all_weighted_adjacency_files_byte_identical": true,
+    "actors": 117,
+    "mentions": 578,
+    "scales": 3,
+    "actor_year_rows": 1755
+  },
+  "independent_models_1_to_3": {
+    "status": "PASS",
+    "models": 9,
+    "centrality_rows": 351,
+    "max_errors": {
+      "grouped_coefficient_error": 2.19824158875781e-14,
+      "grouped_se_error": 6.66133814775094e-15,
+      "logLik_error": 4.54747350886464e-12,
+      "AIC_error": 6.82121026329696e-12,
+      "BIC_error": 6.13908923696727e-12
+    }
+  },
+  "sentence_full_model_reestimated": {
+    "status": "MATCHES_ARCHIVED_NUMERICS",
+    "differences": 0,
+    "GOF_simulations": 1000,
+    "saved_model_validation": "PASS"
+  },
+  "figure": {
+    "status": "PASS",
+    "byte_identical_to_release": true,
+    "sha256": "dd27e4a72bd87db5269ef648361940c5590433e39c682ce4e619888ceed80ed8"
+  },
+  "table_export": {
+    "same_table_cells": true,
+    "cell_count": 286,
+    "manuscript_sha256": "35af1af22fe4d8b5039a1031c19cf33dfce8eab37d8aa532de6c92cfb3c03acb"
+  },
+  "paper_consistency": {
+    "status": "MATCHES_REPORTED_PRECISION",
+    "checks": 262
+  },
+  "environment": {
+    "recorded_packages": 41,
+    "matching_existing_library": true,
+    "clean_library_restore_tested": false
+  },
+  "extension": "The separately authorised 240-minute report run is recorded independently; the archived paper still reports its original 45-minute timeout.",
+  "protected_files_unchanged": {
+    "manuscript/main.tex": "35af1af22fe4d8b5039a1031c19cf33dfce8eab37d8aa532de6c92cfb3c03acb",
+    "paper/Network_of_Peace_Revision_1_4.pdf": "cc17b60cbfbd20b57e68012e1c0af3d0aee2687e7c500510b9170664bb5a9de3",
+    "docs/index.html": "744f0985235ae906cb6ed6a8184b7c87f62f71636bc5e26890151f7a38121746"
+  },
+  "interpretation": "Numerical reproduction is distinct from independent annotation validation, model adequacy or causal inference."
+}

@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "status": "FROZEN_PUBLIC_ANALYTICAL_INPUTS",
+  "reference": "GOV",
+  "actors": 117,
+  "mentions": 578,
+  "reports": 41,
+  "paragraphs": 3075,
+  "sentences": 12198,
+  "role_counts": {
+    "BUS": 2,
+    "COP": 2,
+    "CRM": 4,
+    "CVL": 5,
+    "ELI": 4,
+    "GOV": 39,
+    "IGO": 25,
+    "INS": 11,
+    "JUD": 3,
+    "LEG": 9,
+    "MED": 4,
+    "OPP": 1,
+    "PTY": 6,
+    "REB": 2
+  },
+  "capacity_policy": "all_recorded_capacities",
+  "scientific_release": "20261109_review_v1",
+  "annotation_freeze": "20261103_completed_v1",
+  "workflow": "A",
+  "source_analysis_input_sha256": "978e519e38681c6d73d9ec401e02638708519071fedb2ce2603cc2fcf94629b3",
+  "source_role_freeze_sha256": "1ee8acd32a994e1593b4fae494d170926cd85d46c525c1a0a1504ca8cf416b89",
+  "network_summary": {
+    "sentence": {
+      "actors": 117,
+      "edges": 128,
+      "isolates": 35,
+      "occupied_units": 453,
+      "total_units": 12198,
+      "sum_pair_weights": 173
+    },
+    "paragraph": {
+      "actors": 117,
+      "edges": 196,
+      "isolates": 21,
+      "occupied_units": 335,
+      "total_units": 3075,
+      "sum_pair_weights": 248
+    },
+    "report": {
+      "actors": 117,
+      "edges": 887,
+      "isolates": 1,
+      "occupied_units": 40,
+      "total_units": 41,
+      "sum_pair_weights": 1148
+    }
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 2739,
+      "sha256": "fe3f0ac22562bc554a35cd9b4d9926961118d2d8da65f4bdc94812d9ad278b8a",
+      "transformation": "Public scope and provenance documentation",
+      "kind": "documentation"
+    },
+    {
+      "path": "RIGHTS_AND_PROVENANCE.json",
+      "bytes": 1184,
+      "sha256": "78ff73c9b943a774314679636a163b552653c12c202b4c35db19cccd63d7166a",
+      "transformation": "Public scope and provenance documentation",
+      "kind": "documentation"
+    },
+    {
+      "path": "adjacency_paragraph.csv",
+      "bytes": 36513,
+      "sha256": "8ad9a07c4eeb665da5eca85fb9f29c00f55e000889b61c88c223c43f4d1d8644",
+      "source_path": "2. Coding/outputs/revision_01_3/data/adjacency_paragraph.csv",
+      "source_sha256": "8ad9a07c4eeb665da5eca85fb9f29c00f55e000889b61c88c223c43f4d1d8644",
+      "transformation": "byte-identical copy",
+      "kind": "derived analytical data"
+    },
+    {
+      "path": "adjacency_report.csv",
+      "bytes": 36521,
+      "sha256": "bf872a4d754ce3db955c7532b170847be727b3df97f2464b682c326e662f909b",
+      "source_path": "2. Coding/outputs/revision_01_3/data/adjacency_report.csv",
+      "source_sha256": "bf872a4d754ce3db955c7532b170847be727b3df97f2464b682c326e662f909b",
+      "transformation": "byte-identical copy",
+      "kind": "derived analytical data"
+    },
+    {
+      "path": "adjacency_sentence.csv",
+      "bytes": 36513,
+      "sha256": "610d35a646f64f4799c4e87e6c287c54c6cb278b96b0cdd9f3f6be558526d1f4",
+      "source_path": "2. Coding/outputs/revision_01_3/data/adjacency_sentence.csv",
+      "source_sha256": "610d35a646f64f4799c4e87e6c287c54c6cb278b96b0cdd9f3f6be558526d1f4",
+      "transformation": "byte-identical copy",
+      "kind": "derived analytical data"
+    },
+    {
+      "path": "canonical_units.json",
+      "bytes": 2903123,
+      "sha256": "290918fe6eb0ca11d4d8cfff900a207cde5e5dc97d2104f3ff194207414519c6",
+      "source_path": "2. Coding/data/revision_01_3/data/canonical_units.json",
+      "source_sha256": "290918fe6eb0ca11d4d8cfff900a207cde5e5dc97d2104f3ff194207414519c6",
+      "transformation": "byte-identical copy",
+      "kind": "source metadata without report text"
+    },
+    {
+      "path": "codebook.json",
+      "bytes": 4691,
+      "sha256": "394cc364f9ce9a889d917b11915497657ac3414fa395f42613131690e1550116",
+      "source_path": "2. Coding/data/revision_01_3/protocol/codebook.json",
+      "source_sha256": "394cc364f9ce9a889d917b11915497657ac3414fa395f42613131690e1550116",
+      "transformation": "byte-identical copy",
+      "kind": "historical CAMEO definitions and project adaptations"
+    },
+    {
+      "path": "main_role_cameo.csv",
+      "bytes": 45786,
+      "sha256": "3a1f070c114723250044b7f7fc3b66733af9c41027bb992497a51871570b207a",
+      "source_path": "2. Coding/outputs/revision_01_3/data/main_role_cameo.csv",
+      "source_sha256": "3a1f070c114723250044b7f7fc3b66733af9c41027bb992497a51871570b207a",
+      "transformation": "byte-identical copy",
+      "kind": "derived analytical data"
+    },
+    {
+      "path": "network_layout.csv",
+      "bytes": 22280,
+      "sha256": "bb136f65c66e9703f6ac2519346c5f974eed9b70a4c949525508565bb0a2e06c",
+      "source_path": "2. Coding/outputs/revision_01_3/figures/network_layout.csv",
+      "source_sha256": "bb136f65c66e9703f6ac2519346c5f974eed9b70a4c949525508565bb0a2e06c",
+      "transformation": "byte-identical copy",
+      "kind": "fixed figure geometry and summary"
+    },
+    {
+      "path": "network_panel_summary.csv",
+      "bytes": 126,
+      "sha256": "29660898f59b9721c3b056ebeb1ce63c312f5a726098f616f07ba9cc621d52be",
+      "source_path": "2. Coding/outputs/revision_01_3/figures/network_panel_summary.csv",
+      "source_sha256": "29660898f59b9721c3b056ebeb1ce63c312f5a726098f616f07ba9cc621d52be",
+      "transformation": "byte-identical copy",
+      "kind": "fixed figure geometry and summary"
+    },
+    {
+      "path": "network_viewports.csv",
+      "bytes": 543,
+      "sha256": "4fd6e231bf714bafc0f962f2679dd00d362a7206218f9aae66b0b8d5755e48b4",
+      "source_path": "2. Coding/outputs/revision_01_3/figures/network_viewports.csv",
+      "source_sha256": "4fd6e231bf714bafc0f962f2679dd00d362a7206218f9aae66b0b8d5755e48b4",
+      "transformation": "byte-identical copy",
+      "kind": "fixed figure geometry and summary"
+    },
+    {
+      "path": "nodes.csv",
+      "bytes": 11922,
+      "sha256": "a550efddf2f4becaf709680cbd5d7d82fbbf4d8f731ab67af80100af82cfa011",
+      "source_path": "2. Coding/outputs/revision_01_3/data/nodes.csv",
+      "source_sha256": "a550efddf2f4becaf709680cbd5d7d82fbbf4d8f731ab67af80100af82cfa011",
+      "transformation": "byte-identical copy",
+      "kind": "derived analytical data"
+    },
+    {
+      "path": "occurrences.csv",
+      "bytes": 95643,
+      "sha256": "93b35c94f3724bb007dfa088ab84fc46771c7b5f002e792b25fffaf38d206251",
+      "source_path": "2. Coding/outputs/revision_01_3/data/occurrences.csv",
+      "source_sha256": "93b35c94f3724bb007dfa088ab84fc46771c7b5f002e792b25fffaf38d206251",
+      "transformation": "byte-identical copy",
+      "kind": "derived analytical data"
+    },
+    {
+      "path": "plot_configuration.json",
+      "bytes": 8420,
+      "sha256": "e8a0eaa13106f26353a19af0ea533feee16abe4a108724964eecce23b8f2a324",
+      "source_path": "2. Coding/outputs/revision_01_3/figures/plot_configuration.json",
+      "source_sha256": "20d9e107c26b6f7ba829ce049ea425ffb7c2dca736de07881b13778c4d188425",
+      "transformation": "Record approved removal of report B callout; preserve all other configuration values.",
+      "kind": "figure configuration"
+    },
+    {
+      "path": "reports.csv",
+      "bytes": 1974,
+      "sha256": "7521c8eb4218655fa36b1ba7d9891637362874b5467d148c5595069f3300edcb",
+      "source_path": "2. Coding/outputs/revision_01_3/data/reports.csv",
+      "source_sha256": "7521c8eb4218655fa36b1ba7d9891637362874b5467d148c5595069f3300edcb",
+      "transformation": "byte-identical copy",
+      "kind": "derived analytical data"
+    },
+    {
+      "path": "source_manifest.csv",
+      "bytes": 10000,
+      "sha256": "fd25ec99c78844c83842b2f825f152df91a11429a7bd4ad5114091261ff12013",
+      "source_path": "2. Coding/data/revision_01_3/data/source_manifest.csv",
+      "source_sha256": "fd25ec99c78844c83842b2f825f152df91a11429a7bd4ad5114091261ff12013",
+      "transformation": "byte-identical copy",
+      "kind": "source metadata without report text"
+    }
+  ]
+}

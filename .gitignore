@@ -19,7 +19,15 @@ Thumbs.db
 ~$*
 .env
 .env.*
-# Research working records are outside this curated repository
-execution/
-data/
-models/
+# Working records remain local; reviewed analysis inputs are versioned.
+/execution/
+/data/
+/models/
+analysis/runs/
+analysis/library/
+analysis/.venv/
+.Rhistory
+.RData
+.Rproj.user/
+renv/library/
+renv/staging/

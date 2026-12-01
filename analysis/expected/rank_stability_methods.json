@@ -1,0 +1,11 @@
+{
+  "actors": 117,
+  "metrics": [
+    "Degree",
+    "Betweenness",
+    "Eigenvector"
+  ],
+  "ties": "Average descending ranks; scores rounded to 10 decimal places for numerical ties only.",
+  "top20": "First 20 rows in each maintained centrality table: degree descending, betweenness descending, name.",
+  "inference": "Descriptive correlations only; no p values or independent-replication claim."
+}

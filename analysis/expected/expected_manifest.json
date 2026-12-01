@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "status": "FROZEN_PUBLISHED_BASELINE",
+  "input_manifest_sha256": "6dc5854cbfacc0df28c2820cd365004b5c716157226707500101b244c3498fec",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 1027,
+      "sha256": "0f0db4b58234bf90e2bc9c4259a818d0ad2abe1abdaf819e91cb18d932d2a132",
+      "transformation": "Baseline comparison documentation",
+      "kind": "documentation"
+    },
+    {
+      "path": "centrality.csv",
+      "bytes": 44800,
+      "sha256": "4b8cea742d8756b8ea75560586cbba8e97a40779bfa6a5634d513d9dd911b0fa",
+      "source_path": "2. Coding/outputs/revision_01_3/analysis/centrality.csv",
+      "source_sha256": "4b8cea742d8756b8ea75560586cbba8e97a40779bfa6a5634d513d9dd911b0fa",
+      "transformation": "byte-identical copy",
+      "kind": "published baseline numerical result"
+    },
+    {
+      "path": "centralization.csv",
+      "bytes": 413,
+      "sha256": "dfa716bcd6b4d716fa8a5e2cda5959e7127f6e3f31f02db406acd67496077d0e",
+      "source_path": "2. Coding/outputs/revision_01_3/analysis/centralization.csv",
+      "source_sha256": "dfa716bcd6b4d716fa8a5e2cda5959e7127f6e3f31f02db406acd67496077d0e",
+      "transformation": "byte-identical copy",
+      "kind": "published baseline numerical result"
+    },
+    {
+      "path": "coefficients.csv",
+      "bytes": 26759,
+      "sha256": "bae87fc922e6202d19624eb3aead97108b9347de240fda791ff3c1590fdb000e",
+      "source_path": "2. Coding/outputs/revision_01_3/analysis/coefficients.csv",
+      "source_sha256": "bae87fc922e6202d19624eb3aead97108b9347de240fda791ff3c1590fdb000e",
+      "transformation": "byte-identical copy",
+      "kind": "published baseline numerical result"
+    },
+    {
+      "path": "diagnostic_summary.json",
+      "bytes": 6578,
+      "sha256": "5a850dbe9662707246ed0c33fbb4d83c5e1250cfafa5f54c3e7702ca6c63b4d8",
+      "source_path": "2. Coding/outputs/revision_01_3/analysis/diagnostic_summary.json",
+      "source_sha256": "5a850dbe9662707246ed0c33fbb4d83c5e1250cfafa5f54c3e7702ca6c63b4d8",
+      "transformation": "byte-identical copy",
+      "kind": "published baseline numerical result"
+    },
+    {
+      "path": "figure_1_actor_network.png",
+      "bytes": 653564,
+      "sha256": "dd27e4a72bd87db5269ef648361940c5590433e39c682ce4e619888ceed80ed8",
+      "source_path": "4. Revision/Revision_01_4/manuscript/figures/figure_1_actor_network.png",
+      "source_sha256": "dd27e4a72bd87db5269ef648361940c5590433e39c682ce4e619888ceed80ed8",
+      "transformation": "byte-identical copy",
+      "kind": "final paper Figure1 reference image without B callout"
+    },
+    {
+      "path": "gof_comparison.csv",
+      "bytes": 28845,
+      "sha256": "0b3efcf6efc26d033143ec20ce637cc8eea30a5bd334f712954f165a6c436329",
+      "source_path": "2. Coding/outputs/revision_01_3/analysis/gof_comparison.csv",
+      "source_sha256": "0b3efcf6efc26d033143ec20ce637cc8eea30a5bd334f712954f165a6c436329",
+      "transformation": "byte-identical copy",
+      "kind": "selected baseline GOF comparison"
+    },
+    {
+      "path": "model_fit.csv",
+      "bytes": 1232,
+      "sha256": "34ffce771113d1ea754796f2d45dd1f4cce5c249982566dc356b95739f060cc8",
+      "source_path": "2. Coding/outputs/revision_01_3/analysis/model_fit.csv",
+      "source_sha256": "34ffce771113d1ea754796f2d45dd1f4cce5c249982566dc356b95739f060cc8",
+      "transformation": "byte-identical copy",
+      "kind": "published baseline numerical result"
+    },
+    {
+      "path": "model_status.json",
+      "bytes": 45413,
+      "sha256": "6a51732572d13cac1b5e52e914778cdea72ca004369076d117f1634965662d99",
+      "source_path": "2. Coding/outputs/revision_01_3/analysis/model_status.json",
+      "source_sha256": "ea465fc0e7b0d0e0e93d93d01e6eca4be4e880c2e84fd14bd795412324ef695c",
+      "transformation": "Selected scientific/status/control fields retained; private workflow/cache dependencies omitted.",
+      "kind": "compact baseline model status"
+    },
+    {
+      "path": "network_summary.csv",
+      "bytes": 403,
+      "sha256": "61cb0e90db7c8311e835ac10535ce910af848233df6e9af42455ae08bf1c5251",
+      "source_path": "2. Coding/outputs/revision_01_3/analysis/network_summary.csv",
+      "source_sha256": "61cb0e90db7c8311e835ac10535ce910af848233df6e9af42455ae08bf1c5251",
+      "transformation": "byte-identical copy",
+      "kind": "published baseline numerical result"
+    },
+    {
+      "path": "paragraph/centrality.csv",
+      "bytes": 14649,
+      "sha256": "5923cf6d7c82cb7de24c4f80ae6a324ec2f3f0e8865494131e52651104f4baf2",
+      "source_path": "2. Coding/outputs/revision_01_3/analysis/paragraph/centrality.csv",
+      "source_sha256": "5923cf6d7c82cb7de24c4f80ae6a324ec2f3f0e8865494131e52651104f4baf2",
+      "transformation": "byte-identical copy",
+      "kind": "published baseline centrality"
+    },
+    {
+      "path": "paragraph/gof_comparison.csv",
+      "bytes": 14699,
+      "sha256": "d87b78ff280c8d441e2fdfa8cea93840e523151cde892b512c961afc98341097",
+      "source_path": "2. Coding/outputs/revision_01_3/analysis/paragraph/attempts/upper_boundary_face_01/model_4/gof_comparison.csv",
+      "source_sha256": "d87b78ff280c8d441e2fdfa8cea93840e523151cde892b512c961afc98341097",
+      "transformation": "byte-identical copy",
+      "kind": "selected completed full-model diagnostic"
+    },
+    {
+      "path": "paragraph/mcmc_ess.csv",
+      "bytes": 1325,
+      "sha256": "dbae551496d1863b5d5512978aea135a7ea7c0fc69d8073f60ce2b6ef330a04d",
+      "source_path": "2. Coding/outputs/revision_01_3/analysis/paragraph/attempts/upper_boundary_face_01/model_4/mcmc_ess.csv",
+      "source_sha256": "dbae551496d1863b5d5512978aea135a7ea7c0fc69d8073f60ce2b6ef330a04d",
+      "transformation": "byte-identical copy",
+      "kind": "selected completed full-model diagnostic"
+    },
+    {
+      "path": "rank_stability.csv",
+      "bytes": 352,
+      "sha256": "20d50c0243d653134499a1e2b11f2c1596d64408b5ef2941d66d4029ad66bf2f",
+      "source_path": "2. Coding/outputs/revision_01_3/analysis/rank_stability.csv",
+      "source_sha256": "20d50c0243d653134499a1e2b11f2c1596d64408b5ef2941d66d4029ad66bf2f",
+      "transformation": "byte-identical copy",
+      "kind": "published baseline numerical result"
+    },
+    {
+      "path": "rank_stability_methods.json",
+      "bytes": 409,
+      "sha256": "09910c808f0e0ed60a69dfcdbc4ba9a16c1ed839c4111a06fee3ccd079043c83",
+      "source_path": "2. Coding/outputs/revision_01_3/analysis/rank_stability_methods.json",
+      "source_sha256": "09910c808f0e0ed60a69dfcdbc4ba9a16c1ed839c4111a06fee3ccd079043c83",
+      "transformation": "byte-identical copy",
+      "kind": "published baseline numerical result"
+    },
+    {
+      "path": "report/centrality.csv",
+      "bytes": 15189,
+      "sha256": "7ede324ab871b80b5c7d3197a3157cfcecbb0a66061bd6b462f40fa4ee8a4575",
+      "source_path": "2. Coding/outputs/revision_01_3/analysis/report/centrality.csv",
+      "source_sha256": "7ede324ab871b80b5c7d3197a3157cfcecbb0a66061bd6b462f40fa4ee8a4575",
+      "transformation": "byte-identical copy",
+      "kind": "published baseline centrality"
+    },
+    {
+      "path": "role_mixing.csv",
+      "bytes": 9747,
+      "sha256": "0e4a8c535a88936578448c260d87b9650a6ffe485eff0f0ad801c1e00d460aa2",
+      "source_path": "2. Coding/outputs/revision_01_3/analysis/role_mixing.csv",
+      "source_sha256": "0e4a8c535a88936578448c260d87b9650a6ffe485eff0f0ad801c1e00d460aa2",
+      "transformation": "byte-identical copy",
+      "kind": "published baseline numerical result"
+    },
+    {
+      "path": "sentence/centrality.csv",
+      "bytes": 15240,
+      "sha256": "0e1f07fc52fc67e0c72f773886a8645aa1866868e4fbbbf661828a3f8539efbe",
+      "source_path": "2. Coding/outputs/revision_01_3/analysis/sentence/centrality.csv",
+      "source_sha256": "0e1f07fc52fc67e0c72f773886a8645aa1866868e4fbbbf661828a3f8539efbe",
+      "transformation": "byte-identical copy",
+      "kind": "published baseline centrality"
+    },
+    {
+      "path": "sentence/gof_comparison.csv",
+      "bytes": 14316,
+      "sha256": "18240ac124e940ef2783532b3a4f60db9a5bfb2470faf673f5e920ac56590d3d",
+      "source_path": "2. Coding/outputs/revision_01_3/analysis/sentence/attempts/upper_boundary_face_01/model_4/gof_comparison.csv",
+      "source_sha256": "18240ac124e940ef2783532b3a4f60db9a5bfb2470faf673f5e920ac56590d3d",
+      "transformation": "byte-identical copy",
+      "kind": "selected completed full-model diagnostic"
+    },
+    {
+      "path": "sentence/mcmc_ess.csv",
+      "bytes": 1308,
+      "sha256": "cc42dc2e68513cb90df059a06f9c0d29c49a23f73c991dfbf8901d2b6610c7ca",
+      "source_path": "2. Coding/outputs/revision_01_3/analysis/sentence/attempts/upper_boundary_face_01/model_4/mcmc_ess.csv",
+      "source_sha256": "cc42dc2e68513cb90df059a06f9c0d29c49a23f73c991dfbf8901d2b6610c7ca",
+      "transformation": "byte-identical copy",
+      "kind": "selected completed full-model diagnostic"
+    }
+  ]
+}
