@@ -63,7 +63,18 @@
     "existing_R_library_reused": true,
     "new_full_ERGM_fits_in_smoke_test": false
   },
-  "extension": "The separately authorised 240-minute report run is recorded independently; the archived paper still reports its original 45-minute timeout.",
+  "extension": {
+    "path": "analysis/extensions/report_240m_20261201",
+    "fit_status": "STOPPED_RESOURCE_LIMIT",
+    "time_limit_minutes": 240,
+    "elapsed_seconds": 14401.67301082611,
+    "numerical_criterion_met": false,
+    "computational_gof_status": "NOT_RUN_NO_ACCEPTED_FULL_MODEL",
+    "structural_fit_status": "NOT_ASSESSED",
+    "verification_receipt_sha256": "fb34d43998829f916873ffda60f3540a874f8bd71b14efbdb8a39359a843cfc2",
+    "paper_unchanged": true,
+    "original_paper_fitting_limit_minutes": 45
+  },
   "protected_files_unchanged": {
     "manuscript/main.tex": "35af1af22fe4d8b5039a1031c19cf33dfce8eab37d8aa532de6c92cfb3c03acb",
     "paper/Network_of_Peace_Revision_1_4.pdf": "cc17b60cbfbd20b57e68012e1c0af3d0aee2687e7c500510b9170664bb5a9de3",

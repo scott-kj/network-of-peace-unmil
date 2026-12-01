@@ -70,6 +70,10 @@ This permits four hours of full-model fitting, with the original statistical spe
 
 The paper's report-level Model 4 stopped at its original 45-minute limit. The extension is a computational sensitivity analysis, not an exact reproduction of that stopping event. More time may allow completion, but cannot guarantee convergence or fix model inadequacy. A successful new report fit does not automatically revise the paper or resolve the paragraph/sentence GOF discrepancies.
 
+**Recorded outcome, 1 December 2026:** the separate [240-minute report attempt](extensions/report_240m_20261201/) stopped at its elapsed-time limit after 14,401.67 seconds without an accepted full-model fit. No full-model coefficients or GOF results are available from that attempt. This resource-limited outcome does not establish that convergence is impossible. The terminal status, diagnostic summary and hash-bound verification receipt are published separately; the paper and archived results remain unchanged.
+
+The completed reproduction matched all three networks and their centralities, all nine Models 1–3, the sentence and paragraph full-model numerical outputs and 1,000-simulation GOF summaries, both main-paper tables, and Figure 1. See the [verification record](validation/reproduction_checks.json). The same recorded R library was used; a clean dependency installation was not tested. Numerical reproduction does not remove the paper's structural-fit qualifications.
+
 ## 4. Compare results and reproduce the figure
 
 The archived CSVs provide full precision. For a new run, compare its outputs with them and retain any differences. Deterministic network construction and centralities should agree exactly up to documented floating-point tolerance. Stochastic estimation and simulation can vary with numerical libraries and software versions, even with the same seed.

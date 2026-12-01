@@ -45,6 +45,8 @@ The public data include stable actor and text-context identifiers, report metada
 
 The archived results in `analysis/expected/` retain Revision 1.4's original stopping statuses. New runs write to separate ignored directories and never overwrite the manuscript, released PDF or archived comparisons. A longer report-level ERGM run is an explicitly separate computational extension: any new result does not retroactively change what the paper reports.
 
+The [verified reproduction](analysis/validation/reproduction_checks.json) matched the networks, centralities, Models 1–3, sentence and paragraph full-model outputs, both main-paper tables and Figure 1. The separate [four-hour report-model attempt](analysis/extensions/report_240m_20261201/) also reached its time limit without an accepted full-model fit. Its outcome is recorded without replacing the paper or publishing provisional estimates.
+
 ## Build the manuscript
 
 The supplied PDF can be read without installing anything. To build the source, use an existing Python environment with `pypdf`, XeLaTeX and a complete TeX installation. Obtain the complete Springer Nature `sn-jnl` template distribution and preserve its upstream notices. Supply the licensed fonts listed in `manuscript/font-profile.json`, either in `manuscript/fonts/`, through `JCSS_FONT_DIR`, or from an existing Windows font installation.

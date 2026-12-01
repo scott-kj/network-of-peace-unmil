@@ -18,16 +18,16 @@
       "sha256": "f386d1bec3ffc32cfbed4b00552321acf62afd42040e12a9383d6dab87be69e7"
     },
     "README.md": {
-      "bytes": 6091,
-      "sha256": "acaf558fe627660bb1666b6c3a1db974b98c8dfeb863222a1ec6716e95a34417"
+      "bytes": 6538,
+      "sha256": "8a91808a2a814a1446565ccda187983045f51eb9b03affb2d111833bf083dd34"
     },
     "THIRD_PARTY_NOTICES.md": {
       "bytes": 2697,
       "sha256": "906b58a714dc97bf3a57b542ecbd044360bc2e36e2554267695c0ba95817a41c"
     },
     "analysis/README.md": {
-      "bytes": 9455,
-      "sha256": "c72a946de9070a219ea7b9d475d8f1adf1aff06c7760d8b5366fa12e676c9295"
+      "bytes": 10439,
+      "sha256": "503ecb638783c32fc710d5bc4b3fe200f7e43533070922dce014086bac0a55a5"
     },
     "analysis/analysis_paths.R": {
       "bytes": 984,
@@ -225,6 +225,22 @@
       "bytes": 8985,
       "sha256": "6a1ad9874121c9fc3de8f547962923da8e3e58fd0f879604a9b5e8909fc34f0b"
     },
+    "analysis/extensions/report_240m_20261201/README.md": {
+      "bytes": 2302,
+      "sha256": "6253d883d1d1acb67d2663ee66215184c58b7ca193695dfc0cd396fc56228533"
+    },
+    "analysis/extensions/report_240m_20261201/diagnostic_summary.json": {
+      "bytes": 543,
+      "sha256": "61268bd39d95f9093796ea52878a788f355edfd822128ae43741730cd3e531da"
+    },
+    "analysis/extensions/report_240m_20261201/fit_status.json": {
+      "bytes": 5625,
+      "sha256": "e93c4343a45a487d3f26172633e0e833ed8f6519259d48da6dcc4f0ec0d21289"
+    },
+    "analysis/extensions/report_240m_20261201/verification_receipt.json": {
+      "bytes": 11442,
+      "sha256": "fb34d43998829f916873ffda60f3540a874f8bd71b14efbdb8a39359a843cfc2"
+    },
     "analysis/helper_paths.R": {
       "bytes": 1068,
       "sha256": "200654eb51ac7a8f1dd440cb5a4708c051887992d3cbba0074a78c13618c029c"
@@ -250,8 +266,8 @@
       "sha256": "3145d987e4bf787e8759ce2e8f3d5cbc328cb612b89285fb8e4cea17e392da4b"
     },
     "analysis/validation/reproduction_checks.json": {
-      "bytes": 2722,
-      "sha256": "3b7f53c9787041001fb569559e7a304513344547999b2b3089d7b248cd737a5c"
+      "bytes": 3098,
+      "sha256": "d66a2a44febddf3e2b39f9c270368f3f79b0b85696f73cff646bb824c28fc852"
     },
     "analysis/verify_analysis.R": {
       "bytes": 12222,

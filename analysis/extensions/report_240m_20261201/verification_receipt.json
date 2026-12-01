@@ -1,0 +1,211 @@
+{
+  "schema_version": 1,
+  "status": "PASS",
+  "run_id": "report_240m_20261201",
+  "scope": "Verified terminal outcome of the separate report-scale Model 4 extension",
+  "scale": "report",
+  "model": 4,
+  "time_limit_minutes": 240,
+  "fit_status": "STOPPED_RESOURCE_LIMIT",
+  "numerical_criterion_met": false,
+  "computational_gof_status": "NOT_RUN_NO_ACCEPTED_FULL_MODEL",
+  "structural_fit_status": "NOT_ASSESSED",
+  "public_input_manifest_sha256": "6dc5854cbfacc0df28c2820cd365004b5c716157226707500101b244c3498fec",
+  "runner_sha256": "a0307419b4e6671337ff4cf74de14161be629677fe14fe5ce3b0cc227d3b5071",
+  "original_files": {
+    "data/input_manifest.json": {
+      "sha256": "6dc5854cbfacc0df28c2820cd365004b5c716157226707500101b244c3498fec",
+      "bytes": 7986
+    },
+    "code/run_analysis.R": {
+      "sha256": "a0307419b4e6671337ff4cf74de14161be629677fe14fe5ce3b0cc227d3b5071",
+      "bytes": 43338
+    },
+    "private-run/run_manifest.json": {
+      "sha256": "6941278d1d0df767d1fee32982be480b58d4e72c63e5159fa94b36082214df3a",
+      "bytes": 867
+    },
+    "private-run/execution_snapshots/run_analysis_20261201T091503_40396.R": {
+      "sha256": "a0307419b4e6671337ff4cf74de14161be629677fe14fe5ce3b0cc227d3b5071",
+      "bytes": 43338
+    },
+    "private-run/analysis/report/model_4/fit_status.json": {
+      "sha256": "afa4fed990151f989dacb397b3e927c8f6baad0e53d18ee49cd6077e305d9359",
+      "bytes": 5366
+    },
+    "private-run/analysis/report/model_4_selection.json": {
+      "sha256": "c65b16cfa7044bba0dc306a7d762220911a1170a039ca0294e263e135f2532fa",
+      "bytes": 306
+    },
+    "private-run/analysis/saved_model_verification_report.json": {
+      "sha256": "8278a7d735cbbe243df0b797669e40b5a2aedd6c0e803da062411319ec423439",
+      "bytes": 4854
+    },
+    "code/verify_analysis.R": {
+      "sha256": "614a2e7c073475107aae401893102a0baa7109a48154df4331ca31192b77d503",
+      "bytes": 12222
+    },
+    "code/summarize_diagnostics.R": {
+      "sha256": "c0e9c8bf6831c61276bbd1867637be9c16c1b111b913e120b8ead077bb125a93",
+      "bytes": 5787
+    },
+    "private-run/analysis/report/model_4/diagnostic_summary.json": {
+      "sha256": "fd52907b315e79bd666e022c9045e8aea76a7be2ff64a903243236eff24b83b1",
+      "bytes": 555
+    }
+  },
+  "original_run_metadata": {
+    "schema_version": 1,
+    "run_id": "report_240m_20261201",
+    "input_manifest_sha256": "6dc5854cbfacc0df28c2820cd365004b5c716157226707500101b244c3498fec",
+    "time_limit_minutes": 240,
+    "source_sha256": "a0307419b4e6671337ff4cf74de14161be629677fe14fe5ce3b0cc227d3b5071",
+    "source_path": "execution_snapshots/run_analysis_20261201T091503_40396.R",
+    "r_version": "4.6.1",
+    "checkpoint_enabled": true,
+    "package_versions": {
+      "igraph": "2.3.3",
+      "network": "1.20.0",
+      "ergm": "4.12.0",
+      "jsonlite": "2.0.0",
+      "digest": "0.6.39",
+      "coda": "0.19.4.1",
+      "Rglpk": "0.6.5.1",
+      "slam": "0.1.56"
+    },
+    "created_at": "2026-12-01T09:15:04+0700",
+    "interpretation": "New execution; never overwrites released expected results or manuscript. Wall-clock budget applies to full-model fitting; post-fit GOF is separately logged."
+  },
+  "saved_model_verification": {
+    "status": "TERMINAL_STATUS_VERIFIED",
+    "fit_status": "STOPPED_RESOURCE_LIMIT",
+    "no_accepted_inference": true,
+    "error": "reached elapsed time limit",
+    "requested_terms": [
+      "edges",
+      "nodematch.main_role_cameo.BUS",
+      "nodematch.main_role_cameo.COP",
+      "nodematch.main_role_cameo.CRM",
+      "nodematch.main_role_cameo.CVL",
+      "nodematch.main_role_cameo.ELI",
+      "nodematch.main_role_cameo.GOV",
+      "nodematch.main_role_cameo.IGO",
+      "nodematch.main_role_cameo.INS",
+      "nodematch.main_role_cameo.JUD",
+      "nodematch.main_role_cameo.LEG",
+      "nodematch.main_role_cameo.MED",
+      "nodematch.main_role_cameo.PTY",
+      "nodematch.main_role_cameo.REB",
+      "nodefactor.main_role_cameo.BUS",
+      "nodefactor.main_role_cameo.COP",
+      "nodefactor.main_role_cameo.CRM",
+      "nodefactor.main_role_cameo.CVL",
+      "nodefactor.main_role_cameo.ELI",
+      "nodefactor.main_role_cameo.IGO",
+      "nodefactor.main_role_cameo.INS",
+      "nodefactor.main_role_cameo.JUD",
+      "nodefactor.main_role_cameo.LEG",
+      "nodefactor.main_role_cameo.MED",
+      "nodefactor.main_role_cameo.OPP",
+      "nodefactor.main_role_cameo.PTY",
+      "nodefactor.main_role_cameo.REB",
+      "gwesp.fixed.0.3"
+    ],
+    "omitted_singleton_matching": "OPP",
+    "fit_status_sha256": "afa4fed990151f989dacb397b3e927c8f6baad0e53d18ee49cd6077e305d9359"
+  },
+  "terminal_explanation": {
+    "saved_object_present": false,
+    "no_accepted_inference": true,
+    "reason": "reached elapsed time limit",
+    "reason_basis": [
+      "fit_status.error",
+      "verified terminal status"
+    ]
+  },
+  "finalizer_sha256": "6a257a62d4b85489e08116537f49c6d794090e6a93b5a6e7bd4c3ef47e007c15",
+  "transformations": [
+    {
+      "kind": "JSON serialization",
+      "description": "UTF-8, two-space indentation; data values retained except listed local path strings."
+    },
+    {
+      "kind": "Accepted CSVs",
+      "description": "Copied byte for byte only when numerical fit, saved object and complete GOF are verified."
+    }
+  ],
+  "private_files_excluded": [
+    "model.rds",
+    "gof.rds",
+    "checkpoints",
+    "iteration samples",
+    "console logs"
+  ],
+  "protected_baseline_files": {
+    "paper/Network_of_Peace_Revision_1_4.pdf": "cc17b60cbfbd20b57e68012e1c0af3d0aee2687e7c500510b9170664bb5a9de3",
+    "docs/.nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/index.html": "744f0985235ae906cb6ed6a8184b7c87f62f71636bc5e26890151f7a38121746",
+    "manuscript/build_paper.py": "2c28b948224afa3f13a94e45dff1d55d9151185151f4efba51c689c8f1b2318c",
+    "manuscript/compile_published.py": "53e2ee3150afd7103fc0278cdf62620a74d2827a035cd15eacc2adf9a6f62b5e",
+    "manuscript/figures/figure_1_actor_network.png": "dd27e4a72bd87db5269ef648361940c5590433e39c682ce4e619888ceed80ed8",
+    "manuscript/font-profile.json": "e0041d5bc9308081c4b028e2d3e0da8917b32fb21c3547137504906f5ae8d330",
+    "manuscript/font-profile.tex": "d6c7949a98f726e0f2317a9b6ca5341e9ebfd8ae374b33a5e3a611bd25c52e81",
+    "manuscript/jcss-author-format.sty": "edad3fb4b5013a037434c4f27200da30d0b2e9694e68157ce1ae4910cc76c563",
+    "manuscript/jcss-published.sty": "138289f86df7d5c68276475921726165ce4181050375b5e15f108da65890e8c6",
+    "manuscript/main.tex": "35af1af22fe4d8b5039a1031c19cf33dfce8eab37d8aa532de6c92cfb3c03acb",
+    "analysis/data/adjacency_paragraph.csv": "8ad9a07c4eeb665da5eca85fb9f29c00f55e000889b61c88c223c43f4d1d8644",
+    "analysis/data/adjacency_report.csv": "bf872a4d754ce3db955c7532b170847be727b3df97f2464b682c326e662f909b",
+    "analysis/data/adjacency_sentence.csv": "610d35a646f64f4799c4e87e6c287c54c6cb278b96b0cdd9f3f6be558526d1f4",
+    "analysis/data/canonical_units.json": "290918fe6eb0ca11d4d8cfff900a207cde5e5dc97d2104f3ff194207414519c6",
+    "analysis/data/codebook.json": "394cc364f9ce9a889d917b11915497657ac3414fa395f42613131690e1550116",
+    "analysis/data/input_manifest.json": "6dc5854cbfacc0df28c2820cd365004b5c716157226707500101b244c3498fec",
+    "analysis/data/main_role_cameo.csv": "3a1f070c114723250044b7f7fc3b66733af9c41027bb992497a51871570b207a",
+    "analysis/data/network_layout.csv": "bb136f65c66e9703f6ac2519346c5f974eed9b70a4c949525508565bb0a2e06c",
+    "analysis/data/network_panel_summary.csv": "29660898f59b9721c3b056ebeb1ce63c312f5a726098f616f07ba9cc621d52be",
+    "analysis/data/network_viewports.csv": "4fd6e231bf714bafc0f962f2679dd00d362a7206218f9aae66b0b8d5755e48b4",
+    "analysis/data/nodes.csv": "a550efddf2f4becaf709680cbd5d7d82fbbf4d8f731ab67af80100af82cfa011",
+    "analysis/data/occurrences.csv": "93b35c94f3724bb007dfa088ab84fc46771c7b5f002e792b25fffaf38d206251",
+    "analysis/data/plot_configuration.json": "e8a0eaa13106f26353a19af0ea533feee16abe4a108724964eecce23b8f2a324",
+    "analysis/data/README.md": "fe3f0ac22562bc554a35cd9b4d9926961118d2d8da65f4bdc94812d9ad278b8a",
+    "analysis/data/reports.csv": "7521c8eb4218655fa36b1ba7d9891637362874b5467d148c5595069f3300edcb",
+    "analysis/data/RIGHTS_AND_PROVENANCE.json": "78ff73c9b943a774314679636a163b552653c12c202b4c35db19cccd63d7166a",
+    "analysis/data/source_manifest.csv": "fd25ec99c78844c83842b2f825f152df91a11429a7bd4ad5114091261ff12013",
+    "analysis/expected/centrality.csv": "4b8cea742d8756b8ea75560586cbba8e97a40779bfa6a5634d513d9dd911b0fa",
+    "analysis/expected/centralization.csv": "dfa716bcd6b4d716fa8a5e2cda5959e7127f6e3f31f02db406acd67496077d0e",
+    "analysis/expected/coefficients.csv": "bae87fc922e6202d19624eb3aead97108b9347de240fda791ff3c1590fdb000e",
+    "analysis/expected/diagnostic_summary.json": "5a850dbe9662707246ed0c33fbb4d83c5e1250cfafa5f54c3e7702ca6c63b4d8",
+    "analysis/expected/expected_manifest.json": "5ea0b3ac782a8d9d4a79e7c696c7aa29ee57b9d0ea3900dfff590d3769eb8f10",
+    "analysis/expected/figure_1_actor_network.png": "dd27e4a72bd87db5269ef648361940c5590433e39c682ce4e619888ceed80ed8",
+    "analysis/expected/gof_comparison.csv": "0b3efcf6efc26d033143ec20ce637cc8eea30a5bd334f712954f165a6c436329",
+    "analysis/expected/model_fit.csv": "34ffce771113d1ea754796f2d45dd1f4cce5c249982566dc356b95739f060cc8",
+    "analysis/expected/model_status.json": "6a51732572d13cac1b5e52e914778cdea72ca004369076d117f1634965662d99",
+    "analysis/expected/network_summary.csv": "61cb0e90db7c8311e835ac10535ce910af848233df6e9af42455ae08bf1c5251",
+    "analysis/expected/paragraph/centrality.csv": "5923cf6d7c82cb7de24c4f80ae6a324ec2f3f0e8865494131e52651104f4baf2",
+    "analysis/expected/paragraph/gof_comparison.csv": "d87b78ff280c8d441e2fdfa8cea93840e523151cde892b512c961afc98341097",
+    "analysis/expected/paragraph/mcmc_ess.csv": "dbae551496d1863b5d5512978aea135a7ea7c0fc69d8073f60ce2b6ef330a04d",
+    "analysis/expected/rank_stability.csv": "20d50c0243d653134499a1e2b11f2c1596d64408b5ef2941d66d4029ad66bf2f",
+    "analysis/expected/rank_stability_methods.json": "09910c808f0e0ed60a69dfcdbc4ba9a16c1ed839c4111a06fee3ccd079043c83",
+    "analysis/expected/README.md": "0f0db4b58234bf90e2bc9c4259a818d0ad2abe1abdaf819e91cb18d932d2a132",
+    "analysis/expected/report/centrality.csv": "7ede324ab871b80b5c7d3197a3157cfcecbb0a66061bd6b462f40fa4ee8a4575",
+    "analysis/expected/role_mixing.csv": "0e4a8c535a88936578448c260d87b9650a6ffe485eff0f0ad801c1e00d460aa2",
+    "analysis/expected/sentence/centrality.csv": "0e1f07fc52fc67e0c72f773886a8645aa1866868e4fbbbf661828a3f8539efbe",
+    "analysis/expected/sentence/gof_comparison.csv": "18240ac124e940ef2783532b3a4f60db9a5bfb2470faf673f5e920ac56590d3d",
+    "analysis/expected/sentence/mcmc_ess.csv": "cc42dc2e68513cb90df059a06f9c0d29c49a23f73c991dfbf8901d2b6610c7ca"
+  },
+  "published_files": {
+    "fit_status.json": {
+      "bytes": 5625,
+      "sha256": "e93c4343a45a487d3f26172633e0e833ed8f6519259d48da6dcc4f0ec0d21289"
+    },
+    "diagnostic_summary.json": {
+      "bytes": 543,
+      "sha256": "61268bd39d95f9093796ea52878a788f355edfd822128ae43741730cd3e531da"
+    },
+    "README.md": {
+      "bytes": 2302,
+      "sha256": "6253d883d1d1acb67d2663ee66215184c58b7ca193695dfc0cd396fc56228533"
+    }
+  },
+  "created_at_utc": "2026-12-01T06:16:44.077065+00:00",
+  "interpretation": "Verification of a terminal computational outcome, not validation of annotation, substantive model adequacy or causality."
+}
