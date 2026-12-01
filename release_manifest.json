@@ -250,8 +250,8 @@
       "sha256": "3145d987e4bf787e8759ce2e8f3d5cbc328cb612b89285fb8e4cea17e392da4b"
     },
     "analysis/validation/reproduction_checks.json": {
-      "bytes": 2237,
-      "sha256": "7ebd36c24d5583997cdd562d928a24a082710bf45c22fe3a33acb70587434484"
+      "bytes": 2722,
+      "sha256": "3b7f53c9787041001fb569559e7a304513344547999b2b3089d7b248cd737a5c"
     },
     "analysis/verify_analysis.R": {
       "bytes": 12222,

@@ -29,6 +29,14 @@
     "GOF_simulations": 1000,
     "saved_model_validation": "PASS"
   },
+  "paragraph_full_model_reestimated": {
+    "status": "MATCHES_ARCHIVED_NUMERICS",
+    "differences": 0,
+    "GOF_simulations": 1000,
+    "saved_model_validation": "PASS",
+    "paper_checks": 262,
+    "table_cells": 286
+  },
   "figure": {
     "status": "PASS",
     "byte_identical_to_release": true,
@@ -47,6 +55,13 @@
     "recorded_packages": 41,
     "matching_existing_library": true,
     "clean_library_restore_tested": false
+  },
+  "clean_checkout_smoke": {
+    "status": "PASS",
+    "tested_commit": "5591f1bbbb4f061d0f31c52e38fb5aa084d92758",
+    "tracked_files_byte_identical": 76,
+    "existing_R_library_reused": true,
+    "new_full_ERGM_fits_in_smoke_test": false
   },
   "extension": "The separately authorised 240-minute report run is recorded independently; the archived paper still reports its original 45-minute timeout.",
   "protected_files_unchanged": {
