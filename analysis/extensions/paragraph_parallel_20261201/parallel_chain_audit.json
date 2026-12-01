@@ -1,0 +1,52 @@
+{
+  "status": "PASS",
+  "scope": "Read-only saved-fit chain diagnostics and descriptive comparison; no adequacy threshold or new estimation",
+  "run_id": "p4par_20261201",
+  "baseline_run_id": "p20261201",
+  "chains": 4,
+  "finite_terms": 22,
+  "source_sha256": "9bc16d8024eb1b1d2f9b03a3dc8e93be653ad842c682ca1120d29e5b7b626539",
+  "input_manifest_sha256": "6dc5854cbfacc0df28c2820cd365004b5c716157226707500101b244c3498fec",
+  "model_sha256": "2fc09a148bd73251630025c5a947813dad2d87ae567a43448ff04f7dfd8a6724",
+  "fit_status_sha256": "0f58bee5454f32073b4feb7dafe07d28ed890e8a44dfcc18b92a1f26581c6d0a",
+  "parallel_model_sha256": "2fc09a148bd73251630025c5a947813dad2d87ae567a43448ff04f7dfd8a6724",
+  "serial_model_sha256": "48b44e10868b156068fd631ef4a28f00089e9ad8653101adcec016f42bd55537",
+  "input_hashes": {
+    "nodes": "a550efddf2f4becaf709680cbd5d7d82fbbf4d8f731ab67af80100af82cfa011",
+    "adjacency": "8ad9a07c4eeb665da5eca85fb9f29c00f55e000889b61c88c223c43f4d1d8644",
+    "main_role_cameo": "3a1f070c114723250044b7f7fc3b66733af9c41027bb992497a51871570b207a",
+    "role_freeze_manifest": "6dc5854cbfacc0df28c2820cd365004b5c716157226707500101b244c3498fec"
+  },
+  "helper_sha256": "100ea6c67a7ba4a34052803f12886e17f511942ccfafbd493942dd8a11d23d53",
+  "recorded_fit_warnings": [],
+  "monte_carlo_covariance_present": {
+    "serial": true,
+    "parallel": true
+  },
+  "notices": [
+    "PASS means identities and diagnostic exports were verified; it is not a declaration of good mixing or adequate structural fit.",
+    "Per-chain ESS and lag-one autocorrelation describe retained final-iteration statistics, not every iteration of fitting.",
+    "Combined coda ESS sums the chain-wise estimates; between-chain agreement and trace plots still require inspection.",
+    "Monte Carlo SE uses native vcov(sources='estimation'); model SE uses sources='model'; total SE uses sources='all'.",
+    "Coefficient differences are descriptive. No new significance test, acceptance threshold, or ranking of fits is imposed.",
+    "Goodness-of-fit simulations and their structural discrepancies must be assessed separately."
+  ],
+  "private_diagnostic_artifacts": {
+    "private-qa/chains/chain_inventory.csv": {
+      "sha256": "ca914822dabcb1cda4fb7164bebe1b3f01bfea0dc674097d12e08e156f8d8099",
+      "bytes": 198
+    },
+    "private-qa/chains/combined_finite_ess.csv": {
+      "sha256": "9916f217d114a8f2a19c78926bf3f95b47f4a654655a6adfc2bcccbba0d4c7bf",
+      "bytes": 1313
+    },
+    "private-qa/chains/finite_coefficient_comparison.csv": {
+      "sha256": "81812ea4735eecdba9a2ad2dc9a3d4ade83433f64494160c036418adddaa9802",
+      "bytes": 4615
+    },
+    "private-qa/chains/per_chain_finite_diagnostics.csv": {
+      "sha256": "3b0f09743a0953662e2d7df7458272c058f611178860e4e70435bffc90b456d4",
+      "bytes": 7107
+    }
+  }
+}

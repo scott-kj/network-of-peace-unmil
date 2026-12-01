@@ -1,0 +1,35 @@
+{
+  "requested_simulations": 1000,
+  "seed": 123,
+  "parallel": {
+    "workers": 4,
+    "type": "PSOCK",
+    "version_check": true,
+    "inherit_term_multithreading": false,
+    "worker_rng": "L'Ecuyer-CMRG",
+    "worker_seed": 123,
+    "parent_seed": 123,
+    "stream_initialization": "parallel::clusterSetRNGStream(cluster, iseed=123L) before each fit/GOF phase",
+    "sampling": "ergm divides the requested total sample size across workers using ceiling(total/workers); it does not multiply the requested total. Adaptive ESS is evaluated across chains.",
+    "original_control_semantics": "Generic MCMC.samplesize=4096 and MCMC.effectiveSize=512 are retained exactly. Unchanged MCMLE-specific defaults may override them; resolved fields are recorded.",
+    "reproducibility": "Reproducible for the recorded parallel configuration; not bit-identical to serial sampling."
+  },
+  "resolved": {
+    "nsim": 1000,
+    "MCMC.burnin": null,
+    "MCMC.interval": null,
+    "MCMC.batch": null,
+    "MCMC.prop": null,
+    "MCMC.prop.weights": null,
+    "MCMC.prop.args": null,
+    "MCMC.maxedges": null,
+    "MCMC.packagenames": null,
+    "MCMC.runtime.traceplot": false,
+    "network.output": "network",
+    "seed": 123,
+    "parallel": 4,
+    "parallel.type": "PSOCK",
+    "parallel.version.check": true,
+    "parallel.inherit.MT": false
+  }
+}

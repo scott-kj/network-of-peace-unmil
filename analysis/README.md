@@ -60,7 +60,22 @@ Successful full fits receive MCMC diagnostics and 1,000 GOF simulations. Model o
 
 Existing accepted or terminal attempts are preserved. To start another attempt, choose a fresh run ID. Reusing a run ID requires its bound inputs and runtime allowance to match. Checkpoints are saved for diagnosis/recovery; their presence does not by itself mean a later invocation resumes that chain.
 
-## 3. Extend the report-model computation
+## 3. Retry paragraph Model 4 with four parallel workers
+
+~~~sh
+Rscript --vanilla analysis/run_paragraph_parallel.R --cluster-check-only --run-id pprobe --workers 4
+Rscript --vanilla analysis/run_paragraph_parallel.R --run-id pparallel --workers 4 --time-limit-minutes 45 --checkpoint
+Rscript --vanilla analysis/summarize_diagnostics.R --run-id=pparallel
+Rscript --vanilla analysis/verify_analysis.R --run-id=pparallel --scales=paragraph
+~~~
+
+This separate runner permits only the paragraph specification. It recomputes paragraph Models 1–3 to retain the original Model 3 initializer, then estimates Model 4 using four PSOCK workers. The formula, role assignments, boundaries, seed 123 and original nonparallel control arguments are retained. Each worker receives a separate L'Ecuyer-CMRG random-number stream. The requested total MCMC sample is divided across workers; the effective-sample-size calculation combines the chains. The resolved MCMLE-specific controls are recorded because package defaults can supersede the generic MCMC controls. The same 1,000-network GOF assessment also uses four workers.
+
+Use distinct run IDs for the startup probe and estimation. Worker versions, random-state hashes and process IDs are recorded locally; owned clusters are closed after each phase. The R elapsed-time ceiling relies on interrupt checks, so long-running external execution should also monitor its worker processes. No dependencies are installed. Parallel draws follow a different trajectory from the serial run, so exact coefficient equality is not expected. See the [official parallel-processing documentation](https://statnet.r-universe.dev/ergm/doc/manual.html#ergm-parallel).
+
+**Recorded outcome, 1 December 2026:** the [paragraph-only parallel attempt](extensions/paragraph_parallel_20261201/) met its numerical stopping criterion after 15 iterations and 331.68 seconds of fitting; all 1,000 GOF simulations completed. All 22 finite coefficients retained their signs and unadjusted nominal p<0.05 classifications relative to the serial fit. All six signed boundary estimates and the OPP matching omission were preserved. Six observed diagnostic bins remained outside their pointwise 95% simulation envelopes, including two outside the entire simulated range. This was one computational retry, with no selection among additional attempts and no replacement of the paper's estimates. The observed runtime comparison is not a controlled speed benchmark.
+
+## 4. Extend the report-model computation
 
 ~~~sh
 Rscript --vanilla analysis/run_analysis.R --scale=report --run-id report240 --time-limit-minutes=240 --checkpoint
@@ -74,7 +89,7 @@ The paper's report-level Model 4 stopped at its original 45-minute limit. The ex
 
 The completed reproduction matched all three networks and their centralities, all nine Models 1–3, the sentence and paragraph full-model numerical outputs and 1,000-simulation GOF summaries, both main-paper tables, and Figure 1. See the [verification record](validation/reproduction_checks.json). The same recorded R library was used; a clean dependency installation was not tested. Numerical reproduction does not remove the paper's structural-fit qualifications.
 
-## 4. Compare results and reproduce the figure
+## 5. Compare results and reproduce the figure
 
 The archived CSVs provide full precision. For a new run, compare its outputs with them and retain any differences. Deterministic network construction and centralities should agree exactly up to documented floating-point tolerance. Stochastic estimation and simulation can vary with numerical libraries and software versions, even with the same seed.
 

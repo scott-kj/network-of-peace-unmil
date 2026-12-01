@@ -47,6 +47,8 @@ The archived results in `analysis/expected/` retain Revision 1.4's original stop
 
 The [verified reproduction](analysis/validation/reproduction_checks.json) matched the networks, centralities, Models 1–3, sentence and paragraph full-model outputs, both main-paper tables and Figure 1. The separate [four-hour report-model attempt](analysis/extensions/report_240m_20261201/) also reached its time limit without an accepted full-model fit. Its outcome is recorded without replacing the paper or publishing provisional estimates.
 
+A subsequent [paragraph-only parallel retry](analysis/extensions/paragraph_parallel_20261201/) used four workers and converged after 15 iterations, taking 331.68 seconds of fitting. All 1,000 GOF simulations completed. Finite coefficient signs and nominal significance classifications were unchanged, while the structural GOF discrepancies remained. The [paragraph-only runner and instructions](analysis/README.md#3-retry-paragraph-model-4-with-four-parallel-workers) reproduce this separate execution; the manuscript and its archived estimates remain unchanged.
+
 ## Build the manuscript
 
 The supplied PDF can be read without installing anything. To build the source, use an existing Python environment with `pypdf`, XeLaTeX and a complete TeX installation. Obtain the complete Springer Nature `sn-jnl` template distribution and preserve its upstream notices. Supply the licensed fonts listed in `manuscript/font-profile.json`, either in `manuscript/fonts/`, through `JCSS_FONT_DIR`, or from an existing Windows font installation.

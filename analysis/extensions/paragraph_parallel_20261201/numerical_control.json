@@ -1,0 +1,50 @@
+{
+  "requested": {
+    "seed": 123,
+    "drop": true,
+    "MCMLE_maxit": 60,
+    "burnin": 65536,
+    "interval": 1024,
+    "samplesize": 4096,
+    "effective_size": 512,
+    "confidence": 0.99,
+    "solver": "glpk",
+    "GOF_nsim": 1000,
+    "checkpoint_enabled": true,
+    "parallel": {
+      "workers": 4,
+      "type": "PSOCK",
+      "version_check": true,
+      "inherit_term_multithreading": false,
+      "worker_rng": "L'Ecuyer-CMRG",
+      "worker_seed": 123,
+      "parent_seed": 123,
+      "stream_initialization": "parallel::clusterSetRNGStream(cluster, iseed=123L) before each fit/GOF phase",
+      "sampling": "ergm divides the requested total sample size across workers using ceiling(total/workers); it does not multiply the requested total. Adaptive ESS is evaluated across chains.",
+      "original_control_semantics": "Generic MCMC.samplesize=4096 and MCMC.effectiveSize=512 are retained exactly. Unchanged MCMLE-specific defaults may override them; resolved fields are recorded.",
+      "reproducibility": "Reproducible for the recorded parallel configuration; not bit-identical to serial sampling."
+    },
+    "initialization": "stage3_plus_zero_gwesp",
+    "boundary_handling": "Exact positive-infinite partial offsets for known upper matching boundaries; native automatic negative-infinite offsets for lower boundaries; original unconstrained-dyad nobs convention."
+  },
+  "resolved": {
+    "MCMC.burnin": 65536,
+    "MCMC.interval": 1024,
+    "MCMC.samplesize": 4096,
+    "MCMC.effectiveSize": 512,
+    "MCMLE.burnin": 16384,
+    "MCMLE.interval": 1024,
+    "MCMLE.samplesize": null,
+    "MCMLE.effectiveSize": 64,
+    "MCMLE.maxit": 60,
+    "MCMLE.confidence": 0.99,
+    "MCMLE.steplength.solver": "glpk",
+    "MCMLE.samplesize.min": 256,
+    "MCMLE.samplesize.per_theta": 32,
+    "parallel": 4,
+    "parallel.type": "PSOCK",
+    "parallel.version.check": true,
+    "parallel.inherit.MT": false,
+    "checkpoint": "private-run/analysis/paragraph/model_4/checkpoints/step_%03d.RData"
+  }
+}

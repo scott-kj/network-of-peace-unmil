@@ -80,5 +80,16 @@
     "paper/Network_of_Peace_Revision_1_4.pdf": "cc17b60cbfbd20b57e68012e1c0af3d0aee2687e7c500510b9170664bb5a9de3",
     "docs/index.html": "744f0985235ae906cb6ed6a8184b7c87f62f71636bc5e26890151f7a38121746"
   },
-  "interpretation": "Numerical reproduction is distinct from independent annotation validation, model adequacy or causal inference."
+  "interpretation": "Numerical reproduction is distinct from independent annotation validation, model adequacy or causal inference.",
+  "paragraph_parallel_retry": {
+    "path": "analysis/extensions/paragraph_parallel_20261201",
+    "workers": 4,
+    "fit_status": "CONVERGED_WITH_BOUNDARY_PARAMETERS",
+    "iterations": 15,
+    "fit_elapsed_seconds": 331.67697501182556,
+    "GOF_simulations": 1000,
+    "structural_fit_status": "POINTWISE_DISCREPANCIES_REQUIRING_QUALIFICATION",
+    "verification_receipt_sha256": "da8bc421fec32cf4b1bcea8dd7e002b5acae00a21b7d60efef09fa0b32959029",
+    "paper_unchanged": true
+  }
 }

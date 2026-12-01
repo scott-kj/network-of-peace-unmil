@@ -1,0 +1,91 @@
+{
+  "scale": "paragraph",
+  "capacity_policy": "all_recorded_capacities",
+  "role_freeze_sha256": "6dc5854cbfacc0df28c2820cd365004b5c716157226707500101b244c3498fec",
+  "simulations": 1000,
+  "numerical_convergence_status": "CONVERGED_WITH_BOUNDARY_PARAMETERS",
+  "numerical_criterion_met": true,
+  "numerical_stopping_evidence": "Convergence test p-value: 0.0007. Converged with 99% confidence.",
+  "computational_gof_status": "COMPLETE",
+  "structural_fit_status": "POINTWISE_DISCREPANCIES_REQUIRING_QUALIFICATION",
+  "finite_parameter_ess_min": 483.63946747865,
+  "finite_parameter_ess_max": 8072.849070657482,
+  "lag1_autocorrelation_max": 0.8954064975115,
+  "boundary_parameters": [
+    "nodematch.main_role_cameo.BUS",
+    "nodematch.main_role_cameo.COP",
+    "nodematch.main_role_cameo.CVL",
+    "nodematch.main_role_cameo.ELI",
+    "nodematch.main_role_cameo.JUD",
+    "nodematch.main_role_cameo.REB"
+  ],
+  "unidentifiable_singleton_matching": "OPP",
+  "observed_isolates": 21,
+  "simulated_isolates_mean": 42.151,
+  "simulated_isolates_min": 11,
+  "simulated_isolates_max": 83,
+  "outside_pointwise_95_count": 6,
+  "outside_pointwise_95_bins": [
+    {
+      "statistic": "deg",
+      "bin": "2",
+      "observed": 24,
+      "simulated_q025": 5,
+      "simulated_q975": 22
+    },
+    {
+      "statistic": "deg",
+      "bin": "3",
+      "observed": 22,
+      "simulated_q025": 4,
+      "simulated_q975": 17
+    },
+    {
+      "statistic": "deg",
+      "bin": "28",
+      "observed": 1,
+      "simulated_q025": 0,
+      "simulated_q975": 0
+    },
+    {
+      "statistic": "espart",
+      "bin": "6",
+      "observed": 20,
+      "simulated_q025": 0,
+      "simulated_q975": 8
+    },
+    {
+      "statistic": "espart",
+      "bin": "9",
+      "observed": 3,
+      "simulated_q025": 0,
+      "simulated_q975": 1
+    },
+    {
+      "statistic": "espart",
+      "bin": "11",
+      "observed": 2,
+      "simulated_q025": 0,
+      "simulated_q975": 0
+    }
+  ],
+  "outside_full_simulation_range_count": 2,
+  "outside_full_simulation_range_bins": [
+    {
+      "statistic": "espart",
+      "bin": "6",
+      "observed": 20,
+      "simulated_min": 0,
+      "simulated_max": 14
+    },
+    {
+      "statistic": "espart",
+      "bin": "11",
+      "observed": 2,
+      "simulated_min": 0,
+      "simulated_max": 1
+    }
+  ],
+  "pointwise_notice": "Pointwise simulation envelopes are descriptive diagnostics, not multiplicity-adjusted omnibus hypothesis tests.",
+  "numerical_notice": "The stopping criterion, MCMC dependence and structural goodness of fit are assessed separately."
+}

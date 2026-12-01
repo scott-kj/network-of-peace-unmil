@@ -1,0 +1,1327 @@
+{
+  "status": "DESCRIPTIVE_COMPARISON_COMPLETE",
+  "scale": "paragraph",
+  "model": 4,
+  "same_scientific_input_hashes": {
+    "nodes": "a550efddf2f4becaf709680cbd5d7d82fbbf4d8f731ab67af80100af82cfa011",
+    "adjacency": "8ad9a07c4eeb665da5eca85fb9f29c00f55e000889b61c88c223c43f4d1d8644",
+    "main_role_cameo": "3a1f070c114723250044b7f7fc3b66733af9c41027bb992497a51871570b207a"
+  },
+  "scientific_formula": "actor_network ~ edges + nodematch(\"main_role_cameo\", diff = TRUE, levels = matching_codes) + nodefactor(\"main_role_cameo\", levels = main_codes) + gwesp(0.3, fixed = TRUE)",
+  "finite_coefficient_differences": [
+    {
+      "term": "edges",
+      "baseline_estimate": -6.05728565379779,
+      "candidate_estimate": -6.05566997376462,
+      "difference_candidate_minus_baseline": 0.0016156800331703636,
+      "baseline_se": 0.342267727042857,
+      "candidate_se": 0.343479904773552,
+      "difference_in_baseline_se_units": 0.004720515273612275,
+      "baseline_sign": "negative",
+      "candidate_sign": "negative",
+      "sign_changed": false,
+      "baseline_p": 4.38280269376281e-70,
+      "candidate_p": 1.44079585334452e-69,
+      "baseline_p_lt_0_05": true,
+      "candidate_p_lt_0_05": true,
+      "nominal_classification_changed": false
+    },
+    {
+      "term": "gwesp.fixed.0.3",
+      "baseline_estimate": 2.67035237859902,
+      "candidate_estimate": 2.66907085202692,
+      "difference_candidate_minus_baseline": -0.0012815265720997893,
+      "baseline_se": 0.192477199728059,
+      "candidate_se": 0.192602416251902,
+      "difference_in_baseline_se_units": -0.006658069495557871,
+      "baseline_sign": "positive",
+      "candidate_sign": "positive",
+      "sign_changed": false,
+      "baseline_p": 9.15587856298101e-44,
+      "candidate_p": 1.13911698887388e-43,
+      "baseline_p_lt_0_05": true,
+      "candidate_p_lt_0_05": true,
+      "nominal_classification_changed": false
+    },
+    {
+      "term": "nodefactor.main_role_cameo.BUS",
+      "baseline_estimate": -0.625831673970281,
+      "candidate_estimate": -0.629833759348985,
+      "difference_candidate_minus_baseline": -0.004002085378703946,
+      "baseline_se": 0.647221692652559,
+      "candidate_se": 0.644678319349377,
+      "difference_in_baseline_se_units": -0.0061834846145250285,
+      "baseline_sign": "negative",
+      "candidate_sign": "negative",
+      "sign_changed": false,
+      "baseline_p": 0.333568521095575,
+      "candidate_p": 0.328582175655438,
+      "baseline_p_lt_0_05": false,
+      "candidate_p_lt_0_05": false,
+      "nominal_classification_changed": false
+    },
+    {
+      "term": "nodefactor.main_role_cameo.COP",
+      "baseline_estimate": -0.359923039992963,
+      "candidate_estimate": -0.362226352085905,
+      "difference_candidate_minus_baseline": -0.0023033120929419892,
+      "baseline_se": 0.449208312589162,
+      "candidate_se": 0.437546651697182,
+      "difference_in_baseline_se_units": -0.005127492142044481,
+      "baseline_sign": "negative",
+      "candidate_sign": "negative",
+      "sign_changed": false,
+      "baseline_p": 0.422993528206286,
+      "candidate_p": 0.407751109347027,
+      "baseline_p_lt_0_05": false,
+      "candidate_p_lt_0_05": false,
+      "nominal_classification_changed": false
+    },
+    {
+      "term": "nodefactor.main_role_cameo.CRM",
+      "baseline_estimate": -0.00374292989996951,
+      "candidate_estimate": -0.00519653192372809,
+      "difference_candidate_minus_baseline": -0.0014536020237585798,
+      "baseline_se": 0.221177420402728,
+      "candidate_se": 0.219376442291944,
+      "difference_in_baseline_se_units": -0.006572108586454293,
+      "baseline_sign": "negative",
+      "candidate_sign": "negative",
+      "sign_changed": false,
+      "baseline_p": 0.986498244539548,
+      "candidate_p": 0.981101686065638,
+      "baseline_p_lt_0_05": false,
+      "candidate_p_lt_0_05": false,
+      "nominal_classification_changed": false
+    },
+    {
+      "term": "nodefactor.main_role_cameo.CVL",
+      "baseline_estimate": -0.549555450545965,
+      "candidate_estimate": -0.553473847692877,
+      "difference_candidate_minus_baseline": -0.0039183971469120005,
+      "baseline_se": 0.397613588866192,
+      "candidate_se": 0.393775195444583,
+      "difference_in_baseline_se_units": -0.009854786799629853,
+      "baseline_sign": "negative",
+      "candidate_sign": "negative",
+      "sign_changed": false,
+      "baseline_p": 0.166930413481533,
+      "candidate_p": 0.159855436595148,
+      "baseline_p_lt_0_05": false,
+      "candidate_p_lt_0_05": false,
+      "nominal_classification_changed": false
+    },
+    {
+      "term": "nodefactor.main_role_cameo.ELI",
+      "baseline_estimate": -0.11336689283055,
+      "candidate_estimate": -0.116785073567776,
+      "difference_candidate_minus_baseline": -0.0034181807372259954,
+      "baseline_se": 0.256758223077871,
+      "candidate_se": 0.25506193035089,
+      "difference_in_baseline_se_units": -0.013312838421495507,
+      "baseline_sign": "negative",
+      "candidate_sign": "negative",
+      "sign_changed": false,
+      "baseline_p": 0.658828122837862,
+      "candidate_p": 0.647046214410819,
+      "baseline_p_lt_0_05": false,
+      "candidate_p_lt_0_05": false,
+      "nominal_classification_changed": false
+    },
+    {
+      "term": "nodefactor.main_role_cameo.IGO",
+      "baseline_estimate": -0.628946133117281,
+      "candidate_estimate": -0.631158078078965,
+      "difference_candidate_minus_baseline": -0.002211944961683976,
+      "baseline_se": 0.214089449168971,
+      "candidate_se": 0.217475548977294,
+      "difference_in_baseline_se_units": -0.010331872823579405,
+      "baseline_sign": "negative",
+      "candidate_sign": "negative",
+      "sign_changed": false,
+      "baseline_p": 0.00330579325714202,
+      "candidate_p": 0.00370548948780463,
+      "baseline_p_lt_0_05": true,
+      "candidate_p_lt_0_05": true,
+      "nominal_classification_changed": false
+    },
+    {
+      "term": "nodefactor.main_role_cameo.INS",
+      "baseline_estimate": -0.2592856777984,
+      "candidate_estimate": -0.257089910826851,
+      "difference_candidate_minus_baseline": 0.002195766971548996,
+      "baseline_se": 0.206202807566661,
+      "candidate_se": 0.205737716765794,
+      "difference_in_baseline_se_units": 0.01064857941296047,
+      "baseline_sign": "negative",
+      "candidate_sign": "negative",
+      "sign_changed": false,
+      "baseline_p": 0.208597828693228,
+      "candidate_p": 0.211445596625218,
+      "baseline_p_lt_0_05": false,
+      "candidate_p_lt_0_05": false,
+      "nominal_classification_changed": false
+    },
+    {
+      "term": "nodefactor.main_role_cameo.JUD",
+      "baseline_estimate": -0.812473997692289,
+      "candidate_estimate": -0.814919768798802,
+      "difference_candidate_minus_baseline": -0.002445771106513006,
+      "baseline_se": 0.703808470942407,
+      "candidate_se": 0.688964808310348,
+      "difference_in_baseline_se_units": -0.003475052102226182,
+      "baseline_sign": "negative",
+      "candidate_sign": "negative",
+      "sign_changed": false,
+      "baseline_p": 0.248337671472277,
+      "candidate_p": 0.236881404819276,
+      "baseline_p_lt_0_05": false,
+      "candidate_p_lt_0_05": false,
+      "nominal_classification_changed": false
+    },
+    {
+      "term": "nodefactor.main_role_cameo.LEG",
+      "baseline_estimate": -0.0798626735039581,
+      "candidate_estimate": -0.0790453274164487,
+      "difference_candidate_minus_baseline": 0.000817346087509413,
+      "baseline_se": 0.205521329894525,
+      "candidate_se": 0.204839321642269,
+      "difference_in_baseline_se_units": 0.003976940436931197,
+      "baseline_sign": "negative",
+      "candidate_sign": "negative",
+      "sign_changed": false,
+      "baseline_p": 0.697582561600973,
+      "candidate_p": 0.699578565104185,
+      "baseline_p_lt_0_05": false,
+      "candidate_p_lt_0_05": false,
+      "nominal_classification_changed": false
+    },
+    {
+      "term": "nodefactor.main_role_cameo.MED",
+      "baseline_estimate": -0.760744626480227,
+      "candidate_estimate": -0.762646382035731,
+      "difference_candidate_minus_baseline": -0.0019017555555039811,
+      "baseline_se": 0.476663459598954,
+      "candidate_se": 0.473283270109952,
+      "difference_in_baseline_se_units": -0.003989723812905742,
+      "baseline_sign": "negative",
+      "candidate_sign": "negative",
+      "sign_changed": false,
+      "baseline_p": 0.110493596776438,
+      "candidate_p": 0.107093616296278,
+      "baseline_p_lt_0_05": false,
+      "candidate_p_lt_0_05": false,
+      "nominal_classification_changed": false
+    },
+    {
+      "term": "nodefactor.main_role_cameo.OPP",
+      "baseline_estimate": -0.366747229773733,
+      "candidate_estimate": -0.358201100484015,
+      "difference_candidate_minus_baseline": 0.008546129289717985,
+      "baseline_se": 0.607438533529296,
+      "candidate_se": 0.593668092195771,
+      "difference_in_baseline_se_units": 0.014069126039903783,
+      "baseline_sign": "negative",
+      "candidate_sign": "negative",
+      "sign_changed": false,
+      "baseline_p": 0.546003062757836,
+      "candidate_p": 0.546263041425464,
+      "baseline_p_lt_0_05": false,
+      "candidate_p_lt_0_05": false,
+      "nominal_classification_changed": false
+    },
+    {
+      "term": "nodefactor.main_role_cameo.PTY",
+      "baseline_estimate": 0.0162511758760429,
+      "candidate_estimate": 0.018164546948167,
+      "difference_candidate_minus_baseline": 0.0019133710721240989,
+      "baseline_se": 0.212280331439515,
+      "candidate_se": 0.210860945285994,
+      "difference_in_baseline_se_units": 0.00901341664180167,
+      "baseline_sign": "positive",
+      "candidate_sign": "positive",
+      "sign_changed": false,
+      "baseline_p": 0.938977352134449,
+      "candidate_p": 0.931351412545076,
+      "baseline_p_lt_0_05": false,
+      "candidate_p_lt_0_05": false,
+      "nominal_classification_changed": false
+    },
+    {
+      "term": "nodefactor.main_role_cameo.REB",
+      "baseline_estimate": -0.182883836842426,
+      "candidate_estimate": -0.183614200115759,
+      "difference_candidate_minus_baseline": -0.000730363273332979,
+      "baseline_se": 0.292220249789085,
+      "candidate_se": 0.295174331300808,
+      "difference_in_baseline_se_units": -0.0024993588700992875,
+      "baseline_sign": "negative",
+      "candidate_sign": "negative",
+      "sign_changed": false,
+      "baseline_p": 0.531418285791234,
+      "candidate_p": 0.533906747059285,
+      "baseline_p_lt_0_05": false,
+      "candidate_p_lt_0_05": false,
+      "nominal_classification_changed": false
+    },
+    {
+      "term": "nodematch.main_role_cameo.CRM",
+      "baseline_estimate": 1.90707405507486,
+      "candidate_estimate": 1.90577750006278,
+      "difference_candidate_minus_baseline": -0.0012965550120800362,
+      "baseline_se": 0.842242544693385,
+      "candidate_se": 0.843412974218781,
+      "difference_in_baseline_se_units": -0.0015394081197264166,
+      "baseline_sign": "positive",
+      "candidate_sign": "positive",
+      "sign_changed": false,
+      "baseline_p": 0.0235568181665666,
+      "candidate_p": 0.0238459739220609,
+      "baseline_p_lt_0_05": true,
+      "candidate_p_lt_0_05": true,
+      "nominal_classification_changed": false
+    },
+    {
+      "term": "nodematch.main_role_cameo.GOV",
+      "baseline_estimate": 0.227528503010991,
+      "candidate_estimate": 0.228155202962566,
+      "difference_candidate_minus_baseline": 0.0006266999515749938,
+      "baseline_se": 0.281547505702513,
+      "candidate_se": 0.281596338398702,
+      "difference_in_baseline_se_units": 0.0022259119291831823,
+      "baseline_sign": "positive",
+      "candidate_sign": "positive",
+      "sign_changed": false,
+      "baseline_p": 0.419012647291654,
+      "candidate_p": 0.41781330051984,
+      "baseline_p_lt_0_05": false,
+      "candidate_p_lt_0_05": false,
+      "nominal_classification_changed": false
+    },
+    {
+      "term": "nodematch.main_role_cameo.IGO",
+      "baseline_estimate": 1.86937928759824,
+      "candidate_estimate": 1.87388907601883,
+      "difference_candidate_minus_baseline": 0.004509788420590022,
+      "baseline_se": 0.34565582261327,
+      "candidate_se": 0.348508479832644,
+      "difference_in_baseline_se_units": 0.013047048901113717,
+      "baseline_sign": "positive",
+      "candidate_sign": "positive",
+      "sign_changed": false,
+      "baseline_p": 6.36577470352331e-08,
+      "candidate_p": 7.57866810663249e-08,
+      "baseline_p_lt_0_05": true,
+      "candidate_p_lt_0_05": true,
+      "nominal_classification_changed": false
+    },
+    {
+      "term": "nodematch.main_role_cameo.INS",
+      "baseline_estimate": 1.62481861730613,
+      "candidate_estimate": 1.62022775551695,
+      "difference_candidate_minus_baseline": -0.004590861789180112,
+      "baseline_se": 0.381677484568423,
+      "candidate_se": 0.379547726912473,
+      "difference_in_baseline_se_units": -0.012028117913141172,
+      "baseline_sign": "positive",
+      "candidate_sign": "positive",
+      "sign_changed": false,
+      "baseline_p": 2.07145726294371e-05,
+      "candidate_p": 1.96493916170907e-05,
+      "baseline_p_lt_0_05": true,
+      "candidate_p_lt_0_05": true,
+      "nominal_classification_changed": false
+    },
+    {
+      "term": "nodematch.main_role_cameo.LEG",
+      "baseline_estimate": 1.14827876491643,
+      "candidate_estimate": 1.15102081111128,
+      "difference_candidate_minus_baseline": 0.0027420461948499675,
+      "baseline_se": 0.498030648545481,
+      "candidate_se": 0.494434229245915,
+      "difference_in_baseline_se_units": 0.005505778013578534,
+      "baseline_sign": "positive",
+      "candidate_sign": "positive",
+      "sign_changed": false,
+      "baseline_p": 0.0211308258413659,
+      "candidate_p": 0.0199144744881389,
+      "baseline_p_lt_0_05": true,
+      "candidate_p_lt_0_05": true,
+      "nominal_classification_changed": false
+    },
+    {
+      "term": "nodematch.main_role_cameo.MED",
+      "baseline_estimate": 3.99710359637865,
+      "candidate_estimate": 4.00710647158798,
+      "difference_candidate_minus_baseline": 0.01000287520932952,
+      "baseline_se": 1.05792611663284,
+      "candidate_se": 1.06630207469703,
+      "difference_in_baseline_se_units": 0.009455173713989217,
+      "baseline_sign": "positive",
+      "candidate_sign": "positive",
+      "sign_changed": false,
+      "baseline_p": 0.000157937739374327,
+      "candidate_p": 0.000171313289870861,
+      "baseline_p_lt_0_05": true,
+      "candidate_p_lt_0_05": true,
+      "nominal_classification_changed": false
+    },
+    {
+      "term": "nodematch.main_role_cameo.PTY",
+      "baseline_estimate": 0.976502979046887,
+      "candidate_estimate": 0.967483866203645,
+      "difference_candidate_minus_baseline": -0.009019112843241972,
+      "baseline_se": 0.809139914006313,
+      "candidate_se": 0.789545146629177,
+      "difference_in_baseline_se_units": -0.011146542998460466,
+      "baseline_sign": "positive",
+      "candidate_sign": "positive",
+      "sign_changed": false,
+      "baseline_p": 0.227493499089663,
+      "candidate_p": 0.220436355334457,
+      "baseline_p_lt_0_05": false,
+      "candidate_p_lt_0_05": false,
+      "nominal_classification_changed": false
+    }
+  ],
+  "parameter_status_transitions": [],
+  "sign_changes": [],
+  "nominal_p_0_05_classification_changes": [],
+  "signed_boundaries": [
+    {
+      "term": "nodematch.main_role_cameo.BUS",
+      "baseline": {
+        "parameter_status": "boundary_lower",
+        "estimate": "-Inf",
+        "no_finite_wald": true,
+        "valid_signed_boundary": true
+      },
+      "candidate": {
+        "parameter_status": "boundary_lower",
+        "estimate": "-Inf",
+        "no_finite_wald": true,
+        "valid_signed_boundary": true
+      },
+      "exactly_preserved": true
+    },
+    {
+      "term": "nodematch.main_role_cameo.COP",
+      "baseline": {
+        "parameter_status": "boundary_lower",
+        "estimate": "-Inf",
+        "no_finite_wald": true,
+        "valid_signed_boundary": true
+      },
+      "candidate": {
+        "parameter_status": "boundary_lower",
+        "estimate": "-Inf",
+        "no_finite_wald": true,
+        "valid_signed_boundary": true
+      },
+      "exactly_preserved": true
+    },
+    {
+      "term": "nodematch.main_role_cameo.CVL",
+      "baseline": {
+        "parameter_status": "boundary_lower",
+        "estimate": "-Inf",
+        "no_finite_wald": true,
+        "valid_signed_boundary": true
+      },
+      "candidate": {
+        "parameter_status": "boundary_lower",
+        "estimate": "-Inf",
+        "no_finite_wald": true,
+        "valid_signed_boundary": true
+      },
+      "exactly_preserved": true
+    },
+    {
+      "term": "nodematch.main_role_cameo.ELI",
+      "baseline": {
+        "parameter_status": "boundary_lower",
+        "estimate": "-Inf",
+        "no_finite_wald": true,
+        "valid_signed_boundary": true
+      },
+      "candidate": {
+        "parameter_status": "boundary_lower",
+        "estimate": "-Inf",
+        "no_finite_wald": true,
+        "valid_signed_boundary": true
+      },
+      "exactly_preserved": true
+    },
+    {
+      "term": "nodematch.main_role_cameo.JUD",
+      "baseline": {
+        "parameter_status": "boundary_lower",
+        "estimate": "-Inf",
+        "no_finite_wald": true,
+        "valid_signed_boundary": true
+      },
+      "candidate": {
+        "parameter_status": "boundary_lower",
+        "estimate": "-Inf",
+        "no_finite_wald": true,
+        "valid_signed_boundary": true
+      },
+      "exactly_preserved": true
+    },
+    {
+      "term": "nodematch.main_role_cameo.REB",
+      "baseline": {
+        "parameter_status": "boundary_upper",
+        "estimate": "Inf",
+        "no_finite_wald": true,
+        "valid_signed_boundary": true
+      },
+      "candidate": {
+        "parameter_status": "boundary_upper",
+        "estimate": "Inf",
+        "no_finite_wald": true,
+        "valid_signed_boundary": true
+      },
+      "exactly_preserved": true
+    }
+  ],
+  "all_signed_boundaries_exactly_preserved": true,
+  "omitted_singleton": {
+    "baseline": {
+      "declared_omitted": true,
+      "excluded_from_fitted_matching_codes": true,
+      "main_effect_retained": true,
+      "matching_placeholder_unidentifiable_without_wald": true
+    },
+    "candidate": {
+      "declared_omitted": true,
+      "excluded_from_fitted_matching_codes": true,
+      "main_effect_retained": true,
+      "matching_placeholder_unidentifiable_without_wald": true
+    },
+    "preserved": true
+  },
+  "criteria": {
+    "logLik": {
+      "baseline": -602.50199836989,
+      "candidate": -601.858605944153,
+      "difference_candidate_minus_baseline": 0.6433924257369199
+    },
+    "AIC": {
+      "baseline": 1249.00399673978,
+      "candidate": 1247.71721188831,
+      "difference_candidate_minus_baseline": -1.2867848514699745
+    },
+    "BIC": {
+      "baseline": 1399.10156953735,
+      "candidate": 1397.81478468588,
+      "difference_candidate_minus_baseline": -1.2867848514699745
+    }
+  },
+  "criteria_metadata": {
+    "finite_parameter_df": {
+      "baseline": "22",
+      "candidate": "22",
+      "equal": true
+    },
+    "nobs_package": {
+      "baseline": "6786",
+      "candidate": "6786",
+      "equal": true
+    },
+    "logLik_nobs": {
+      "baseline": "6786",
+      "candidate": "6786",
+      "equal": true
+    },
+    "BIC_nobs": {
+      "baseline": "6786",
+      "candidate": "6786",
+      "equal": true
+    },
+    "free_dyads_on_boundary_face": {
+      "baseline": "6764",
+      "candidate": "6764",
+      "equal": true
+    }
+  },
+  "gof": {
+    "baseline": {
+      "by_statistic": {
+        "deg": {
+          "bins": 117,
+          "outside_pointwise_95": 3,
+          "outside_full_simulation_range": 0
+        },
+        "espart": {
+          "bins": 116,
+          "outside_pointwise_95": 3,
+          "outside_full_simulation_range": 2
+        },
+        "triadcensus": {
+          "bins": 4,
+          "outside_pointwise_95": 0,
+          "outside_full_simulation_range": 0
+        },
+        "model": {
+          "bins": 28,
+          "outside_pointwise_95": 0,
+          "outside_full_simulation_range": 0
+        }
+      },
+      "outside_pointwise_95_bins": [
+        "deg:2",
+        "deg:28",
+        "deg:3",
+        "espart:11",
+        "espart:6",
+        "espart:9"
+      ],
+      "outside_full_simulation_range_bins": [
+        "espart:11",
+        "espart:6"
+      ],
+      "outside_pointwise_95_count": 6,
+      "outside_full_simulation_range_count": 2,
+      "isolates": {
+        "observed": 21.0,
+        "simulated_mean": 41.615,
+        "simulated_min": 15.0,
+        "simulated_max": 88.0,
+        "simulated_q025": 20.0,
+        "simulated_q975": 73.0
+      }
+    },
+    "candidate": {
+      "by_statistic": {
+        "deg": {
+          "bins": 117,
+          "outside_pointwise_95": 3,
+          "outside_full_simulation_range": 0
+        },
+        "espart": {
+          "bins": 116,
+          "outside_pointwise_95": 3,
+          "outside_full_simulation_range": 2
+        },
+        "triadcensus": {
+          "bins": 4,
+          "outside_pointwise_95": 0,
+          "outside_full_simulation_range": 0
+        },
+        "model": {
+          "bins": 28,
+          "outside_pointwise_95": 0,
+          "outside_full_simulation_range": 0
+        }
+      },
+      "outside_pointwise_95_bins": [
+        "deg:2",
+        "deg:28",
+        "deg:3",
+        "espart:11",
+        "espart:6",
+        "espart:9"
+      ],
+      "outside_full_simulation_range_bins": [
+        "espart:11",
+        "espart:6"
+      ],
+      "outside_pointwise_95_count": 6,
+      "outside_full_simulation_range_count": 2,
+      "isolates": {
+        "observed": 21.0,
+        "simulated_mean": 42.151,
+        "simulated_min": 11.0,
+        "simulated_max": 83.0,
+        "simulated_q025": 20.0,
+        "simulated_q975": 72.0
+      }
+    },
+    "discrepancy_changes": {
+      "outside_pointwise_95_bins": {
+        "newly_outside": [],
+        "no_longer_outside": [],
+        "outside_in_both": [
+          "deg:2",
+          "deg:28",
+          "deg:3",
+          "espart:11",
+          "espart:6",
+          "espart:9"
+        ]
+      },
+      "outside_full_simulation_range_bins": {
+        "newly_outside": [],
+        "no_longer_outside": [],
+        "outside_in_both": [
+          "espart:11",
+          "espart:6"
+        ]
+      }
+    },
+    "bins_only_in_baseline": [],
+    "bins_only_in_candidate": []
+  },
+  "settings_differences": {
+    "parallel": {
+      "baseline": null,
+      "candidate": {
+        "workers": 4,
+        "type": "PSOCK",
+        "version_check": true,
+        "inherit_term_multithreading": false,
+        "worker_rng": "L'Ecuyer-CMRG",
+        "worker_seed": 123,
+        "parent_seed": 123,
+        "stream_initialization": "parallel::clusterSetRNGStream(cluster, iseed=123L) before each fit/GOF phase",
+        "sampling": "ergm divides the requested total sample size across workers using ceiling(total/workers); it does not multiply the requested total. Adaptive ESS is evaluated across chains.",
+        "original_control_semantics": "Generic MCMC.samplesize=4096 and MCMC.effectiveSize=512 are retained exactly. Unchanged MCMLE-specific defaults may override them; resolved fields are recorded.",
+        "reproducibility": "Reproducible for the recorded parallel configuration; not bit-identical to serial sampling."
+      }
+    }
+  },
+  "interpretation": [
+    "Differences are descriptive numerical variation, potentially arising from parallel random-number streams; this comparison does not isolate their cause.",
+    "Difference divided by baseline standard error is a scale reference, not a test statistic, Monte Carlo error estimate, or equivalence test.",
+    "Sign and strict unadjusted p<0.05 classifications are reported without selecting a preferred run or treating stability as proof of equivalence.",
+    "AIC/BIC comparisons concern the same paragraph network and scientific model; their likelihood sample-size and finite-parameter metadata are shown explicitly.",
+    "Pointwise GOF discrepancies and finite-simulation ranges are descriptive; numerical convergence does not establish structural adequacy."
+  ],
+  "schema_version": 1,
+  "comparison_at_utc": "2026-12-01T06:47:49.449293+00:00",
+  "helper_sha256": "c3c5823e4ab0ea5343d7bec5978e72259a2466c8f6726a014babf6388ee09134",
+  "baseline": {
+    "label": "serial baseline",
+    "root": "public_repository/analysis/runs/p20261201",
+    "source_kind": "completed_run",
+    "status": {
+      "scale": "paragraph",
+      "model": 4,
+      "status": "CONVERGED_WITH_BOUNDARY_PARAMETERS",
+      "numerical_criterion_met": true,
+      "stopping_evidence": "Convergence test p-value: < 0.0001. Converged with 99% confidence.",
+      "boundary_terms": [
+        "nodematch.main_role_cameo.BUS",
+        "nodematch.main_role_cameo.COP",
+        "nodematch.main_role_cameo.CVL",
+        "nodematch.main_role_cameo.ELI",
+        "nodematch.main_role_cameo.JUD",
+        "nodematch.main_role_cameo.REB"
+      ],
+      "unidentifiable_terms": [],
+      "iterations": 17,
+      "elapsed_seconds": 997.5629019737244,
+      "warnings": [],
+      "error": null,
+      "cache_key": "c375df12bbc7ddd71ead284c7601fac79dc2a7bad40b1d0b13657b04f4302193",
+      "input_hashes": {
+        "nodes": "a550efddf2f4becaf709680cbd5d7d82fbbf4d8f731ab67af80100af82cfa011",
+        "adjacency": "8ad9a07c4eeb665da5eca85fb9f29c00f55e000889b61c88c223c43f4d1d8644",
+        "main_role_cameo": "3a1f070c114723250044b7f7fc3b66733af9c41027bb992497a51871570b207a",
+        "role_freeze_manifest": "6dc5854cbfacc0df28c2820cd365004b5c716157226707500101b244c3498fec"
+      },
+      "source_path": "execution_snapshots/run_analysis_20261201T091556_50632.R",
+      "source_sha256": "a0307419b4e6671337ff4cf74de14161be629677fe14fe5ce3b0cc227d3b5071",
+      "formula": "actor_network ~ edges + offset(nodematch(\"main_role_cameo\", diff = TRUE,      levels = matching_codes), upper_indices) + nodefactor(\"main_role_cameo\",      levels = main_codes) + gwesp(0.3, fixed = TRUE)",
+      "scientific_formula": "actor_network ~ edges + nodematch(\"main_role_cameo\", diff = TRUE,      levels = matching_codes) + nodefactor(\"main_role_cameo\",      levels = main_codes) + gwesp(0.3, fixed = TRUE)",
+      "settings": {
+        "seed": 123,
+        "drop": true,
+        "MCMLE_maxit": 60,
+        "burnin": 65536,
+        "interval": 1024,
+        "samplesize": 4096,
+        "effective_size": 512,
+        "confidence": 0.99,
+        "solver": "glpk",
+        "GOF_nsim": 1000,
+        "checkpoint_enabled": true,
+        "initialization": "stage3_plus_zero_gwesp",
+        "boundary_handling": "Exact positive-infinite partial offsets for known upper matching boundaries; native automatic negative-infinite offsets for lower boundaries; original unconstrained-dyad nobs convention."
+      },
+      "main_codes": [
+        "BUS",
+        "COP",
+        "CRM",
+        "CVL",
+        "ELI",
+        "IGO",
+        "INS",
+        "JUD",
+        "LEG",
+        "MED",
+        "OPP",
+        "PTY",
+        "REB"
+      ],
+      "matching_codes": [
+        "BUS",
+        "COP",
+        "CRM",
+        "CVL",
+        "ELI",
+        "GOV",
+        "IGO",
+        "INS",
+        "JUD",
+        "LEG",
+        "MED",
+        "PTY",
+        "REB"
+      ],
+      "omitted_singleton_matching": "OPP",
+      "expected_terms": [
+        "edges",
+        "nodematch.main_role_cameo.BUS",
+        "nodematch.main_role_cameo.COP",
+        "nodematch.main_role_cameo.CRM",
+        "nodematch.main_role_cameo.CVL",
+        "nodematch.main_role_cameo.ELI",
+        "nodematch.main_role_cameo.GOV",
+        "nodematch.main_role_cameo.IGO",
+        "nodematch.main_role_cameo.INS",
+        "nodematch.main_role_cameo.JUD",
+        "nodematch.main_role_cameo.LEG",
+        "nodematch.main_role_cameo.MED",
+        "nodematch.main_role_cameo.PTY",
+        "offset(nodematch.main_role_cameo.REB)",
+        "nodefactor.main_role_cameo.BUS",
+        "nodefactor.main_role_cameo.COP",
+        "nodefactor.main_role_cameo.CRM",
+        "nodefactor.main_role_cameo.CVL",
+        "nodefactor.main_role_cameo.ELI",
+        "nodefactor.main_role_cameo.IGO",
+        "nodefactor.main_role_cameo.INS",
+        "nodefactor.main_role_cameo.JUD",
+        "nodefactor.main_role_cameo.LEG",
+        "nodefactor.main_role_cameo.MED",
+        "nodefactor.main_role_cameo.OPP",
+        "nodefactor.main_role_cameo.PTY",
+        "nodefactor.main_role_cameo.REB",
+        "gwesp.fixed.0.3"
+      ],
+      "scientific_terms": [
+        "edges",
+        "nodematch.main_role_cameo.BUS",
+        "nodematch.main_role_cameo.COP",
+        "nodematch.main_role_cameo.CRM",
+        "nodematch.main_role_cameo.CVL",
+        "nodematch.main_role_cameo.ELI",
+        "nodematch.main_role_cameo.GOV",
+        "nodematch.main_role_cameo.IGO",
+        "nodematch.main_role_cameo.INS",
+        "nodematch.main_role_cameo.JUD",
+        "nodematch.main_role_cameo.LEG",
+        "nodematch.main_role_cameo.MED",
+        "nodematch.main_role_cameo.PTY",
+        "nodematch.main_role_cameo.REB",
+        "nodefactor.main_role_cameo.BUS",
+        "nodefactor.main_role_cameo.COP",
+        "nodefactor.main_role_cameo.CRM",
+        "nodefactor.main_role_cameo.CVL",
+        "nodefactor.main_role_cameo.ELI",
+        "nodefactor.main_role_cameo.IGO",
+        "nodefactor.main_role_cameo.INS",
+        "nodefactor.main_role_cameo.JUD",
+        "nodefactor.main_role_cameo.LEG",
+        "nodefactor.main_role_cameo.MED",
+        "nodefactor.main_role_cameo.OPP",
+        "nodefactor.main_role_cameo.PTY",
+        "nodefactor.main_role_cameo.REB",
+        "gwesp.fixed.0.3"
+      ],
+      "known_boundaries": [
+        {
+          "term": "nodematch.main_role_cameo.BUS",
+          "observed": 0,
+          "lower_bound": 0,
+          "upper_bound": 1,
+          "support_status": "lower_boundary",
+          "_row": "nodematch.main_role_cameo.BUS"
+        },
+        {
+          "term": "nodematch.main_role_cameo.COP",
+          "observed": 0,
+          "lower_bound": 0,
+          "upper_bound": 1,
+          "support_status": "lower_boundary",
+          "_row": "nodematch.main_role_cameo.COP"
+        },
+        {
+          "term": "nodematch.main_role_cameo.CVL",
+          "observed": 0,
+          "lower_bound": 0,
+          "upper_bound": 10,
+          "support_status": "lower_boundary",
+          "_row": "nodematch.main_role_cameo.CVL"
+        },
+        {
+          "term": "nodematch.main_role_cameo.ELI",
+          "observed": 0,
+          "lower_bound": 0,
+          "upper_bound": 6,
+          "support_status": "lower_boundary",
+          "_row": "nodematch.main_role_cameo.ELI"
+        },
+        {
+          "term": "nodematch.main_role_cameo.JUD",
+          "observed": 0,
+          "lower_bound": 0,
+          "upper_bound": 3,
+          "support_status": "lower_boundary",
+          "_row": "nodematch.main_role_cameo.JUD"
+        },
+        {
+          "term": "nodematch.main_role_cameo.REB",
+          "observed": 1,
+          "lower_bound": 0,
+          "upper_bound": 1,
+          "support_status": "upper_boundary",
+          "_row": "nodematch.main_role_cameo.REB"
+        }
+      ],
+      "unhandled_boundary_terms": [],
+      "wallclock_limit_minutes": 45,
+      "retry_recipe_sha256": null,
+      "finished_at": "2026-12-01T09:32:37+0700",
+      "stop_mechanism": null,
+      "interpretation": "Finite terms are conditional associations. Boundary parameters have no finite Wald inference. Numerical convergence does not establish goodness of fit.",
+      "model_sha256": "48b44e10868b156068fd631ef4a28f00089e9ad8653101adcec016f42bd55537",
+      "coefficients_sha256": "1b92f0e0b409f1b6c73d74fe25fd9cff64d800e922a81c7c68a6ec9d8ec4c3e5"
+    },
+    "gof_status": {
+      "status": "COMPLETE",
+      "simulations": 1000,
+      "cache_key": "c375df12bbc7ddd71ead284c7601fac79dc2a7bad40b1d0b13657b04f4302193",
+      "warnings": [],
+      "error": null,
+      "assessment": "Observed and simulated distributions must be reviewed separately from numerical convergence.",
+      "finished_at": "2026-12-01T09:33:42+0700"
+    },
+    "diagnostic": {
+      "scale": "paragraph",
+      "capacity_policy": "all_recorded_capacities",
+      "role_freeze_sha256": "6dc5854cbfacc0df28c2820cd365004b5c716157226707500101b244c3498fec",
+      "simulations": 1000,
+      "numerical_convergence_status": "CONVERGED_WITH_BOUNDARY_PARAMETERS",
+      "numerical_criterion_met": true,
+      "numerical_stopping_evidence": "Convergence test p-value: < 0.0001. Converged with 99% confidence.",
+      "computational_gof_status": "COMPLETE",
+      "structural_fit_status": "POINTWISE_DISCREPANCIES_REQUIRING_QUALIFICATION",
+      "finite_parameter_ess_min": 832.470383038286,
+      "finite_parameter_ess_max": 3305.76408151932,
+      "lag1_autocorrelation_max": 0.6795524817948,
+      "boundary_parameters": [
+        "nodematch.main_role_cameo.BUS",
+        "nodematch.main_role_cameo.COP",
+        "nodematch.main_role_cameo.CVL",
+        "nodematch.main_role_cameo.ELI",
+        "nodematch.main_role_cameo.JUD",
+        "nodematch.main_role_cameo.REB"
+      ],
+      "unidentifiable_singleton_matching": "OPP",
+      "observed_isolates": 21,
+      "simulated_isolates_mean": 41.615,
+      "simulated_isolates_min": 15,
+      "simulated_isolates_max": 88,
+      "outside_pointwise_95_count": 6,
+      "outside_pointwise_95_bins": [
+        {
+          "statistic": "deg",
+          "bin": "2",
+          "observed": 24,
+          "simulated_q025": 5,
+          "simulated_q975": 23
+        },
+        {
+          "statistic": "deg",
+          "bin": "3",
+          "observed": 22,
+          "simulated_q025": 4,
+          "simulated_q975": 18
+        },
+        {
+          "statistic": "deg",
+          "bin": "28",
+          "observed": 1,
+          "simulated_q025": 0,
+          "simulated_q975": 0
+        },
+        {
+          "statistic": "espart",
+          "bin": "6",
+          "observed": 20,
+          "simulated_q025": 0,
+          "simulated_q975": 9
+        },
+        {
+          "statistic": "espart",
+          "bin": "9",
+          "observed": 3,
+          "simulated_q025": 0,
+          "simulated_q975": 1
+        },
+        {
+          "statistic": "espart",
+          "bin": "11",
+          "observed": 2,
+          "simulated_q025": 0,
+          "simulated_q975": 0
+        }
+      ],
+      "outside_full_simulation_range_count": 2,
+      "outside_full_simulation_range_bins": [
+        {
+          "statistic": "espart",
+          "bin": "6",
+          "observed": 20,
+          "simulated_min": 0,
+          "simulated_max": 18
+        },
+        {
+          "statistic": "espart",
+          "bin": "11",
+          "observed": 2,
+          "simulated_min": 0,
+          "simulated_max": 1
+        }
+      ],
+      "pointwise_notice": "Pointwise simulation envelopes are descriptive diagnostics, not multiplicity-adjusted omnibus hypothesis tests.",
+      "numerical_notice": "The stopping criterion, MCMC dependence and structural goodness of fit are assessed separately."
+    }
+  },
+  "candidate": {
+    "label": "candidate",
+    "root": "public_repository/analysis/runs/p4par_20261201",
+    "source_kind": "completed_run",
+    "status": {
+      "scale": "paragraph",
+      "model": 4,
+      "status": "CONVERGED_WITH_BOUNDARY_PARAMETERS",
+      "numerical_criterion_met": true,
+      "stopping_evidence": "Convergence test p-value: 0.0007. Converged with 99% confidence.",
+      "boundary_terms": [
+        "nodematch.main_role_cameo.BUS",
+        "nodematch.main_role_cameo.COP",
+        "nodematch.main_role_cameo.CVL",
+        "nodematch.main_role_cameo.ELI",
+        "nodematch.main_role_cameo.JUD",
+        "nodematch.main_role_cameo.REB"
+      ],
+      "unidentifiable_terms": [],
+      "iterations": 15,
+      "elapsed_seconds": 331.67697501182556,
+      "warnings": [],
+      "error": null,
+      "cache_key": "5e29b506f2d2dbccefe3b54704a385400571fd53de729a22fc6b48d435140eba",
+      "input_hashes": {
+        "nodes": "a550efddf2f4becaf709680cbd5d7d82fbbf4d8f731ab67af80100af82cfa011",
+        "adjacency": "8ad9a07c4eeb665da5eca85fb9f29c00f55e000889b61c88c223c43f4d1d8644",
+        "main_role_cameo": "3a1f070c114723250044b7f7fc3b66733af9c41027bb992497a51871570b207a",
+        "role_freeze_manifest": "6dc5854cbfacc0df28c2820cd365004b5c716157226707500101b244c3498fec"
+      },
+      "source_path": "execution_snapshots/paragraph_parallel_20261201T134113_6868.R",
+      "source_sha256": "9bc16d8024eb1b1d2f9b03a3dc8e93be653ad842c682ca1120d29e5b7b626539",
+      "formula": "actor_network ~ edges + offset(nodematch(\"main_role_cameo\", diff = TRUE,      levels = matching_codes), upper_indices) + nodefactor(\"main_role_cameo\",      levels = main_codes) + gwesp(0.3, fixed = TRUE)",
+      "scientific_formula": "actor_network ~ edges + nodematch(\"main_role_cameo\", diff = TRUE,      levels = matching_codes) + nodefactor(\"main_role_cameo\",      levels = main_codes) + gwesp(0.3, fixed = TRUE)",
+      "settings": {
+        "seed": 123,
+        "drop": true,
+        "MCMLE_maxit": 60,
+        "burnin": 65536,
+        "interval": 1024,
+        "samplesize": 4096,
+        "effective_size": 512,
+        "confidence": 0.99,
+        "solver": "glpk",
+        "GOF_nsim": 1000,
+        "checkpoint_enabled": true,
+        "parallel": {
+          "workers": 4,
+          "type": "PSOCK",
+          "version_check": true,
+          "inherit_term_multithreading": false,
+          "worker_rng": "L'Ecuyer-CMRG",
+          "worker_seed": 123,
+          "parent_seed": 123,
+          "stream_initialization": "parallel::clusterSetRNGStream(cluster, iseed=123L) before each fit/GOF phase",
+          "sampling": "ergm divides the requested total sample size across workers using ceiling(total/workers); it does not multiply the requested total. Adaptive ESS is evaluated across chains.",
+          "original_control_semantics": "Generic MCMC.samplesize=4096 and MCMC.effectiveSize=512 are retained exactly. Unchanged MCMLE-specific defaults may override them; resolved fields are recorded.",
+          "reproducibility": "Reproducible for the recorded parallel configuration; not bit-identical to serial sampling."
+        },
+        "initialization": "stage3_plus_zero_gwesp",
+        "boundary_handling": "Exact positive-infinite partial offsets for known upper matching boundaries; native automatic negative-infinite offsets for lower boundaries; original unconstrained-dyad nobs convention."
+      },
+      "main_codes": [
+        "BUS",
+        "COP",
+        "CRM",
+        "CVL",
+        "ELI",
+        "IGO",
+        "INS",
+        "JUD",
+        "LEG",
+        "MED",
+        "OPP",
+        "PTY",
+        "REB"
+      ],
+      "matching_codes": [
+        "BUS",
+        "COP",
+        "CRM",
+        "CVL",
+        "ELI",
+        "GOV",
+        "IGO",
+        "INS",
+        "JUD",
+        "LEG",
+        "MED",
+        "PTY",
+        "REB"
+      ],
+      "omitted_singleton_matching": "OPP",
+      "expected_terms": [
+        "edges",
+        "nodematch.main_role_cameo.BUS",
+        "nodematch.main_role_cameo.COP",
+        "nodematch.main_role_cameo.CRM",
+        "nodematch.main_role_cameo.CVL",
+        "nodematch.main_role_cameo.ELI",
+        "nodematch.main_role_cameo.GOV",
+        "nodematch.main_role_cameo.IGO",
+        "nodematch.main_role_cameo.INS",
+        "nodematch.main_role_cameo.JUD",
+        "nodematch.main_role_cameo.LEG",
+        "nodematch.main_role_cameo.MED",
+        "nodematch.main_role_cameo.PTY",
+        "offset(nodematch.main_role_cameo.REB)",
+        "nodefactor.main_role_cameo.BUS",
+        "nodefactor.main_role_cameo.COP",
+        "nodefactor.main_role_cameo.CRM",
+        "nodefactor.main_role_cameo.CVL",
+        "nodefactor.main_role_cameo.ELI",
+        "nodefactor.main_role_cameo.IGO",
+        "nodefactor.main_role_cameo.INS",
+        "nodefactor.main_role_cameo.JUD",
+        "nodefactor.main_role_cameo.LEG",
+        "nodefactor.main_role_cameo.MED",
+        "nodefactor.main_role_cameo.OPP",
+        "nodefactor.main_role_cameo.PTY",
+        "nodefactor.main_role_cameo.REB",
+        "gwesp.fixed.0.3"
+      ],
+      "scientific_terms": [
+        "edges",
+        "nodematch.main_role_cameo.BUS",
+        "nodematch.main_role_cameo.COP",
+        "nodematch.main_role_cameo.CRM",
+        "nodematch.main_role_cameo.CVL",
+        "nodematch.main_role_cameo.ELI",
+        "nodematch.main_role_cameo.GOV",
+        "nodematch.main_role_cameo.IGO",
+        "nodematch.main_role_cameo.INS",
+        "nodematch.main_role_cameo.JUD",
+        "nodematch.main_role_cameo.LEG",
+        "nodematch.main_role_cameo.MED",
+        "nodematch.main_role_cameo.PTY",
+        "nodematch.main_role_cameo.REB",
+        "nodefactor.main_role_cameo.BUS",
+        "nodefactor.main_role_cameo.COP",
+        "nodefactor.main_role_cameo.CRM",
+        "nodefactor.main_role_cameo.CVL",
+        "nodefactor.main_role_cameo.ELI",
+        "nodefactor.main_role_cameo.IGO",
+        "nodefactor.main_role_cameo.INS",
+        "nodefactor.main_role_cameo.JUD",
+        "nodefactor.main_role_cameo.LEG",
+        "nodefactor.main_role_cameo.MED",
+        "nodefactor.main_role_cameo.OPP",
+        "nodefactor.main_role_cameo.PTY",
+        "nodefactor.main_role_cameo.REB",
+        "gwesp.fixed.0.3"
+      ],
+      "known_boundaries": [
+        {
+          "term": "nodematch.main_role_cameo.BUS",
+          "observed": 0,
+          "lower_bound": 0,
+          "upper_bound": 1,
+          "support_status": "lower_boundary",
+          "_row": "nodematch.main_role_cameo.BUS"
+        },
+        {
+          "term": "nodematch.main_role_cameo.COP",
+          "observed": 0,
+          "lower_bound": 0,
+          "upper_bound": 1,
+          "support_status": "lower_boundary",
+          "_row": "nodematch.main_role_cameo.COP"
+        },
+        {
+          "term": "nodematch.main_role_cameo.CVL",
+          "observed": 0,
+          "lower_bound": 0,
+          "upper_bound": 10,
+          "support_status": "lower_boundary",
+          "_row": "nodematch.main_role_cameo.CVL"
+        },
+        {
+          "term": "nodematch.main_role_cameo.ELI",
+          "observed": 0,
+          "lower_bound": 0,
+          "upper_bound": 6,
+          "support_status": "lower_boundary",
+          "_row": "nodematch.main_role_cameo.ELI"
+        },
+        {
+          "term": "nodematch.main_role_cameo.JUD",
+          "observed": 0,
+          "lower_bound": 0,
+          "upper_bound": 3,
+          "support_status": "lower_boundary",
+          "_row": "nodematch.main_role_cameo.JUD"
+        },
+        {
+          "term": "nodematch.main_role_cameo.REB",
+          "observed": 1,
+          "lower_bound": 0,
+          "upper_bound": 1,
+          "support_status": "upper_boundary",
+          "_row": "nodematch.main_role_cameo.REB"
+        }
+      ],
+      "unhandled_boundary_terms": [],
+      "wallclock_limit_minutes": 45,
+      "retry_recipe_sha256": null,
+      "finished_at": "2026-12-01T13:46:48+0700",
+      "stop_mechanism": null,
+      "interpretation": "Finite terms are conditional associations. Boundary parameters have no finite Wald inference. Numerical convergence does not establish goodness of fit.",
+      "model_sha256": "2fc09a148bd73251630025c5a947813dad2d87ae567a43448ff04f7dfd8a6724",
+      "coefficients_sha256": "f22ab465f019a4813c666a30d0f24683eaa70ffffb1ff0f3300f7d444716b7ff"
+    },
+    "gof_status": {
+      "status": "COMPLETE",
+      "simulations": 1000,
+      "cache_key": "5e29b506f2d2dbccefe3b54704a385400571fd53de729a22fc6b48d435140eba",
+      "warnings": [],
+      "error": null,
+      "assessment": "Observed and simulated distributions must be reviewed separately from numerical convergence.",
+      "finished_at": "2026-12-01T13:47:14+0700"
+    },
+    "diagnostic": {
+      "scale": "paragraph",
+      "capacity_policy": "all_recorded_capacities",
+      "role_freeze_sha256": "6dc5854cbfacc0df28c2820cd365004b5c716157226707500101b244c3498fec",
+      "simulations": 1000,
+      "numerical_convergence_status": "CONVERGED_WITH_BOUNDARY_PARAMETERS",
+      "numerical_criterion_met": true,
+      "numerical_stopping_evidence": "Convergence test p-value: 0.0007. Converged with 99% confidence.",
+      "computational_gof_status": "COMPLETE",
+      "structural_fit_status": "POINTWISE_DISCREPANCIES_REQUIRING_QUALIFICATION",
+      "finite_parameter_ess_min": 483.63946747865,
+      "finite_parameter_ess_max": 8072.849070657482,
+      "lag1_autocorrelation_max": 0.8954064975115,
+      "boundary_parameters": [
+        "nodematch.main_role_cameo.BUS",
+        "nodematch.main_role_cameo.COP",
+        "nodematch.main_role_cameo.CVL",
+        "nodematch.main_role_cameo.ELI",
+        "nodematch.main_role_cameo.JUD",
+        "nodematch.main_role_cameo.REB"
+      ],
+      "unidentifiable_singleton_matching": "OPP",
+      "observed_isolates": 21,
+      "simulated_isolates_mean": 42.151,
+      "simulated_isolates_min": 11,
+      "simulated_isolates_max": 83,
+      "outside_pointwise_95_count": 6,
+      "outside_pointwise_95_bins": [
+        {
+          "statistic": "deg",
+          "bin": "2",
+          "observed": 24,
+          "simulated_q025": 5,
+          "simulated_q975": 22
+        },
+        {
+          "statistic": "deg",
+          "bin": "3",
+          "observed": 22,
+          "simulated_q025": 4,
+          "simulated_q975": 17
+        },
+        {
+          "statistic": "deg",
+          "bin": "28",
+          "observed": 1,
+          "simulated_q025": 0,
+          "simulated_q975": 0
+        },
+        {
+          "statistic": "espart",
+          "bin": "6",
+          "observed": 20,
+          "simulated_q025": 0,
+          "simulated_q975": 8
+        },
+        {
+          "statistic": "espart",
+          "bin": "9",
+          "observed": 3,
+          "simulated_q025": 0,
+          "simulated_q975": 1
+        },
+        {
+          "statistic": "espart",
+          "bin": "11",
+          "observed": 2,
+          "simulated_q025": 0,
+          "simulated_q975": 0
+        }
+      ],
+      "outside_full_simulation_range_count": 2,
+      "outside_full_simulation_range_bins": [
+        {
+          "statistic": "espart",
+          "bin": "6",
+          "observed": 20,
+          "simulated_min": 0,
+          "simulated_max": 14
+        },
+        {
+          "statistic": "espart",
+          "bin": "11",
+          "observed": 2,
+          "simulated_min": 0,
+          "simulated_max": 1
+        }
+      ],
+      "pointwise_notice": "Pointwise simulation envelopes are descriptive diagnostics, not multiplicity-adjusted omnibus hypothesis tests.",
+      "numerical_notice": "The stopping criterion, MCMC dependence and structural goodness of fit are assessed separately."
+    }
+  },
+  "source_hashes": {
+    "public_repository/analysis/runs/p20261201/analysis/paragraph/model_4/coefficients.csv": "1b92f0e0b409f1b6c73d74fe25fd9cff64d800e922a81c7c68a6ec9d8ec4c3e5",
+    "public_repository/analysis/runs/p20261201/analysis/paragraph/model_4/diagnostic_summary.json": "c6bc98cfa102dbe97dbced0c8bf52dd52637e180fef6c12880095c93620beb98",
+    "public_repository/analysis/runs/p20261201/analysis/paragraph/model_4/fit_status.json": "650d13385539d15db6a6b99820874a9b9a3061912bf4d982ad7ef506596721d1",
+    "public_repository/analysis/runs/p20261201/analysis/paragraph/model_4/gof_comparison.csv": "d87b78ff280c8d441e2fdfa8cea93840e523151cde892b512c961afc98341097",
+    "public_repository/analysis/runs/p20261201/analysis/paragraph/model_4/gof_status.json": "80d5c6597f95a91ae04ea7f352738c0d5aa652aefffeb34b847bb4c8344bb841",
+    "public_repository/analysis/runs/p20261201/analysis/paragraph/model_4/model_fit.csv": "eb5594d5d62fa19fc2b8aa6f44acb30fc0c61ef116e3a63bc540455e8457bb53",
+    "public_repository/analysis/runs/p20261201/analysis/paragraph/model_4_selection.json": "591b817d0761bbd4371c9da879ef010e9ecd143d299a3d9bc069ff260a660fec",
+    "public_repository/analysis/runs/p4par_20261201/analysis/paragraph/model_4/coefficients.csv": "f22ab465f019a4813c666a30d0f24683eaa70ffffb1ff0f3300f7d444716b7ff",
+    "public_repository/analysis/runs/p4par_20261201/analysis/paragraph/model_4/diagnostic_summary.json": "ba417606af453db224414a6587a4a5bf2034767b99c66a949290e5cccbeb94f6",
+    "public_repository/analysis/runs/p4par_20261201/analysis/paragraph/model_4/fit_status.json": "0f58bee5454f32073b4feb7dafe07d28ed890e8a44dfcc18b92a1f26581c6d0a",
+    "public_repository/analysis/runs/p4par_20261201/analysis/paragraph/model_4/gof_comparison.csv": "07a57ad7b53a0fbddd49e7339cd511a03113df3a6a836840b69c49ecb43adde0",
+    "public_repository/analysis/runs/p4par_20261201/analysis/paragraph/model_4/gof_status.json": "5feca7a149d7b6e377602da0a739857e84de9e7ee1ed3f017e5c4201295cf07b",
+    "public_repository/analysis/runs/p4par_20261201/analysis/paragraph/model_4/model_fit.csv": "2c65cb2c95f2c32683e8cb3b352dd39f5702535c772197b8375e03317b3ce2eb",
+    "public_repository/analysis/runs/p4par_20261201/analysis/paragraph/model_4_selection.json": "8ee64eafa11f150132f840a331e3477da001d212cd96a2f377e740cc50ba81be"
+  },
+  "generated_file_hashes": {
+    "comparison.md": "fc01a579827380f17f95d273078c9331ecced6876c699c3eb5df1f71ce907b16",
+    "finite_coefficient_comparison.csv": "da2ccf916334ccfac819ccc5f1f71f5870d512b6cb7f5424b4d7cf7b378831fc"
+  }
+}
