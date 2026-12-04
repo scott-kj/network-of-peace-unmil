@@ -2,15 +2,10 @@
 
 **Investigating the Co-occurrence Network of Peacekeeping Operations in Liberia**
 
-Krerkkaiwan Kajohnkunchonlathorn · Working Paper · Revision 1.6.1 · 4 December 2026
-
-[ORCID: 0000-0003-1278-0684](https://orcid.org/0000-0003-1278-0684) · [krerkkaiwan.k@cib.go.th](mailto:krerkkaiwan.k@cib.go.th)
-
 This is an **unpublished working paper** about how political actors appear together in reports on the United Nations Mission in Liberia (UNMIL).
 
 - [Read the current working paper — 18-page PDF](paper/Network_of_Peace_Revision_1_6_1.pdf)
 - [View or download the paper's network visualization](figures/figure_1_actor_network.png)
-- [Read the preserved Revision 1.4 paper](paper/Network_of_Peace_Revision_1_4.pdf)
 
 Revision 1.6.1 updates the Working Paper heading, author ORCID/email and references. Its scientific text, models, tables and network figure are unchanged from Revision 1.6. This repository update publishes the new PDF and figure only; the matching manuscript source, analytical appendix and reproducibility archive are not distributed here.
 
