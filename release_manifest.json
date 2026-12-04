@@ -18,8 +18,8 @@
       "sha256": "99cb6ab44b23a96c33eaf6be8d3287c1e4326d86d8fc1e7c93d39e2b6423f08d"
     },
     "README.md": {
-      "bytes": 3983,
-      "sha256": "d25880720f1f9d636a65cd38f03ed80d695f71395fe8485068333a1d5e0d69ec"
+      "bytes": 3660,
+      "sha256": "1310065fbb89fd198dfc7197532abaaf76d438e570e4eb8e3d04a97375b8e29d"
     },
     "THIRD_PARTY_NOTICES.md": {
       "bytes": 2582,
@@ -382,8 +382,8 @@
       "sha256": "cc17b60cbfbd20b57e68012e1c0af3d0aee2687e7c500510b9170664bb5a9de3"
     },
     "paper/Network_of_Peace_Revision_1_6_1.pdf": {
-      "bytes": 859818,
-      "sha256": "157e7f9b28b48734badb3c64dec37c3f65d86c7395abdfde3d2c7bb3b7dbe161"
+      "bytes": 860724,
+      "sha256": "b1c15151fb2155b22623d845860953edb8d950bf03a9a9c256dd6ee820aa0d3d"
     }
   },
   "external_dependencies_used_for_verified_pdf": {
