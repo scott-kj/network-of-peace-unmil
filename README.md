@@ -18,7 +18,7 @@ Revision 1.6.1 updates the Working Paper heading, author ORCID/email and referen
 
 ![Figure 1: sentence, paragraph and report actor co-mention networks](figures/figure_1_actor_network.png)
 
-This is the exact Figure 1 embedded in the current paper. The sentence, paragraph and report panels use the same 117 actors, common coordinates and a shared degree-size scale. Colors identify the ten CAMEO roles. The networks contain 128, 196 and 887 edges, with 35, 21 and 1 isolates, respectively. Labels 1–5 identify the first five actors in the paper's Table 1. Coordinates support comparison across panels; they do not estimate political distance.
+This Figure 1 in the current paper. The sentence, paragraph and report panels use the same 117 actors, common coordinates and a shared degree-size scale. Colors identify the ten CAMEO roles. The networks contain 128, 196 and 887 edges, with 35, 21 and 1 isolates, respectively. Labels 1–5 identify the first five actors in the paper's Table 1. Coordinates support comparison across panels; they do not estimate political distance.
 
 ## Study and interpretation
 
