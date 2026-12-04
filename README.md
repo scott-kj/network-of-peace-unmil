@@ -2,70 +2,50 @@
 
 **Investigating the Co-occurrence Network of Peacekeeping Operations in Liberia**
 
-Krerkkaiwan Kajohnkunchonlathorn · Revision 1.4 · 1 December 2026
+Krerkkaiwan Kajohnkunchonlathorn · Working Paper · Revision 1.6.1 · 4 December 2026
 
-This is an **unpublished writing sample**. It studies how political actors appear together in reports on the United Nations Mission in Liberia (UNMIL).
+[ORCID: 0000-0003-1278-0684](https://orcid.org/0000-0003-1278-0684) · [krerkkaiwan.k@cib.go.th](mailto:krerkkaiwan.k@cib.go.th)
 
-- [Read the paper — 17-page PDF](paper/Network_of_Peace_Revision_1_4.pdf)
-- [Explore the mathematics interactively](https://scott-kj.github.io/network-of-peace-unmil/)
-- [Download the offline HTML guide](https://raw.githubusercontent.com/scott-kj/network-of-peace-unmil/main/docs/index.html) — save it as an HTML file and open it in a browser
-- [Edit the LaTeX source](manuscript/main.tex)
+This is an **unpublished working paper** about how political actors appear together in reports on the United Nations Mission in Liberia (UNMIL).
 
-## What the paper examines
+- [Read the current working paper — 18-page PDF](paper/Network_of_Peace_Revision_1_6_1.pdf)
+- [View or download the paper's network visualization](figures/figure_1_actor_network.png)
+- [Read the preserved Revision 1.4 paper](paper/Network_of_Peace_Revision_1_4.pdf)
 
-The study uses 41 reports from 2004–2018, containing 578 named occurrences assigned to 117 actors. It constructs sentence-, paragraph- and report-level co-occurrence networks. Paragraphs are the primary unit; sentences and complete reports provide sensitivity comparisons.
+Revision 1.6.1 updates the Working Paper heading, author ORCID/email and references. Its scientific text, models, tables and network figure are unchanged from Revision 1.6. This repository update publishes the new PDF and figure only; the matching manuscript source, analytical appendix and reproducibility archive are not distributed here.
 
-Degree, betweenness and eigenvector centrality describe actors' network positions. Four successive exponential random graph models examine overall density, CAMEO role-associated sociality, within-role mixing and shared-partner structure. The author reviewed and approved the final analytical classifications of all 117 actors.
+## Network visualization
 
-A co-occurrence is shared textual coverage. It does not establish interaction, influence, cooperation or conflict. The paper retains its model-fit qualifications: paragraph simulations miss aspects of the observed shared-partner structure, and report-level full-model estimation remains incomplete.
+![Figure 1: sentence, paragraph and report actor co-mention networks](figures/figure_1_actor_network.png)
 
-## Learn the mathematics
+This is the exact Figure 1 embedded in the current paper. The sentence, paragraph and report panels use the same 117 actors, common coordinates and a shared degree-size scale. Colors identify the ten CAMEO roles. The networks contain 128, 196 and 887 edges, with 35, 21 and 1 isolates, respectively. Labels 1–5 identify the first five actors in the paper's Table 1. Coordinates support comparison across panels; they do not estimate political distance.
 
-The guide starts with four fictional actors and familiar arithmetic. Change the textual unit or switch graph edges to see the matrices and centralities update. Explore model coefficients and conditional probabilities, then examine uncertainty and goodness of fit.
+## Study and interpretation
 
-The guide is self-contained HTML/CSS/JavaScript/SVG and works offline. Its toy coefficients, networks and simulations are teaching examples, separate from the paper's fitted results. No input is uploaded and no analytics or external scripts are used.
+The study uses 41 reports from 2004–2018 containing 578 named occurrences assigned to 117 actors. It constructs sentence-, paragraph- and report-level co-occurrence networks, with paragraphs as the primary unit. Centrality measures describe reported prominence; exponential random graph models examine role-associated sociality, within-role mixing and shared-partner structure.
+
+A co-occurrence indicates shared textual coverage. It does not establish interaction, influence, cooperation or conflict. The working paper retains the qualifications on annotation validity and structural model fit, including the unavailable report-scale full-model estimates.
+
+## Historical source and analysis
+
+The existing [`manuscript/`](manuscript/main.tex) and [`analysis/`](analysis/README.md) directories remain the **Revision 1.4 source and analytical workflow**. They reproduce the earlier paper, not the current Revision 1.6.1 results. Their archived outputs and separately recorded computational extensions are preserved unchanged.
+
+For the historical workflow, use its [analysis instructions](analysis/README.md) and [verification record](analysis/validation/reproduction_checks.json). Existing TeX, Python, R and licensed-font dependencies remain external. The current PDF and figure can be viewed without installing anything.
 
 ## Repository contents
 
 | Path | Purpose |
 |---|---|
-| `paper/` | Verified manuscript PDF |
-| `manuscript/` | Matching author source, custom styles, figure, font profile and build helpers |
-| `docs/index.html` | Interactive mathematical guide; GitHub Pages entry point |
-| `analysis/` | Reproducible network construction, centralities, ERGMs and figure code |
-| `analysis/data/` | Frozen derived analytical inputs, context identifiers and provenance |
-| `analysis/expected/` | Archived numerical outputs underlying Revision 1.4, for comparison |
-| `CITATION.cff` | Citation metadata |
-| `release_manifest.json` | SHA-256 checksums of published files |
+| `paper/Network_of_Peace_Revision_1_6_1.pdf` | Current unpublished working paper |
+| `figures/figure_1_actor_network.png` | Exact network visualization from the current paper |
+| `paper/Network_of_Peace_Revision_1_4.pdf` | Preserved earlier paper |
+| `manuscript/` and `analysis/` | Historical Revision 1.4 source, code, data and recorded extensions |
+| `CITATION.cff` | Current citation and author metadata |
+| `release_manifest.json` | SHA-256 checksums and version boundaries |
 | `THIRD_PARTY_NOTICES.md` | External dependencies and rights information |
 
-The analysis package starts from the completed, accepted occurrence ledger and the final author-approved CAMEO classifications. It reconstructs the networks and re-estimates the paper's models without requiring the original private workspace. See [reproduction instructions](analysis/README.md) for the environment, commands, checks and recorded limitations. The HTML remains a separate teaching tool.
+## Citation
 
-The public data include stable actor and text-context identifiers, report metadata and occurrence assignments. Original report texts, model inference infrastructure and private annotation-history records are not bundled. Source links and provenance identify the upstream material. Reproducing analysis from accepted annotations is distinct from independently repeating extraction, identity resolution or human role adjudication.
+Kajohnkunchonlathorn, K. (2026). *Network of Peace: Investigating the Co-occurrence Network of Peacekeeping Operations in Liberia* (Revision 1.6.1). Unpublished working paper.
 
-The archived results in `analysis/expected/` retain Revision 1.4's original stopping statuses. New runs write to separate ignored directories and never overwrite the manuscript, released PDF or archived comparisons. A longer report-level ERGM run is an explicitly separate computational extension: any new result does not retroactively change what the paper reports.
-
-The [verified reproduction](analysis/validation/reproduction_checks.json) matched the networks, centralities, Models 1–3, sentence and paragraph full-model outputs, both main-paper tables and Figure 1. The separate [four-hour report-model attempt](analysis/extensions/report_240m_20261201/) also reached its time limit without an accepted full-model fit. Its outcome is recorded without replacing the paper or publishing provisional estimates.
-
-A subsequent [paragraph-only parallel retry](analysis/extensions/paragraph_parallel_20261201/) used four workers and converged after 15 iterations, taking 331.68 seconds of fitting. All 1,000 GOF simulations completed. Finite coefficient signs and nominal significance classifications were unchanged, while the structural GOF discrepancies remained. The [paragraph-only runner and instructions](analysis/README.md#3-retry-paragraph-model-4-with-four-parallel-workers) reproduce this separate execution; the manuscript and its archived estimates remain unchanged.
-
-## Build the manuscript
-
-The supplied PDF can be read without installing anything. To build the source, use an existing Python environment with `pypdf`, XeLaTeX and a complete TeX installation. Obtain the complete Springer Nature `sn-jnl` template distribution and preserve its upstream notices. Supply the licensed fonts listed in `manuscript/font-profile.json`, either in `manuscript/fonts/`, through `JCSS_FONT_DIR`, or from an existing Windows font installation.
-
-```sh
-python manuscript/build_paper.py --template-dir /path/to/complete/sn-template --check-only
-python manuscript/build_paper.py --template-dir /path/to/complete/sn-template
-```
-
-If the template is installed in the TeX search path, omit `--template-dir`. The build writes `manuscript/build/Network_of_Peace.pdf`; it does not overwrite the verified PDF in `paper/`. Nothing is installed or downloaded automatically. The recorded appearance uses 155 × 235 mm pages, Times New Roman and a documented Segoe UI heading approximation. Font and external-template versions can affect rendering.
-
-The custom appearance is not the publisher's production layout or a claim of submission readiness. See [external dependencies and rights](THIRD_PARTY_NOTICES.md).
-
-## Cite and interpret responsibly
-
-Kajohnkunchonlathorn, K. (2026). *Network of Peace: Investigating the Co-occurrence Network of Peacekeeping Operations in Liberia* (Revision 1.4). Unpublished writing sample.
-
-The manuscript discloses AI assistance in extraction and identity work, proposals for role annotation, selected analysis tasks, mathematical formulation, and manuscript editing and organisation. Human approval of roles is distinct from independent validation of every extracted occurrence or identity. The paper does not establish inter-coder reliability.
-
-The text-source attribution and source-specific references are in the paper. The mathematical guide also links to the primary software documentation used for its explanations.
+The paper contains the source references, AI-use disclosure and interpretive limitations. It is not a publisher-produced proof or evidence of journal acceptance.

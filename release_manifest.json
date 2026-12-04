@@ -1,9 +1,9 @@
 {
-  "revision": "1.4",
-  "date": "2026-12-01",
-  "status": "Unpublished writing sample",
-  "scope": "Verified Revision 1.4 manuscript, educational guide, derived analysis data and portable analysis reproduction from accepted annotations; raw-text acquisition, LLM extraction and human adjudication are not rerun.",
-  "pdf_pages": 17,
+  "revision": "1.6.1",
+  "date": "2026-12-04",
+  "status": "Unpublished working paper",
+  "scope": "Current paper PDF and exact network figure only. Existing Revision 1.4 source and analysis remain historical. The interactive HTML guide was removed.",
+  "pdf_pages": 18,
   "files": {
     ".gitattributes": {
       "bytes": 104,
@@ -14,16 +14,16 @@
       "sha256": "17ad8221487ad0ff2ef5fbcaf71a179c5886ca153532ae2b3ff66cbf53568655"
     },
     "CITATION.cff": {
-      "bytes": 881,
-      "sha256": "f386d1bec3ffc32cfbed4b00552321acf62afd42040e12a9383d6dab87be69e7"
+      "bytes": 1068,
+      "sha256": "99cb6ab44b23a96c33eaf6be8d3287c1e4326d86d8fc1e7c93d39e2b6423f08d"
     },
     "README.md": {
-      "bytes": 7102,
-      "sha256": "54580bfbdcf6f86ea32cd504d96bda209532efc02c19a6ce9ebe2af75c1b38d6"
+      "bytes": 3983,
+      "sha256": "d25880720f1f9d636a65cd38f03ed80d695f71395fe8485068333a1d5e0d69ec"
     },
     "THIRD_PARTY_NOTICES.md": {
-      "bytes": 2697,
-      "sha256": "906b58a714dc97bf3a57b542ecbd044360bc2e36e2554267695c0ba95817a41c"
+      "bytes": 2582,
+      "sha256": "132aa0d97ca199cd3646c1a3a9361872f95b49c269e91f8923078064c05f352c"
     },
     "analysis/README.md": {
       "bytes": 12901,
@@ -341,9 +341,9 @@
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
-    "docs/index.html": {
-      "bytes": 71522,
-      "sha256": "744f0985235ae906cb6ed6a8184b7c87f62f71636bc5e26890151f7a38121746"
+    "figures/figure_1_actor_network.png": {
+      "bytes": 647971,
+      "sha256": "86bce07a2ecb6d96f9d2740d977a40ea0a64811c8875b44d2cd1348b3d570988"
     },
     "manuscript/build_paper.py": {
       "bytes": 3637,
@@ -380,6 +380,10 @@
     "paper/Network_of_Peace_Revision_1_4.pdf": {
       "bytes": 851810,
       "sha256": "cc17b60cbfbd20b57e68012e1c0af3d0aee2687e7c500510b9170664bb5a9de3"
+    },
+    "paper/Network_of_Peace_Revision_1_6_1.pdf": {
+      "bytes": 859818,
+      "sha256": "157e7f9b28b48734badb3c64dec37c3f65d86c7395abdfde3d2c7bb3b7dbe161"
     }
   },
   "external_dependencies_used_for_verified_pdf": {
@@ -413,6 +417,11 @@
     "input_manifest": "analysis/data/input_manifest.json",
     "expected_manifest": "analysis/expected/expected_manifest.json",
     "instructions": "analysis/README.md",
-    "validation": "analysis/validation/reproduction_checks.json"
-  }
+    "validation": "analysis/validation/reproduction_checks.json",
+    "revision": "1.4 (historical; not the current working-paper results)"
+  },
+  "scientific_revision": "1.6",
+  "current_manuscript_source_distributed": false,
+  "current_analytical_appendix_distributed": false,
+  "current_reproducibility_archive_distributed": false
 }
